@@ -1,8 +1,8 @@
 {
   "mode": "PAPER",
   "label": "Realistisch-Modus (Spielgeld)",
-  "exported_at": "2026-12-01 09:46:25 CET",
-  "last_update": "2026-12-01 09:45:46 CET",
+  "exported_at": "2026-12-01 09:47:26 CET",
+  "last_update": "2026-12-01 09:46:47 CET",
   "started_at": "2026-11-28 16:43:07 CET",
   "started_ts": 1795880587.1879077,
   "equity_eur": 175.81748993457552,
@@ -134,13 +134,13 @@
   "loop_latency": {
     "p50_ms": 500.1,
     "p95_ms": 500.3,
-    "max_ms": 46955.7,
+    "max_ms": 508.1,
     "last_ms": 500.1,
     "n": 400,
     "work_p50_ms": 5.7,
-    "work_p95_ms": 12.9,
-    "work_max_ms": 392.6,
-    "work_last_ms": 5.6,
+    "work_p95_ms": 10.4,
+    "work_max_ms": 21.6,
+    "work_last_ms": 6.0,
     "lock_wait_ms": 0.0
   },
   "sol_usd": 73.10751528353664,
@@ -152,28 +152,68 @@
   "day_pnl_usd": 4.8875,
   "auto_trade": true,
   "pulse": {
-    "ts": 1796114784.70457,
+    "ts": 1796114846.1663706,
     "new": [
+      {
+        "s": "KAI",
+        "n": "KAI",
+        "mint": "HCJiwpVC3FFtumVRMvqUt1rvyC4pggNiM6GPiVf9pump",
+        "pool": "5QPfAdx1hGS42nEcsagMgTseieuA6oyfoESebezEKixP",
+        "dex": "pump-fun",
+        "mc": 2946,
+        "liq": 2265,
+        "vol": 483,
+        "tx": 7,
+        "c5": 0.1,
+        "c1": 0.1,
+        "created": "2026-12-01T08:45:28Z",
+        "d": "rejected",
+        "why": "pool age 2 min < 2 (early)",
+        "ts": 1796114819.180529,
+        "p": 2.946e-06,
+        "u": 1796114846.2,
+        "age": 1.9
+      },
+      {
+        "s": "LaMisery",
+        "n": "LaMisery",
+        "mint": "6BDL3vJ3sL7apoqRXjqKCUJiiJqdC6kTVy9mXs1ppump",
+        "pool": "CJ5exKa4CuzowSYdmVX6UsVEhXW7YbmAbtn157YYMy7N",
+        "dex": "pump-fun",
+        "mc": 1301,
+        "liq": 1460,
+        "vol": 1135,
+        "tx": 48,
+        "c5": -48.0,
+        "c1": -48.0,
+        "created": "2026-12-01T08:45:25Z",
+        "d": "rejected",
+        "why": "pool age 2 min < 2 (early)",
+        "ts": 1796114819.1867123,
+        "p": 1.3e-06,
+        "u": 1796114846.2,
+        "age": 2.0
+      },
       {
         "s": "sol",
         "n": "sol",
         "mint": "8zs8pSpoRp939ETcGbWUwPJsAihZestYn7jFA2W3pump",
         "pool": "D3REB2ifTRyFpN8NPiqu9V9cpR4hZ7MbDKF3QTWy9EMM",
         "dex": "pump-fun",
-        "mc": 731,
+        "mc": 35,
         "liq": 1731,
-        "vol": 628,
-        "tx": 40,
-        "c5": -66.3,
-        "c1": -66.3,
+        "vol": 1340,
+        "tx": 133,
+        "c5": -98.4,
+        "c1": -98.4,
         "created": "2026-12-01T08:45:25Z",
         "d": "rejected",
         "why": "impersonates sol (mint is not the official one)",
         "ts": 1796114769.6597137,
-        "p": 7.31e-07,
-        "u": 1796114783.7,
+        "p": 3.463e-08,
+        "u": 1796114846.2,
         "warn": 1,
-        "age": 1.0
+        "age": 2.0
       },
       {
         "s": "FHC",
@@ -181,19 +221,19 @@
         "mint": "4RSVPGRKofdiTuDV4npNw2Zh4JUM54SPiLtQGBT7pump",
         "pool": "E97YfrqWw3Cv1QYA2GFHwvGXQiTj5h6xxDcc97QrAfZw",
         "dex": "pump-fun",
-        "mc": 882,
+        "mc": 582,
         "liq": 1635,
-        "vol": 92,
-        "tx": 37,
-        "c5": -63.5,
-        "c1": -63.5,
+        "vol": 204,
+        "tx": 96,
+        "c5": -75.9,
+        "c1": -75.9,
         "created": "2026-12-01T08:45:26Z",
         "d": "rejected",
         "why": "pool age 1 min < 2 (early)",
         "ts": 1796114769.6552129,
-        "p": 8.823e-07,
-        "u": 1796114783.7,
-        "age": 1.0
+        "p": 5.821e-07,
+        "u": 1796114846.2,
+        "age": 2.0
       },
       {
         "s": "SX",
@@ -201,19 +241,19 @@
         "mint": "EsurA59m9JGui938USQ8csiPbwejjodK4J459Zcepump",
         "pool": "5iGS6iu2k7T8rR5qCEJbSg3aw3QPQw5fWSADhJ85oUnt",
         "dex": "pump-fun",
-        "mc": 2052,
+        "mc": 2045,
         "liq": 1628,
-        "vol": 4,
-        "tx": 1,
-        "c5": 0.0,
-        "c1": 0.0,
+        "vol": 7,
+        "tx": 2,
+        "c5": -0.3,
+        "c1": -0.3,
         "created": "2026-12-01T08:45:28Z",
         "d": "rejected",
         "why": "pool age 1 min < 2 (early)",
         "ts": 1796114769.6493685,
-        "p": 2.051e-06,
-        "u": 1796114783.7,
-        "age": 1.0
+        "p": 2.044e-06,
+        "u": 1796114846.2,
+        "age": 2.0
       },
       {
         "s": "BootyXmas",
@@ -232,8 +272,8 @@
         "why": "pool age 1 min < 2 (early)",
         "ts": 1796114769.6729467,
         "p": 1.762e-06,
-        "u": 1796114783.7,
-        "age": 1.1
+        "u": 1796114846.2,
+        "age": 2.1
       },
       {
         "s": "TIT",
@@ -252,8 +292,8 @@
         "why": "pool age 1 min < 2 (early)",
         "ts": 1796114769.6815228,
         "p": 2.071e-06,
-        "u": 1796114783.7,
-        "age": 1.4
+        "u": 1796114846.2,
+        "age": 2.4
       },
       {
         "s": "KAI",
@@ -261,19 +301,19 @@
         "mint": "63R2ugk8JmJJcAFMsPJhNkQhmo7ZGUfv2QxXq2Hypump",
         "pool": "DDJcyZbEHGPpRZjhcibHjwPp6RoBgcnbTXe2D6CfWRLD",
         "dex": "pump-fun",
-        "mc": 2770,
+        "mc": 4025,
         "liq": 2443,
-        "vol": 3834,
-        "tx": 82,
-        "c5": -0.1,
-        "c1": -0.1,
+        "vol": 5576,
+        "tx": 180,
+        "c5": 45.1,
+        "c1": 45.1,
         "created": "2026-12-01T08:45:06Z",
         "d": "rejected",
         "why": "pool age 1 min < 2 (early)",
         "ts": 1796114769.6774218,
-        "p": 2.769e-06,
-        "u": 1796114783.7,
-        "age": 1.4
+        "p": 4.024e-06,
+        "u": 1796114846.2,
+        "age": 2.4
       },
       {
         "s": "LTI",
@@ -281,19 +321,19 @@
         "mint": "FzWFg1UGx6FsX5hvDSeNKn9syHtxVU3LbDcp2r47pump",
         "pool": "FpAjoLPjxEZQAqYNUrnzfMk9jtG5Bar61XDZMu8S4KAe",
         "dex": "pump-fun",
-        "mc": 2517,
+        "mc": 2045,
         "liq": 1802,
-        "vol": 345,
-        "tx": 35,
-        "c5": 15.3,
-        "c1": 15.3,
+        "vol": 585,
+        "tx": 48,
+        "c5": -6.3,
+        "c1": -6.3,
         "created": "2026-12-01T08:44:59Z",
         "d": "rejected",
         "why": "pool age 1 min < 2 (early)",
         "ts": 1796114769.6897738,
-        "p": 2.517e-06,
-        "u": 1796114783.7,
-        "age": 1.5
+        "p": 2.044e-06,
+        "u": 1796114846.2,
+        "age": 2.5
       },
       {
         "s": "SLOPOGANDA",
@@ -301,19 +341,19 @@
         "mint": "Bi4hUSrdoVEx18TocEg29XMNTk1FMm96U92mWLiVpump",
         "pool": "7KTR8xWuXzExQUPqPQniejVTVZoBKu6LoGKnfTjVpxoH",
         "dex": "pump-fun",
-        "mc": 2774,
+        "mc": 2046,
         "liq": 2151,
-        "vol": 485,
-        "tx": 9,
-        "c5": -1.5,
-        "c1": -1.5,
+        "vol": 846,
+        "tx": 11,
+        "c5": -26.2,
+        "c1": -26.2,
         "created": "2026-12-01T08:44:54Z",
         "d": "rejected",
         "why": "pool age 1 min < 2 (early)",
         "ts": 1796114769.6939778,
-        "p": 2.773e-06,
-        "u": 1796114783.7,
-        "age": 1.6
+        "p": 2.046e-06,
+        "u": 1796114846.2,
+        "age": 2.6
       },
       {
         "s": "HUMAN",
@@ -332,8 +372,8 @@
         "why": "pool age 0 min < 2 (early)",
         "ts": 1796114698.4083052,
         "p": 2.27e-06,
-        "u": 1796114783.7,
-        "age": 1.6
+        "u": 1796114846.2,
+        "age": 2.7
       },
       {
         "s": "$REXTON",
@@ -341,19 +381,19 @@
         "mint": "2hnaCbmiXy2cCAharSNywEGawKshkBFoH1iwNzpLpump",
         "pool": "5whhMPFetPioT9fGcTXRJV6gpijV9vchmb7LLdKczFsi",
         "dex": "pump-fun",
-        "mc": 119,
+        "mc": 118,
         "liq": 1130,
         "vol": 414,
-        "tx": 98,
-        "c5": -94.2,
-        "c1": -94.2,
+        "tx": 99,
+        "c5": -94.3,
+        "c1": -94.3,
         "created": "2026-12-01T08:44:40Z",
         "d": "rejected",
         "why": "pool age 0 min < 2 (early)",
         "ts": 1796114698.4137452,
-        "p": 1.187e-07,
-        "u": 1796114783.7,
-        "age": 1.7
+        "p": 1.181e-07,
+        "u": 1796114846.2,
+        "age": 2.8
       },
       {
         "s": "sol",
@@ -372,9 +412,9 @@
         "why": "impersonates sol (mint is not the official one)",
         "ts": 1796114698.4202018,
         "p": 2.261e-07,
-        "u": 1796114783.7,
+        "u": 1796114846.2,
         "warn": 1,
-        "age": 1.8
+        "age": 2.9
       },
       {
         "s": "UC42",
@@ -384,17 +424,17 @@
         "dex": "pump-fun",
         "mc": 55,
         "liq": 1358,
-        "vol": 5188,
-        "tx": 216,
+        "vol": 5189,
+        "tx": 217,
         "c5": -97.8,
         "c1": -97.8,
         "created": "2026-12-01T08:44:31Z",
         "d": "rejected",
         "why": "pool age 0 min < 2 (early)",
         "ts": 1796114698.432673,
-        "p": 5.541e-08,
-        "u": 1796114783.7,
-        "age": 1.9
+        "p": 5.509e-08,
+        "u": 1796114846.2,
+        "age": 3.0
       },
       {
         "s": "Tesla",
@@ -413,8 +453,8 @@
         "why": "pool age 0 min < 2 (early)",
         "ts": 1796114698.425682,
         "p": 2.075e-06,
-        "u": 1796114783.7,
-        "age": 1.9
+        "u": 1796114846.2,
+        "age": 3.0
       },
       {
         "s": "sol",
@@ -433,9 +473,9 @@
         "why": "impersonates sol (mint is not the official one)",
         "ts": 1796114698.4384325,
         "p": 2.257e-06,
-        "u": 1796114783.7,
+        "u": 1796114846.2,
         "warn": 1,
-        "age": 2.0
+        "age": 3.1
       },
       {
         "s": "PORKI",
@@ -454,8 +494,8 @@
         "why": "pool age 1 min < 2 (early)",
         "ts": 1796114698.4442255,
         "p": 1.945e-07,
-        "u": 1796114783.7,
-        "age": 2.1
+        "u": 1796114846.2,
+        "age": 3.2
       },
       {
         "s": "fomo",
@@ -474,8 +514,8 @@
         "why": "pool age 1 min < 2 (early)",
         "ts": 1796114698.450014,
         "p": 2.23e-06,
-        "u": 1796114783.7,
-        "age": 2.2
+        "u": 1796114846.2,
+        "age": 3.3
       },
       {
         "s": "sol",
@@ -494,9 +534,9 @@
         "why": "impersonates sol (mint is not the official one)",
         "ts": 1796114698.4554906,
         "p": 7.919e-07,
-        "u": 1796114783.7,
+        "u": 1796114846.2,
         "warn": 1,
-        "age": 2.3
+        "age": 3.4
       },
       {
         "s": "UC42",
@@ -515,8 +555,8 @@
         "why": "pool age 1 min < 2 (early)",
         "ts": 1796114698.4631503,
         "p": 5.144e-06,
-        "u": 1796114783.7,
-        "age": 2.4
+        "u": 1796114846.2,
+        "age": 3.5
       },
       {
         "s": "almao",
@@ -535,8 +575,8 @@
         "why": "pool age 1 min < 2 (early)",
         "ts": 1796114698.4595473,
         "p": 3.768e-07,
-        "u": 1796114783.7,
-        "age": 2.4
+        "u": 1796114819.9,
+        "age": 3.5
       },
       {
         "s": "HALH",
@@ -544,19 +584,19 @@
         "mint": "J5y7kJNuZVbtX8NTU5EHZhSg7jde4ocTfeXZWgQxpump",
         "pool": "ES4ycrwRgJK4fV35YgQBes3rnNtkoQ91URCzPhNvKBXm",
         "dex": "pump-fun",
-        "mc": 234,
+        "mc": 270,
         "liq": 382,
-        "vol": 744,
-        "tx": 260,
-        "c5": -88.6,
-        "c1": -88.6,
+        "vol": 907,
+        "tx": 316,
+        "c5": -86.8,
+        "c1": -86.8,
         "created": "2026-12-01T08:43:46Z",
         "d": "rejected",
         "why": "pool age 1 min < 2 (early)",
         "ts": 1796114698.5048578,
-        "p": 2.337e-07,
-        "u": 1796114783.7,
-        "age": 2.6
+        "p": 2.703e-07,
+        "u": 1796114819.9,
+        "age": 3.7
       },
       {
         "s": "$REXTON",
@@ -576,7 +616,7 @@
         "ts": 1796114698.5011182,
         "p": 2.937e-06,
         "u": 1796114769.7,
-        "age": 2.6
+        "age": 3.7
       },
       {
         "s": "BootyXmas",
@@ -596,7 +636,7 @@
         "ts": 1796114698.5123098,
         "p": 7.8e-07,
         "u": 1796114769.7,
-        "age": 2.7
+        "age": 3.8
       },
       {
         "s": "CASHTAG",
@@ -616,7 +656,7 @@
         "ts": 1796114698.5086718,
         "p": 2.044e-06,
         "u": 1796114769.7,
-        "age": 2.7
+        "age": 3.8
       },
       {
         "s": "OOPS",
@@ -636,7 +676,7 @@
         "ts": 1796114641.1262875,
         "p": 3.116e-06,
         "u": 1796114769.7,
-        "age": 2.8
+        "age": 3.8
       },
       {
         "s": "UC42",
@@ -656,7 +696,7 @@
         "ts": 1796114698.5195577,
         "p": 4.635e-06,
         "u": 1796114769.7,
-        "age": 2.9
+        "age": 4.0
       },
       {
         "s": "PORKI",
@@ -676,7 +716,7 @@
         "ts": 1796114698.5231109,
         "p": 7.306e-07,
         "u": 1796114769.7,
-        "age": 3.0
+        "age": 4.1
       },
       {
         "s": "sol",
@@ -697,7 +737,7 @@
         "p": 7.298e-07,
         "u": 1796114769.7,
         "warn": 1,
-        "age": 3.1
+        "age": 4.1
       },
       {
         "s": "SX",
@@ -717,7 +757,7 @@
         "ts": 1796114641.1553192,
         "p": 2.044e-06,
         "u": 1796114769.7,
-        "age": 3.2
+        "age": 4.2
       },
       {
         "s": "USMS",
@@ -737,7 +777,7 @@
         "ts": 1796114641.1477299,
         "p": 1.755e-06,
         "u": 1796114698.5,
-        "age": 3.2
+        "age": 4.2
       },
       {
         "s": "OLLIE",
@@ -757,7 +797,7 @@
         "ts": 1796114641.1417446,
         "p": 2.238e-06,
         "u": 1796114698.5,
-        "age": 3.2
+        "age": 4.2
       },
       {
         "s": "GSHIB",
@@ -777,7 +817,7 @@
         "ts": 1796114641.1743536,
         "p": 2.269e-06,
         "u": 1796114698.5,
-        "age": 3.5
+        "age": 4.5
       },
       {
         "s": "sol",
@@ -798,7 +838,7 @@
         "p": 2.879e-06,
         "u": 1796114698.5,
         "warn": 1,
-        "age": 3.5
+        "age": 4.5
       },
       {
         "s": "ISHI-GO",
@@ -818,7 +858,7 @@
         "ts": 1796114641.1939185,
         "p": 2.143e-06,
         "u": 1796114698.5,
-        "age": 3.6
+        "age": 4.6
       },
       {
         "s": "$REXTON",
@@ -838,7 +878,7 @@
         "ts": 1796114641.1786802,
         "p": 4.236e-07,
         "u": 1796114698.5,
-        "age": 3.6
+        "age": 4.6
       },
       {
         "s": "Infinite",
@@ -857,7 +897,7 @@
         "ts": 1796114615.9278574,
         "p": 2.088e-06,
         "u": 1796114698.5,
-        "age": 3.6
+        "age": 4.6
       },
       {
         "s": "PARIVA",
@@ -876,7 +916,7 @@
         "ts": 1796114615.9235826,
         "p": 2.264e-06,
         "u": 1796114698.5,
-        "age": 3.6
+        "age": 4.6
       },
       {
         "s": "CHOC",
@@ -896,7 +936,7 @@
         "ts": 1796114641.1986713,
         "p": 2.449e-06,
         "u": 1796114698.5,
-        "age": 3.7
+        "age": 4.7
       },
       {
         "s": "sol",
@@ -917,47 +957,7 @@
         "p": 2.292e-06,
         "u": 1796114698.5,
         "warn": 1,
-        "age": 3.7
-      },
-      {
-        "s": "DVD",
-        "n": "DVD",
-        "mint": "3eeu8qgTfM5aasUQHHSRWJNUH61WWFLmuc6VfmBvpump",
-        "pool": "AbiFxHfRip75kfPXrYgcCtJuudL56Xmo7KpRBeeWzmb5",
-        "dex": "pump-fun",
-        "mc": 2045,
-        "liq": 1679,
-        "vol": 147,
-        "tx": 4,
-        "c5": -6.3,
-        "c1": -6.3,
-        "created": "2026-12-01T08:42:39Z",
-        "d": "rejected",
-        "why": "pool age 1 min < 2 (early)",
-        "ts": 1796114641.2023642,
-        "p": 2.044e-06,
-        "u": 1796114698.5,
-        "age": 3.8
-      },
-      {
-        "s": "PORKI",
-        "n": "PORKI",
-        "mint": "2eBXe7yhm2pL5QjbUEWtzyPxbDLwbebLcikhtWs7pump",
-        "pool": "2BLLcKb7hxxvYkqhe5HeTuaoR7G7dK66YrEk4iVhjLSy",
-        "dex": "pump-fun",
-        "mc": 4,
-        "liq": 930,
-        "vol": 939,
-        "tx": 139,
-        "c5": -99.8,
-        "c1": -99.8,
-        "created": "2026-12-01T08:42:34Z",
-        "d": "rejected",
-        "why": "pool age 1 min < 2 (early)",
-        "ts": 1796114615.9398599,
-        "p": 3.544e-09,
-        "u": 1796114698.5,
-        "age": 3.8
+        "age": 4.7
       }
     ],
     "final": [
@@ -978,8 +978,8 @@
         "ts": 1796112985.28849,
         "liq": 4825952,
         "p": 0.08439,
-        "u": 1796114783.7,
-        "age": 32.3
+        "u": 1796114846.2,
+        "age": 33.3
       },
       {
         "s": "XDC",
@@ -989,17 +989,17 @@
         "dex": "fluxbeam",
         "mc": 915167,
         "liq": 905864,
-        "vol": 6204,
-        "tx": 287,
+        "vol": 6031,
+        "tx": 279,
         "c5": 1.9,
-        "c1": 640.0,
+        "c1": 527.0,
         "created": "2026-12-01T07:44:29Z",
         "d": "rejected",
         "why": "dex fluxbeam not graduated/allowed",
         "ts": 1796111151.194098,
         "p": 0.0009153,
-        "u": 1796114783.7,
-        "age": 62.0
+        "u": 1796114846.2,
+        "age": 63.0
       },
       {
         "s": "SUl",
@@ -1007,19 +1007,19 @@
         "mint": "E1pCwC4RQCBdDN9UiL7tRVhceuTqvTz79te3XCyKDaRp",
         "pool": "7gdBZ9LLuSYZp6VfvPJBhH34AJsXfF2LqACzmi4Wai25",
         "dex": "fluxbeam",
-        "mc": 179352,
-        "liq": 179852,
-        "vol": 714,
-        "tx": 33,
-        "c5": 96.2,
-        "c1": 96.2,
+        "mc": 204487,
+        "liq": 204842,
+        "vol": 916,
+        "tx": 42,
+        "c5": 124.0,
+        "c1": 124.0,
         "created": "2026-12-01T08:41:54Z",
         "d": "rejected",
         "why": "dex fluxbeam not graduated/allowed",
         "ts": 1796114616.018442,
-        "p": 0.0001793,
-        "u": 1796114783.7,
-        "age": 4.5
+        "p": 0.0002045,
+        "u": 1796114846.2,
+        "age": 5.5
       },
       {
         "s": "JOB",
@@ -1038,8 +1038,8 @@
         "why": "dex meteora-dbc not graduated/allowed",
         "ts": 1796111921.857771,
         "p": 7.905e-05,
-        "u": 1796114783.7,
-        "age": 48.8
+        "u": 1796114846.2,
+        "age": 49.8
       },
       {
         "s": "Yuki",
@@ -1047,19 +1047,19 @@
         "mint": "DvPP5WDc4zH9LBeqaTm8MAn1vNaKQ8SCYb5UeTg4pPjB",
         "pool": "6aAwndqDc6B5MWM2sKnn5SzsCWwy946pV83UUFqotyFF",
         "dex": "meteora-dbc",
-        "mc": 64971,
+        "mc": 64880,
         "liq": 59603,
-        "vol": 2581,
-        "tx": 40,
-        "c5": 151.0,
-        "c1": 151.0,
+        "vol": 2845,
+        "tx": 50,
+        "c5": 4.5,
+        "c1": 150.0,
         "created": "2026-12-01T08:42:13Z",
         "d": "rejected",
         "why": "dex meteora-dbc not graduated/allowed",
         "ts": 1796114615.9556148,
-        "p": 6.497e-05,
-        "u": 1796114783.7,
-        "age": 4.2
+        "p": 6.488e-05,
+        "u": 1796114846.2,
+        "age": 5.2
       },
       {
         "s": "KRUSTY",
@@ -1067,18 +1067,18 @@
         "mint": "EqLfytVsYnwo7qZr4aJsGR6JhMnkudFQJxXYihfE1Jjg",
         "pool": "4z2oafySb1wQrm3M6qAwYAkgU7t9dXqNk93FdnmAhVCp",
         "dex": "meteora-dbc",
-        "mc": 60918,
-        "vol": 1291,
-        "tx": 29,
-        "c5": 494.0,
-        "c1": 494.0,
+        "mc": 63746,
+        "vol": 1873,
+        "tx": 55,
+        "c5": 521.0,
+        "c1": 521.0,
         "created": "2026-12-01T08:44:47Z",
         "d": "rejected",
         "why": "dex meteora-dbc not graduated/allowed",
         "ts": 1796114698.4021742,
-        "p": 6.091e-05,
-        "u": 1796114783.7,
-        "age": 1.6
+        "p": 6.374e-05,
+        "u": 1796114846.2,
+        "age": 2.7
       },
       {
         "s": "CHOC",
@@ -1088,7 +1088,7 @@
         "dex": "meteora-dbc",
         "vol": 2826,
         "tx": 238,
-        "c5": 45.0,
+        "c5": 41.8,
         "c1": 463.0,
         "created": "2026-12-01T08:38:42Z",
         "d": "rejected",
@@ -1096,8 +1096,8 @@
         "ts": 1796114347.6711388,
         "mc": 35896,
         "p": 3.589e-05,
-        "u": 1796114783.7,
-        "age": 7.7
+        "u": 1796114846.2,
+        "age": 8.7
       },
       {
         "s": "FLOKIMAS",
@@ -1116,8 +1116,8 @@
         "why": "dex meteora-dbc not graduated/allowed",
         "ts": 1796111719.3309412,
         "p": 2.949e-05,
-        "u": 1796114783.7,
-        "age": 52.5
+        "u": 1796114846.2,
+        "age": 53.5
       },
       {
         "s": "TAP2SOL",
@@ -1136,8 +1136,8 @@
         "why": "dex meteora-dbc not graduated/allowed",
         "ts": 1796112714.5892012,
         "p": 2.937e-05,
-        "u": 1796114783.7,
-        "age": 35.6
+        "u": 1796114846.2,
+        "age": 36.6
       },
       {
         "s": "TAP2SOL",
@@ -1156,8 +1156,8 @@
         "why": "dex meteora-dbc not graduated/allowed",
         "ts": 1796111987.437053,
         "p": 2.936e-05,
-        "u": 1796114783.7,
-        "age": 47.1
+        "u": 1796114846.2,
+        "age": 48.1
       },
       {
         "s": "wif",
@@ -1176,9 +1176,9 @@
         "why": "impersonates wif (mint is not the official one)",
         "ts": 1796112985.3941433,
         "p": 2.925e-05,
-        "u": 1796114783.7,
+        "u": 1796114846.2,
         "warn": 1,
-        "age": 32.7
+        "age": 33.7
       },
       {
         "s": "Haruka",
@@ -1197,8 +1197,8 @@
         "why": "dex meteora-dbc not graduated/allowed",
         "ts": 1796114287.2549264,
         "p": 2.894e-05,
-        "u": 1796114783.7,
-        "age": 20.5
+        "u": 1796114846.2,
+        "age": 21.5
       },
       {
         "s": "Haruka",
@@ -1217,8 +1217,8 @@
         "why": "dex meteora-dbc not graduated/allowed",
         "ts": 1796114641.1321895,
         "p": 2.878e-05,
-        "u": 1796114783.7,
-        "age": 3.0
+        "u": 1796114846.2,
+        "age": 4.0
       },
       {
         "s": "Haruka",
@@ -1237,8 +1237,8 @@
         "why": "dex meteora-dbc not graduated/allowed",
         "ts": 1796113916.846113,
         "p": 2.818e-05,
-        "u": 1796114783.7,
-        "age": 15.1
+        "u": 1796114846.2,
+        "age": 16.1
       },
       {
         "s": "Grinch",
@@ -1257,8 +1257,8 @@
         "why": "dex meteora-dbc not graduated/allowed",
         "ts": 1796112377.8883512,
         "p": 2.815e-05,
-        "u": 1796114783.7,
-        "age": 41.6
+        "u": 1796114846.2,
+        "age": 42.6
       },
       {
         "s": "PROPEL",
@@ -1276,8 +1276,8 @@
         "why": "dex meteora-dbc not graduated/allowed",
         "ts": 1796113827.0142102,
         "p": 2.814e-05,
-        "u": 1796114783.7,
-        "age": 17.2
+        "u": 1796114846.2,
+        "age": 18.2
       },
       {
         "s": "PROPEL",
@@ -1296,8 +1296,8 @@
         "why": "dex meteora-dbc not graduated/allowed",
         "ts": 1796112229.0471992,
         "p": 2.813e-05,
-        "u": 1796114783.7,
-        "age": 43.3
+        "u": 1796114846.2,
+        "age": 44.3
       },
       {
         "s": "PROPEL",
@@ -1316,8 +1316,8 @@
         "why": "dex meteora-dbc not graduated/allowed",
         "ts": 1796113857.6078713,
         "p": 2.811e-05,
-        "u": 1796114783.7,
-        "age": 16.7
+        "u": 1796114846.2,
+        "age": 17.7
       },
       {
         "s": "Haruka",
@@ -1336,8 +1336,8 @@
         "ts": 1796114347.689218,
         "mc": 27290,
         "p": 2.729e-05,
-        "u": 1796114783.7,
-        "age": 8.0
+        "u": 1796114846.2,
+        "age": 9.0
       },
       {
         "s": "wif",
@@ -1356,9 +1356,9 @@
         "why": "impersonates wif (mint is not the official one)",
         "ts": 1796113068.1306038,
         "p": 2.605e-05,
-        "u": 1796114783.7,
+        "u": 1796114846.2,
         "warn": 1,
-        "age": 30.0
+        "age": 31.0
       },
       {
         "s": "JOB",
@@ -1378,7 +1378,7 @@
         "ts": 1796111719.317749,
         "p": 2.585e-05,
         "u": 1796114698.5,
-        "age": 52.2
+        "age": 53.2
       },
       {
         "s": "JUNGLE",
@@ -1398,7 +1398,7 @@
         "ts": 1796112140.9576569,
         "p": 2.37e-05,
         "u": 1796114642.1,
-        "age": 45.5
+        "age": 46.5
       },
       {
         "s": "MONSTER",
@@ -1418,7 +1418,7 @@
         "ts": 1796114234.6472123,
         "p": 2.217e-05,
         "u": 1796114616.4,
-        "age": 10.5
+        "age": 11.5
       },
       {
         "s": "BREAKING",
@@ -1438,7 +1438,7 @@
         "ts": 1796112714.5817547,
         "p": 2.213e-05,
         "u": 1796114612.8,
-        "age": 35.5
+        "age": 36.5
       },
       {
         "s": "TESLA",
@@ -1458,7 +1458,7 @@
         "ts": 1796113249.427396,
         "p": 2.212e-05,
         "u": 1796114612.8,
-        "age": 26.5
+        "age": 27.5
       },
       {
         "s": "DOUBLE",
@@ -1476,7 +1476,7 @@
         "d": "rejected",
         "why": "dex bags-fm not graduated/allowed",
         "ts": 1796113916.9045043,
-        "age": 15.5
+        "age": 16.5
       },
       {
         "s": "Yuki",
@@ -1494,7 +1494,7 @@
         "d": "rejected",
         "why": "dex meteora-dbc not graduated/allowed",
         "ts": 1796114615.9679692,
-        "age": 4.4
+        "age": 5.4
       },
       {
         "s": "CHOC",
@@ -1514,7 +1514,7 @@
         "mc": 21081,
         "p": 2.108e-05,
         "u": 1796114287.1,
-        "age": 9.4
+        "age": 10.5
       },
       {
         "s": "KWON",
@@ -1532,7 +1532,7 @@
         "d": "rejected",
         "why": "dex raydium-launchlab not graduated/allowed",
         "ts": 1796112377.8638005,
-        "age": 41.4
+        "age": 42.4
       }
     ],
     "migrated": [
@@ -1542,19 +1542,19 @@
         "mint": "4sZkQDqvoHW4dDgm1e993J9XVhdNfML9YFXAfXhUzywU",
         "pool": "8mZ2JBbrkUqGP4h8zHFg4rLhGqbaUhU1Bf7SDGK3E9WN",
         "dex": "pumpswap",
-        "mc": 6100,
-        "liq": 9911,
-        "vol": 1200,
-        "tx": 42,
-        "c5": 27.9,
-        "c1": 27.9,
+        "mc": 6495,
+        "liq": 10232,
+        "vol": 2651,
+        "tx": 99,
+        "c5": 36.2,
+        "c1": 36.2,
         "created": "2026-12-01T08:45:04Z",
         "d": "rejected",
         "why": "liquidity $9,844 < $40,000",
         "ts": 1796114769.6856496,
-        "p": 6.1e-06,
-        "u": 1796114783.7,
-        "age": 1.4
+        "p": 6.494e-06,
+        "u": 1796114846.2,
+        "age": 2.4
       },
       {
         "s": "Datacat",
@@ -1562,19 +1562,19 @@
         "mint": "5auNCyXk7wZ4T8FkzPLAgWJmfRce3NLZNypreGH4GpyU",
         "pool": "2k16xzv7a8bAkCPQbwhYg2CTtNgCjqKfomkukdd3Ygor",
         "dex": "pumpswap",
-        "mc": 5322,
-        "liq": 9265,
-        "vol": 2229,
-        "tx": 162,
-        "c5": 20.9,
-        "c1": 20.9,
+        "mc": 5953,
+        "liq": 9798,
+        "vol": 3459,
+        "tx": 266,
+        "c5": 35.3,
+        "c1": 35.3,
         "created": "2026-12-01T08:43:35Z",
         "d": "rejected",
         "why": "liquidity $9,010 < $40,000",
         "ts": 1796114698.5158122,
-        "p": 5.321e-06,
-        "u": 1796114783.7,
-        "age": 2.8
+        "p": 5.952e-06,
+        "u": 1796114846.2,
+        "age": 3.9
       },
       {
         "s": "CYBEAV",
@@ -1582,19 +1582,19 @@
         "mint": "4vTn1ZZ7YuMw7gVVHrSJMhnoddERLu3gJLvJ8xLJmoon",
         "pool": "J2SotcptNsKxbs8TaTyPQmryLnD3CDEkZRPbqtF1dA3t",
         "dex": "pumpswap",
-        "mc": 19104963,
-        "liq": 100984,
-        "vol": 11440,
-        "tx": 109,
-        "c5": 28.0,
-        "c1": 28.0,
+        "mc": 19960828,
+        "liq": 103253,
+        "vol": 13086,
+        "tx": 145,
+        "c5": 33.8,
+        "c1": 33.8,
         "created": "2026-12-01T08:43:13Z",
         "d": "rejected",
         "why": "pool age 1 min < 3",
         "ts": 1796114641.151507,
-        "p": 0.0191,
-        "u": 1796114783.7,
-        "age": 3.2
+        "p": 0.01996,
+        "u": 1796114846.2,
+        "age": 4.2
       },
       {
         "s": "Datacat",
@@ -1613,8 +1613,8 @@
         "why": "liquidity $8,825 < $40,000",
         "ts": 1796114641.1593277,
         "p": 4.594e-12,
-        "u": 1796114783.7,
-        "age": 3.4
+        "u": 1796114846.2,
+        "age": 4.4
       },
       {
         "s": "INFINITE",
@@ -1622,19 +1622,19 @@
         "mint": "78HSCeqcddid7FbaoY9uJPLfcPDYiQgxyuVwxbjRupq",
         "pool": "BFdDB3WAoz8yunjbYmSxDpG4dJ49JRPeREkjcGT8df1u",
         "dex": "pumpswap",
-        "mc": 48579,
-        "liq": 88577,
-        "vol": 207061,
-        "tx": 497,
-        "c5": 19.3,
-        "c1": 19.3,
+        "mc": 48869,
+        "liq": 89026,
+        "vol": 301128,
+        "tx": 726,
+        "c5": 2.6,
+        "c1": 20.0,
         "created": "2026-12-01T08:42:54Z",
         "d": "rejected",
         "why": "pool age 1 min < 3",
         "ts": 1796114641.1704028,
-        "p": 4.857e-07,
-        "u": 1796114783.7,
-        "age": 3.5
+        "p": 4.886e-07,
+        "u": 1796114846.2,
+        "age": 4.5
       },
       {
         "s": "JOB",
@@ -1646,15 +1646,35 @@
         "liq": 1683,
         "vol": 4110,
         "tx": 412,
-        "c5": 2.8,
+        "c5": 1.6,
         "c1": 226.0,
         "created": "2026-12-01T08:41:51Z",
         "d": "rejected",
         "why": "liquidity $1,683 < $40,000",
         "ts": 1796114616.026626,
         "p": 2.994e-05,
-        "u": 1796114783.7,
-        "age": 4.6
+        "u": 1796114846.2,
+        "age": 5.6
+      },
+      {
+        "s": "Grok Build",
+        "n": "Grok Build",
+        "mint": "BJ2Wqk1kZJST6Jwevco1ZcxfVL81K5j89afcWJ3ZyE6w",
+        "pool": "9jAPNzPoKAk4vtbboHoofodsFEyhS5gZpasJcubHgjHD",
+        "dex": "pumpswap",
+        "mc": 61856,
+        "liq": 113714,
+        "vol": 462615,
+        "tx": 1064,
+        "c5": 3.8,
+        "c1": 18.7,
+        "created": "2026-12-01T08:40:58Z",
+        "d": "rejected",
+        "why": "RugCheck danger: Large Amount of LP Unlocked",
+        "ts": 1796114839.6928098,
+        "p": 6.185e-05,
+        "u": 1796114846.2,
+        "age": 6.5
       },
       {
         "s": "CHOC",
@@ -1662,19 +1682,39 @@
         "mint": "CYqhhB9Bxx4GQmTmJ8Lh1CZG5rFfhwtRqfVZm8tNtyYZ",
         "pool": "DMk5K8u3jkmpPfeSoz6Djj7RD2zjBcLHHD4zjBg8DALe",
         "dex": "meteora-damm-v2",
-        "liq": 1546,
-        "vol": 15696,
-        "tx": 1695,
-        "c5": -13.1,
-        "c1": -13.1,
+        "liq": 2772,
+        "vol": 6817,
+        "tx": 570,
+        "c5": 169.8,
+        "c1": 192.0,
         "created": "2026-12-01T08:40:04Z",
         "d": "rejected",
         "why": "liquidity $2,159 < $40,000",
-        "ts": 1796114784.4456725,
-        "mc": 26102,
+        "ts": 1796114839.8617332,
+        "mc": 28988,
         "p": 2.898e-05,
-        "u": 1796114783.7,
-        "age": 6.3
+        "u": 1796114846.2,
+        "age": 7.4
+      },
+      {
+        "s": "🇺🇸",
+        "n": "🇺🇸",
+        "mint": "HTgYmow7K8fLyNBV8CwmxVk9xE7SCBmegSoqNG2wKpgz",
+        "pool": "8ipcEHxeTNHYhb3KExCwfQkgX6R648RTuR2QrPCKG84",
+        "dex": "pumpswap",
+        "mc": 11289,
+        "liq": 17012,
+        "vol": 21091,
+        "tx": 1387,
+        "c5": 15.0,
+        "c1": 76.8,
+        "created": "2026-12-01T08:39:48Z",
+        "d": "rejected",
+        "why": "liquidity $16,561 < $40,000",
+        "ts": 1796114839.7904856,
+        "p": 1.128e-05,
+        "u": 1796114846.2,
+        "age": 7.6
       },
       {
         "s": "CATEARS",
@@ -1682,19 +1722,19 @@
         "mint": "J2mMkVMWfxY3pWkXV1cfhaKcgYBvGVNouGeP1eQF8sAY",
         "pool": "67Se1pAaZiBAUtufN9PsxQuUzMmLAaJdTmTc8fbnTfoz",
         "dex": "pumpswap",
-        "liq": 18842,
-        "vol": 221125,
-        "tx": 2748,
-        "c5": -1.7,
-        "c1": 56.0,
+        "liq": 21756,
+        "vol": 264887,
+        "tx": 3466,
+        "c5": 10.7,
+        "c1": 94.2,
         "created": "2026-12-01T08:36:59Z",
         "d": "rejected",
         "why": "liquidity $15,607 < $40,000",
-        "ts": 1796114784.3261695,
-        "mc": 11461,
-        "p": 1.256e-05,
-        "u": 1796114783.7,
-        "age": 9.4
+        "ts": 1796114839.7827153,
+        "mc": 15077,
+        "p": 1.507e-05,
+        "u": 1796114846.2,
+        "age": 10.4
       },
       {
         "s": "KRUSTY",
@@ -1713,28 +1753,8 @@
         "ts": 1796114285.1495588,
         "mc": 7407,
         "p": 4.386e-12,
-        "u": 1796114783.7,
-        "age": 9.4
-      },
-      {
-        "s": "JUSTICEFOR",
-        "n": "JUSTICEFOR",
-        "mint": "Dg5eCAsMqY54X2yLYwhEokcHiYHCcnyS7X48Bzn4qXJU",
-        "pool": "63oNbUaGYQWA8V8VxGRUzHseotZdt4HGGAHSuRc3q88z",
-        "dex": "pumpswap",
-        "vol": 200062,
-        "tx": 4830,
-        "c5": -12.1,
-        "c1": 115.9,
-        "created": "2026-12-01T08:36:40Z",
-        "d": "rejected",
-        "why": "liquidity $0 < $40,000",
-        "ts": 1796114784.363973,
-        "mc": 84228,
-        "liq": 12663,
-        "p": 1.828e-10,
-        "u": 1796114783.7,
-        "age": 9.7
+        "u": 1796114846.2,
+        "age": 10.5
       },
       {
         "s": "TAP2SOL",
@@ -1753,8 +1773,8 @@
         "why": "liquidity $2,234 < $40,000",
         "ts": 1796114247.1301284,
         "p": 2.943e-05,
-        "u": 1796114783.7,
-        "age": 10.7
+        "u": 1796114846.2,
+        "age": 11.7
       },
       {
         "s": "CHOC",
@@ -1762,19 +1782,19 @@
         "mint": "EdBBRNqhTHJT3gGQU2BG1mVPfvpPhk8Ugs3PYiUWpump",
         "pool": "FZX7XVZw65kE8ak5FnptZ6XT8uGXLMLajqzz2xgbpdXU",
         "dex": "pumpswap",
-        "mc": 20279,
-        "liq": 9130,
-        "vol": 75062,
-        "tx": 2632,
-        "c5": -29.0,
-        "c1": -33.7,
+        "mc": 18748,
+        "liq": 8769,
+        "vol": 80988,
+        "tx": 2836,
+        "c5": -34.0,
+        "c1": -38.7,
         "created": "2026-12-01T08:34:56Z",
         "d": "rejected",
-        "why": "liquidity $9,977 < $40,000",
-        "ts": 1796114784.3917527,
-        "p": 2.027e-05,
-        "u": 1796114783.7,
-        "age": 11.5
+        "why": "liquidity $8,769 < $40,000",
+        "ts": 1796114840.1340263,
+        "p": 1.874e-05,
+        "u": 1796114846.2,
+        "age": 12.5
       },
       {
         "s": "Dnskey",
@@ -1793,8 +1813,8 @@
         "why": "pool age 2 min < 3",
         "ts": 1796114111.2866793,
         "p": 0.02091,
-        "u": 1796114783.7,
-        "age": 12.8
+        "u": 1796114846.2,
+        "age": 13.8
       },
       {
         "s": "Haruka",
@@ -1813,8 +1833,8 @@
         "why": "liquidity $2,643 < $40,000",
         "ts": 1796114033.617746,
         "p": 2.981e-05,
-        "u": 1796114783.7,
-        "age": 13.4
+        "u": 1796114846.2,
+        "age": 14.4
       },
       {
         "s": "SEEN",
@@ -1833,8 +1853,8 @@
         "why": "liquidity $2,063 < $40,000",
         "ts": 1796113916.861433,
         "p": 2.926e-05,
-        "u": 1796114783.7,
-        "age": 15.3
+        "u": 1796114846.2,
+        "age": 16.3
       },
       {
         "s": "JENSEN",
@@ -1842,19 +1862,19 @@
         "mint": "BaY9Uf9912atQx3rC35MKUNs1J4LXzF8B5SxdCBZPLeV",
         "pool": "9CJLsQD22C58x8fd1wkkdzU6e1XajNS7iZ2qJVaUEDKN",
         "dex": "pumpswap",
-        "mc": 26362,
-        "liq": 39439,
-        "vol": 57342,
-        "tx": 1679,
-        "c5": 5.9,
-        "c1": 75.1,
+        "mc": 27132,
+        "liq": 40024,
+        "vol": 62273,
+        "tx": 1739,
+        "c5": 5.1,
+        "c1": 80.2,
         "created": "2026-12-01T08:30:47Z",
         "d": "rejected",
         "why": "liquidity $30,282 < $40,000",
         "ts": 1796113916.9214618,
-        "p": 2.636e-05,
-        "u": 1796114783.7,
-        "age": 15.7
+        "p": 2.713e-05,
+        "u": 1796114846.2,
+        "age": 16.7
       },
       {
         "s": "Haruka",
@@ -1873,8 +1893,8 @@
         "why": "liquidity $1,767 < $40,000",
         "ts": 1796113857.4812038,
         "p": 4.282e-05,
-        "u": 1796114783.7,
-        "age": 16.3
+        "u": 1796114846.2,
+        "age": 17.3
       },
       {
         "s": "MoonGirl",
@@ -1882,19 +1902,19 @@
         "mint": "EqCVFceXwCYPG7DqpBgSb7e3kq8wsTgUTiAKz4mseZET",
         "pool": "DzAUbUY4gJxuJCnfWypLCy84L5YprN7FFqQT6cFWSp2p",
         "dex": "pumpswap",
-        "mc": 27710,
-        "liq": 40485,
-        "vol": 74449,
-        "tx": 1490,
-        "c5": 15.6,
-        "c1": 89.4,
+        "mc": 27954,
+        "liq": 40684,
+        "vol": 80549,
+        "tx": 1612,
+        "c5": 13.2,
+        "c1": 91.1,
         "created": "2026-12-01T08:28:52Z",
         "d": "rejected",
         "why": "liquidity $30,232 < $40,000",
         "ts": 1796113827.0900116,
-        "p": 2.771e-05,
-        "u": 1796114783.7,
-        "age": 17.6
+        "p": 2.795e-05,
+        "u": 1796114846.2,
+        "age": 18.6
       },
       {
         "s": "TCC",
@@ -1902,19 +1922,19 @@
         "mint": "FYiFkVeokDBRpUQEXXXbozTjCffnM4TzwubtjGqKZHZf",
         "pool": "4TtrX6TcrriRTkLVgadbWDKwRZ3bpkMPAhFU4pSgxVEL",
         "dex": "pumpswap",
-        "mc": 21640,
-        "liq": 35726,
-        "vol": 51182,
-        "tx": 2199,
-        "c5": 6.5,
-        "c1": 47.9,
+        "mc": 22185,
+        "liq": 36188,
+        "vol": 55482,
+        "tx": 2368,
+        "c5": 6.9,
+        "c1": 51.7,
         "created": "2026-12-01T08:28:50Z",
         "d": "rejected",
         "why": "liquidity $29,434 < $40,000",
         "ts": 1796113827.0949023,
-        "p": 2.163e-05,
-        "u": 1796114783.7,
-        "age": 17.6
+        "p": 2.218e-05,
+        "u": 1796114846.2,
+        "age": 18.6
       },
       {
         "s": "NatGeo",
@@ -1922,19 +1942,19 @@
         "mint": "dQZYvQENUu8RUZZhTosKXFmzG5FSGJRXHaxKvDCpump",
         "pool": "65AoFDPuPd5V1r23s4siWFHU3J7Rc4LRrjbTC17RfcbN",
         "dex": "pumpswap",
-        "mc": 1403,
-        "liq": 1413,
-        "vol": 11971,
-        "tx": 7997,
-        "c5": -12.5,
-        "c1": -95.4,
+        "mc": 1426,
+        "liq": 1435,
+        "vol": 11982,
+        "tx": 7998,
+        "c5": -11.1,
+        "c1": -95.3,
         "created": "2026-12-01T08:28:46Z",
         "d": "rejected",
         "why": "liquidity $12,211 < $40,000",
         "ts": 1796114287.2985947,
-        "p": 1.404e-06,
-        "u": 1796114783.7,
-        "age": 17.7
+        "p": 1.427e-06,
+        "u": 1796114807.7,
+        "age": 18.7
       },
       {
         "s": "FROST",
@@ -1954,7 +1974,7 @@
         "ts": 1796113731.029641,
         "p": 2.334e-05,
         "u": 1796114769.7,
-        "age": 18.7
+        "age": 19.7
       },
       {
         "s": "PANGEA",
@@ -1962,19 +1982,19 @@
         "mint": "74ScCxHJuV6g9GkaFRzDqL3h9Sxbq69dXDfaoXo2sZJ9",
         "pool": "Hwzv55KS8csXybpDhoJTqAgy3C5RVjMsUoQXSXMXSPh4",
         "dex": "pumpswap",
-        "mc": 74912,
-        "liq": 129760,
-        "vol": 2085529,
-        "tx": 3659,
-        "c5": 0.8,
-        "c1": 7.8,
+        "mc": 76053,
+        "liq": 129592,
+        "vol": 2156145,
+        "tx": 3794,
+        "c5": 2.3,
+        "c1": 9.4,
         "created": "2026-12-01T08:27:19Z",
         "d": "rejected",
         "why": "pool age 1 min < 3",
-        "ts": 1796114784.192658,
+        "ts": 1796114839.688614,
         "p": 7.499e-05,
         "u": 1796114698.5,
-        "age": 19.1
+        "age": 20.1
       },
       {
         "s": "TCC",
@@ -1982,19 +2002,19 @@
         "mint": "Pqj51Q2X2xbxFBcMsc4dEG1fjHLBT1NCdiEZgH12bmW",
         "pool": "7CY1zggX8iU1JDVr61G7cHvUbSSzRSHm8nkRSY9GX19M",
         "dex": "pumpswap",
-        "mc": 52536,
-        "liq": 94372,
-        "vol": 1433829,
-        "tx": 3343,
-        "c5": 3.2,
-        "c1": 23.3,
+        "mc": 53167,
+        "liq": 94214,
+        "vol": 1479189,
+        "tx": 3446,
+        "c5": 4.4,
+        "c1": 24.8,
         "created": "2026-12-01T08:25:58Z",
         "d": "rejected",
         "why": "pool age 1 min < 3",
-        "ts": 1796114784.2171688,
+        "ts": 1796114839.7050788,
         "p": 5.26e-07,
         "u": 1796114668.6,
-        "age": 20.4
+        "age": 21.5
       },
       {
         "s": "JENSEN",
@@ -2014,7 +2034,7 @@
         "ts": 1796113642.4796348,
         "p": 1.485e-06,
         "u": 1796114668.6,
-        "age": 20.8
+        "age": 21.9
       },
       {
         "s": "Haruka",
@@ -2034,7 +2054,7 @@
         "ts": 1796114615.609789,
         "p": 6.729e-05,
         "u": 1796114642.1,
-        "age": 21.6
+        "age": 22.6
       },
       {
         "s": "Haruka ",
@@ -2042,19 +2062,19 @@
         "mint": "DLesGgM3CobABAg8PfVYu94ZPQo16Sq5pKhe4SkGpump",
         "pool": "CiSAH6VWGNoGDJhShTcyL5VUqzHZUQjcnL6kFAivDA7U",
         "dex": "pumpswap",
-        "mc": 29655,
-        "vol": 133404,
-        "tx": 5709,
-        "c5": -5.4,
-        "c1": 0.4,
+        "mc": 33617,
+        "vol": 134623,
+        "tx": 5780,
+        "c5": 6.0,
+        "c1": 13.8,
         "created": "2026-12-01T08:18:51Z",
         "d": "rejected",
-        "why": "liquidity $11,488 < $40,000",
-        "ts": 1796114784.3687477,
-        "liq": 11324,
+        "why": "liquidity $12,139 < $40,000",
+        "ts": 1796114840.1253695,
+        "liq": 12139,
         "p": 3.294e-05,
         "u": 1796114642.1,
-        "age": 27.6
+        "age": 28.6
       },
       {
         "s": "KRUSTY",
@@ -2074,7 +2094,7 @@
         "ts": 1796113190.9633162,
         "p": 4.164e-05,
         "u": 1796114642.1,
-        "age": 27.8
+        "age": 28.8
       },
       {
         "s": "STEADY",
@@ -2094,7 +2114,7 @@
         "ts": 1796113190.9757254,
         "p": 5.476e-05,
         "u": 1796114616.4,
-        "age": 27.9
+        "age": 28.9
       },
       {
         "s": "山药",
@@ -2114,7 +2134,7 @@
         "liq": 20630,
         "p": 1.824e-10,
         "u": 1796114616.4,
-        "age": 28.2
+        "age": 29.2
       },
       {
         "s": "OKDT",
@@ -2134,7 +2154,7 @@
         "ts": 1796113151.7118363,
         "p": 1.0001,
         "u": 1796114285.0,
-        "age": 29.1
+        "age": 30.1
       },
       {
         "s": "FIGHT",
@@ -2154,7 +2174,7 @@
         "ts": 1796113193.483892,
         "p": 1.404e-06,
         "u": 1796114246.8,
-        "age": 30.1
+        "age": 31.1
       },
       {
         "s": "KRUSTY",
@@ -2174,7 +2194,7 @@
         "ts": 1796113033.6044471,
         "p": 5.914e-05,
         "u": 1796114071.1,
-        "age": 30.3
+        "age": 31.3
       },
       {
         "s": "BULLISH",
@@ -2194,7 +2214,7 @@
         "ts": 1796113648.2112758,
         "p": 2.62e-05,
         "u": 1796114034.1,
-        "age": 31.2
+        "age": 32.3
       },
       {
         "s": "JOB",
@@ -2214,7 +2234,7 @@
         "ts": 1796112985.3864348,
         "p": 2.947e-05,
         "u": 1796113994.2,
-        "age": 32.5
+        "age": 33.5
       },
       {
         "s": "Froggie",
@@ -2234,7 +2254,7 @@
         "ts": 1796112779.364622,
         "p": 1.828e-10,
         "u": 1796113916.2,
-        "age": 34.1
+        "age": 35.1
       },
       {
         "s": "LMSM",
@@ -2254,7 +2274,7 @@
         "ts": 1796112779.4073203,
         "p": 1.449e-05,
         "u": 1796113916.2,
-        "age": 34.6
+        "age": 35.6
       },
       {
         "s": "DVD",
@@ -2274,7 +2294,7 @@
         "ts": 1796112714.5079358,
         "p": 4.357e-05,
         "u": 1796113859.1,
-        "age": 35.1
+        "age": 36.1
       },
       {
         "s": "GLPRIB",
@@ -2294,7 +2314,7 @@
         "ts": 1796112403.034016,
         "p": 6.745e-07,
         "u": 1796113859.1,
-        "age": 40.5
+        "age": 41.5
       },
       {
         "s": "CASHTAG",
@@ -2314,44 +2334,24 @@
         "ts": 1796113454.759291,
         "p": 1.217e-05,
         "u": 1796113827.7,
-        "age": 40.9
-      },
-      {
-        "s": "NEX Ai",
-        "n": "NEX Ai",
-        "mint": "8SGtSjdAGPqrpcdzGns9Azx8uwgjwQ7xR23rzdftLaio",
-        "pool": "7UJdDrCFU1E2DeXCMZBr4FRBRLKkptusP1Uec1UsDtrK",
-        "dex": "pumpswap",
-        "mc": 29176,
-        "liq": 42202,
-        "vol": 122478,
-        "tx": 2269,
-        "c5": 3.6,
-        "c1": 92.0,
-        "created": "2026-12-01T08:04:40Z",
-        "d": "rejected",
-        "why": "liquidity $30,346 < $40,000",
-        "ts": 1796113035.142707,
-        "p": 2.917e-05,
-        "u": 1796113827.7,
-        "age": 41.8
+        "age": 41.9
       }
     ]
   },
   "counters": {
-    "cycles": 12436,
-    "pools_scanned": 1746449,
-    "unique_pools": 20003,
-    "prefilter_rejected": 358211,
-    "safety_rejected": 7084,
+    "cycles": 12438,
+    "pools_scanned": 1746699,
+    "unique_pools": 20005,
+    "prefilter_rejected": 358239,
+    "safety_rejected": 7085,
     "scored": 12824,
     "buys": 284,
     "sells": 307
   },
   "last_scan_sources": {
     "ds_search": 15,
-    "trending_5m": 18,
-    "trending_1h": 13,
+    "trending_5m": 16,
+    "trending_1h": 17,
     "ds_boosts": 20,
     "ds_boosts_top": 2,
     "ds_profiles": 18,
@@ -3488,6 +3488,294 @@
   "trade_events": [],
   "scanner": [
     {
+      "t": "2026-12-01 09:47:20 CET",
+      "ts": 1796114840.0,
+      "kind": "Rejected",
+      "symbol": "Cupsey",
+      "reason": "mcap $2,099 < $8,000 (early)",
+      "text": "Cupsey (pump-fun) - mcap $2,099 < $8,000 (early)",
+      "curve": false
+    },
+    {
+      "t": "2026-12-01 09:47:20 CET",
+      "ts": 1796114840.0,
+      "kind": "Rejected",
+      "symbol": "GTA6",
+      "reason": "mcap $2,056 < $8,000 (early)",
+      "text": "GTA6 Coin (pump-fun) - mcap $2,056 < $8,000 (early)",
+      "curve": false
+    },
+    {
+      "t": "2026-12-01 09:47:20 CET",
+      "ts": 1796114840.0,
+      "kind": "Rejected",
+      "symbol": "KRUSTY",
+      "reason": "liquidity $1,853 < $40,000",
+      "text": "KRUSTY (pumpswap) - liquidity $1,853 < $40,000",
+      "curve": false
+    },
+    {
+      "t": "2026-12-01 09:47:20 CET",
+      "ts": 1796114840.0,
+      "kind": "Rejected",
+      "symbol": "Shawty",
+      "reason": "liquidity $1,884 < $40,000",
+      "text": "Shawty (pumpswap) - liquidity $1,884 < $40,000",
+      "curve": false
+    },
+    {
+      "t": "2026-12-01 09:47:20 CET",
+      "ts": 1796114840.0,
+      "kind": "Rejected",
+      "symbol": "Billie",
+      "reason": "liquidity $2,330 < $40,000",
+      "text": "Billie (pumpswap) - liquidity $2,330 < $40,000",
+      "curve": false
+    },
+    {
+      "t": "2026-12-01 09:47:20 CET",
+      "ts": 1796114840.0,
+      "kind": "Rejected",
+      "symbol": "KarenBench",
+      "reason": "liquidity $2,609 < $40,000",
+      "text": "KarenBench (pumpswap) - liquidity $2,609 < $40,000",
+      "curve": false
+    },
+    {
+      "t": "2026-12-01 09:47:20 CET",
+      "ts": 1796114840.0,
+      "kind": "Rejected",
+      "symbol": "Pump",
+      "reason": "impersonates Pump (mint is not the official one)",
+      "text": "Pump (pumpswap) - impersonates Pump (mint is not the official one)",
+      "curve": false
+    },
+    {
+      "t": "2026-12-01 09:47:20 CET",
+      "ts": 1796114840.0,
+      "kind": "Rejected",
+      "symbol": "Echo",
+      "reason": "liquidity $5,197 < $40,000",
+      "text": "Echo (pumpswap) - liquidity $5,197 < $40,000",
+      "curve": false
+    },
+    {
+      "t": "2026-12-01 09:47:20 CET",
+      "ts": 1796114840.0,
+      "kind": "Rejected",
+      "symbol": "CHOC",
+      "reason": "liquidity $8,769 < $40,000",
+      "text": "CHOC (pumpswap) - liquidity $8,769 < $40,000",
+      "curve": false
+    },
+    {
+      "t": "2026-12-01 09:47:20 CET",
+      "ts": 1796114840.0,
+      "kind": "Rejected",
+      "symbol": "SOLMAN",
+      "reason": "liquidity $10,881 < $40,000",
+      "text": "SOLMAN (pumpswap) - liquidity $10,881 < $40,000",
+      "curve": false
+    },
+    {
+      "t": "2026-12-01 09:47:20 CET",
+      "ts": 1796114840.0,
+      "kind": "Rejected",
+      "symbol": "Haruka",
+      "reason": "liquidity $12,139 < $40,000",
+      "text": "Haruka  (pumpswap) - liquidity $12,139 < $40,000",
+      "curve": false
+    },
+    {
+      "t": "2026-12-01 09:47:20 CET",
+      "ts": 1796114840.0,
+      "kind": "Rejected",
+      "symbol": "Orange",
+      "reason": "liquidity $15,030 < $40,000",
+      "text": "Orange (pumpswap) - liquidity $15,030 < $40,000",
+      "curve": false
+    },
+    {
+      "t": "2026-12-01 09:47:20 CET",
+      "ts": 1796114840.0,
+      "kind": "Rejected",
+      "symbol": "TRUMP",
+      "reason": "official token TRUMP (not a memecoin)",
+      "text": "TRUMP (meteora) - official token TRUMP (not a memecoin)",
+      "curve": false
+    },
+    {
+      "t": "2026-12-01 09:46:59 CET",
+      "ts": 1796114819.0,
+      "kind": "Rejected",
+      "symbol": "LaMisery",
+      "reason": "pool age 2 min < 2 (early)",
+      "text": "LaMisery (pump-fun) - pool age 2 min < 2 (early)",
+      "curve": false
+    },
+    {
+      "t": "2026-12-01 09:46:59 CET",
+      "ts": 1796114819.0,
+      "kind": "Rejected",
+      "symbol": "KAI",
+      "reason": "pool age 2 min < 2 (early)",
+      "text": "KAI (pump-fun) - pool age 2 min < 2 (early)",
+      "curve": false
+    },
+    {
+      "t": "2026-12-01 09:46:47 CET",
+      "ts": 1796114807.0,
+      "kind": "Rejected",
+      "symbol": "Grok",
+      "reason": "RugCheck danger: Large Amount of LP Unlocked",
+      "text": "Grok Build - RugCheck danger: Large Amount of LP Unlocked",
+      "curve": false
+    },
+    {
+      "t": "2026-12-01 09:46:46 CET",
+      "ts": 1796114806.0,
+      "kind": "Rejected",
+      "symbol": "SOLVI",
+      "reason": "mcap $78 < $8,000 (early)",
+      "text": "SOLVI (pump-fun) - mcap $78 < $8,000 (early)",
+      "curve": false
+    },
+    {
+      "t": "2026-12-01 09:46:46 CET",
+      "ts": 1796114806.0,
+      "kind": "Rejected",
+      "symbol": "WEIRDCORE",
+      "reason": "unique buyers not reported (need 6 in 5m)",
+      "text": "WEIRDCORE (pump-fun) - unique buyers not reported (need 6 in 5m)",
+      "curve": false
+    },
+    {
+      "t": "2026-12-01 09:46:46 CET",
+      "ts": 1796114806.0,
+      "kind": "Rejected",
+      "symbol": "wif",
+      "reason": "impersonates wif (mint is not the official one)",
+      "text": "wif (pump-fun) - impersonates wif (mint is not the official one)",
+      "curve": false
+    },
+    {
+      "t": "2026-12-01 09:46:46 CET",
+      "ts": 1796114806.0,
+      "kind": "Rejected",
+      "symbol": "KRUSTY",
+      "reason": "liquidity $1,853 < $40,000",
+      "text": "KRUSTY (pumpswap) - liquidity $1,853 < $40,000",
+      "curve": false
+    },
+    {
+      "t": "2026-12-01 09:46:46 CET",
+      "ts": 1796114806.0,
+      "kind": "Rejected",
+      "symbol": "Shawty",
+      "reason": "liquidity $1,884 < $40,000",
+      "text": "Shawty (pumpswap) - liquidity $1,884 < $40,000",
+      "curve": false
+    },
+    {
+      "t": "2026-12-01 09:46:46 CET",
+      "ts": 1796114806.0,
+      "kind": "Rejected",
+      "symbol": "Billie",
+      "reason": "liquidity $2,330 < $40,000",
+      "text": "Billie (pumpswap) - liquidity $2,330 < $40,000",
+      "curve": false
+    },
+    {
+      "t": "2026-12-01 09:46:46 CET",
+      "ts": 1796114806.0,
+      "kind": "Rejected",
+      "symbol": "KarenBench",
+      "reason": "liquidity $2,609 < $40,000",
+      "text": "KarenBench (pumpswap) - liquidity $2,609 < $40,000",
+      "curve": false
+    },
+    {
+      "t": "2026-12-01 09:46:46 CET",
+      "ts": 1796114806.0,
+      "kind": "Rejected",
+      "symbol": "Pump",
+      "reason": "impersonates Pump (mint is not the official one)",
+      "text": "Pump (pumpswap) - impersonates Pump (mint is not the official one)",
+      "curve": false
+    },
+    {
+      "t": "2026-12-01 09:46:46 CET",
+      "ts": 1796114806.0,
+      "kind": "Rejected",
+      "symbol": "Echo",
+      "reason": "liquidity $5,197 < $40,000",
+      "text": "Echo (pumpswap) - liquidity $5,197 < $40,000",
+      "curve": false
+    },
+    {
+      "t": "2026-12-01 09:46:46 CET",
+      "ts": 1796114806.0,
+      "kind": "Rejected",
+      "symbol": "wizardcat",
+      "reason": "liquidity $9,272 < $40,000",
+      "text": "wizardcat (pumpswap) - liquidity $9,272 < $40,000",
+      "curve": false
+    },
+    {
+      "t": "2026-12-01 09:46:46 CET",
+      "ts": 1796114806.0,
+      "kind": "Rejected",
+      "symbol": "CHOC",
+      "reason": "liquidity $9,352 < $40,000",
+      "text": "CHOC (pumpswap) - liquidity $9,352 < $40,000",
+      "curve": false
+    },
+    {
+      "t": "2026-12-01 09:46:46 CET",
+      "ts": 1796114806.0,
+      "kind": "Rejected",
+      "symbol": "SOLMAN",
+      "reason": "liquidity $10,901 < $40,000",
+      "text": "SOLMAN (pumpswap) - liquidity $10,901 < $40,000",
+      "curve": false
+    },
+    {
+      "t": "2026-12-01 09:46:46 CET",
+      "ts": 1796114806.0,
+      "kind": "Rejected",
+      "symbol": "Haruka",
+      "reason": "liquidity $12,110 < $40,000",
+      "text": "Haruka  (pumpswap) - liquidity $12,110 < $40,000",
+      "curve": false
+    },
+    {
+      "t": "2026-12-01 09:46:46 CET",
+      "ts": 1796114806.0,
+      "kind": "Rejected",
+      "symbol": "Orange",
+      "reason": "liquidity $13,849 < $40,000",
+      "text": "Orange (pumpswap) - liquidity $13,849 < $40,000",
+      "curve": false
+    },
+    {
+      "t": "2026-12-01 09:46:46 CET",
+      "ts": 1796114806.0,
+      "kind": "Rejected",
+      "symbol": "Santaro",
+      "reason": "liquidity $15,642 < $40,000",
+      "text": "Santaro (pumpswap) - liquidity $15,642 < $40,000",
+      "curve": false
+    },
+    {
+      "t": "2026-12-01 09:46:46 CET",
+      "ts": 1796114806.0,
+      "kind": "Rejected",
+      "symbol": "🇺🇸",
+      "reason": "liquidity $16,561 < $40,000",
+      "text": "🇺🇸 (pumpswap) - liquidity $16,561 < $40,000",
+      "curve": false
+    },
+    {
       "t": "2026-12-01 09:46:24 CET",
       "ts": 1796114784.0,
       "kind": "Rejected",
@@ -3557,301 +3845,31 @@
       "symbol": "SOLMAN",
       "reason": "liquidity $11,026 < $40,000",
       "text": "SOLMAN (pumpswap) - liquidity $11,026 < $40,000",
-      "curve": false
-    },
-    {
-      "t": "2026-12-01 09:46:24 CET",
-      "ts": 1796114784.0,
-      "kind": "Rejected",
-      "symbol": "Haruka",
-      "reason": "liquidity $11,324 < $40,000",
-      "text": "Haruka  (pumpswap) - liquidity $11,324 < $40,000",
-      "curve": false
-    },
-    {
-      "t": "2026-12-01 09:46:24 CET",
-      "ts": 1796114784.0,
-      "kind": "Rejected",
-      "symbol": "Orange",
-      "reason": "liquidity $13,835 < $40,000",
-      "text": "Orange (pumpswap) - liquidity $13,835 < $40,000",
-      "curve": false
-    },
-    {
-      "t": "2026-12-01 09:46:09 CET",
-      "ts": 1796114769.0,
-      "kind": "Rejected",
-      "symbol": "SLOPOGANDA",
-      "reason": "pool age 1 min < 2 (early)",
-      "text": "SLOPOGANDA (pump-fun) - pool age 1 min < 2 (early)",
-      "curve": false
-    },
-    {
-      "t": "2026-12-01 09:46:09 CET",
-      "ts": 1796114769.0,
-      "kind": "Rejected",
-      "symbol": "LTI",
-      "reason": "pool age 1 min < 2 (early)",
-      "text": "LTI (pump-fun) - pool age 1 min < 2 (early)",
-      "curve": false
-    },
-    {
-      "t": "2026-12-01 09:46:09 CET",
-      "ts": 1796114769.0,
-      "kind": "Rejected",
-      "symbol": "KRUSTY",
-      "reason": "liquidity $9,844 < $40,000",
-      "text": "KRUSTY (pumpswap) - liquidity $9,844 < $40,000",
-      "curve": false
-    },
-    {
-      "t": "2026-12-01 09:46:09 CET",
-      "ts": 1796114769.0,
-      "kind": "Rejected",
-      "symbol": "TIT",
-      "reason": "pool age 1 min < 2 (early)",
-      "text": "TIT (pump-fun) - pool age 1 min < 2 (early)",
-      "curve": false
-    },
-    {
-      "t": "2026-12-01 09:46:09 CET",
-      "ts": 1796114769.0,
-      "kind": "Rejected",
-      "symbol": "KAI",
-      "reason": "pool age 1 min < 2 (early)",
-      "text": "KAI (pump-fun) - pool age 1 min < 2 (early)",
-      "curve": false
-    },
-    {
-      "t": "2026-12-01 09:46:09 CET",
-      "ts": 1796114769.0,
-      "kind": "Rejected",
-      "symbol": "BootyXmas",
-      "reason": "pool age 1 min < 2 (early)",
-      "text": "BootyXmas (pump-fun) - pool age 1 min < 2 (early)",
-      "curve": false
-    },
-    {
-      "t": "2026-12-01 09:46:09 CET",
-      "ts": 1796114769.0,
-      "kind": "Rejected",
-      "symbol": "sol",
-      "reason": "impersonates sol (mint is not the official one)",
-      "text": "sol (pump-fun) - impersonates sol (mint is not the official one)",
-      "curve": false
-    },
-    {
-      "t": "2026-12-01 09:46:09 CET",
-      "ts": 1796114769.0,
-      "kind": "Rejected",
-      "symbol": "FHC",
-      "reason": "pool age 1 min < 2 (early)",
-      "text": "FHC (pump-fun) - pool age 1 min < 2 (early)",
-      "curve": false
-    },
-    {
-      "t": "2026-12-01 09:46:09 CET",
-      "ts": 1796114769.0,
-      "kind": "Rejected",
-      "symbol": "SX",
-      "reason": "pool age 1 min < 2 (early)",
-      "text": "SX (pump-fun) - pool age 1 min < 2 (early)",
-      "curve": false
-    },
-    {
-      "t": "2026-12-01 09:45:45 CET",
-      "ts": 1796114745.0,
-      "kind": "Rejected",
-      "symbol": "KRUSTY",
-      "reason": "liquidity $1,853 < $40,000",
-      "text": "KRUSTY (pumpswap) - liquidity $1,853 < $40,000",
-      "curve": false
-    },
-    {
-      "t": "2026-12-01 09:45:45 CET",
-      "ts": 1796114745.0,
-      "kind": "Rejected",
-      "symbol": "Shawty",
-      "reason": "liquidity $1,884 < $40,000",
-      "text": "Shawty (pumpswap) - liquidity $1,884 < $40,000",
-      "curve": false
-    },
-    {
-      "t": "2026-12-01 09:45:45 CET",
-      "ts": 1796114745.0,
-      "kind": "Rejected",
-      "symbol": "Billie",
-      "reason": "liquidity $2,330 < $40,000",
-      "text": "Billie (pumpswap) - liquidity $2,330 < $40,000",
-      "curve": false
-    },
-    {
-      "t": "2026-12-01 09:45:45 CET",
-      "ts": 1796114745.0,
-      "kind": "Rejected",
-      "symbol": "KarenBench",
-      "reason": "liquidity $2,609 < $40,000",
-      "text": "KarenBench (pumpswap) - liquidity $2,609 < $40,000",
-      "curve": false
-    },
-    {
-      "t": "2026-12-01 09:45:45 CET",
-      "ts": 1796114745.0,
-      "kind": "Rejected",
-      "symbol": "Pump",
-      "reason": "impersonates Pump (mint is not the official one)",
-      "text": "Pump (pumpswap) - impersonates Pump (mint is not the official one)",
-      "curve": false
-    },
-    {
-      "t": "2026-12-01 09:45:45 CET",
-      "ts": 1796114745.0,
-      "kind": "Rejected",
-      "symbol": "Echo",
-      "reason": "liquidity $5,197 < $40,000",
-      "text": "Echo (pumpswap) - liquidity $5,197 < $40,000",
-      "curve": false
-    },
-    {
-      "t": "2026-12-01 09:45:45 CET",
-      "ts": 1796114745.0,
-      "kind": "Rejected",
-      "symbol": "CHOC",
-      "reason": "liquidity $9,977 < $40,000",
-      "text": "CHOC (pumpswap) - liquidity $9,977 < $40,000",
-      "curve": false
-    },
-    {
-      "t": "2026-12-01 09:45:45 CET",
-      "ts": 1796114745.0,
-      "kind": "Rejected",
-      "symbol": "SOLMAN",
-      "reason": "liquidity $11,026 < $40,000",
-      "text": "SOLMAN (pumpswap) - liquidity $11,026 < $40,000",
-      "curve": false
-    },
-    {
-      "t": "2026-12-01 09:45:45 CET",
-      "ts": 1796114745.0,
-      "kind": "Rejected",
-      "symbol": "Haruka",
-      "reason": "liquidity $11,488 < $40,000",
-      "text": "Haruka  (pumpswap) - liquidity $11,488 < $40,000",
-      "curve": false
-    },
-    {
-      "t": "2026-12-01 09:45:45 CET",
-      "ts": 1796114745.0,
-      "kind": "Rejected",
-      "symbol": "Orange",
-      "reason": "liquidity $13,816 < $40,000",
-      "text": "Orange (pumpswap) - liquidity $13,816 < $40,000",
-      "curve": false
-    },
-    {
-      "t": "2026-12-01 09:45:25 CET",
-      "ts": 1796114725.0,
-      "kind": "Rejected",
-      "symbol": "KRUSTY",
-      "reason": "liquidity $1,853 < $40,000",
-      "text": "KRUSTY (pumpswap) - liquidity $1,853 < $40,000",
-      "curve": false
-    },
-    {
-      "t": "2026-12-01 09:45:25 CET",
-      "ts": 1796114725.0,
-      "kind": "Rejected",
-      "symbol": "Shawty",
-      "reason": "liquidity $1,884 < $40,000",
-      "text": "Shawty (pumpswap) - liquidity $1,884 < $40,000",
-      "curve": false
-    },
-    {
-      "t": "2026-12-01 09:45:25 CET",
-      "ts": 1796114725.0,
-      "kind": "Rejected",
-      "symbol": "Billie",
-      "reason": "liquidity $2,330 < $40,000",
-      "text": "Billie (pumpswap) - liquidity $2,330 < $40,000",
-      "curve": false
-    },
-    {
-      "t": "2026-12-01 09:45:25 CET",
-      "ts": 1796114725.0,
-      "kind": "Rejected",
-      "symbol": "KarenBench",
-      "reason": "liquidity $2,609 < $40,000",
-      "text": "KarenBench (pumpswap) - liquidity $2,609 < $40,000",
-      "curve": false
-    },
-    {
-      "t": "2026-12-01 09:45:25 CET",
-      "ts": 1796114725.0,
-      "kind": "Rejected",
-      "symbol": "Pump",
-      "reason": "impersonates Pump (mint is not the official one)",
-      "text": "Pump (pumpswap) - impersonates Pump (mint is not the official one)",
-      "curve": false
-    },
-    {
-      "t": "2026-12-01 09:45:25 CET",
-      "ts": 1796114725.0,
-      "kind": "Rejected",
-      "symbol": "Echo",
-      "reason": "liquidity $5,197 < $40,000",
-      "text": "Echo (pumpswap) - liquidity $5,197 < $40,000",
-      "curve": false
-    },
-    {
-      "t": "2026-12-01 09:45:25 CET",
-      "ts": 1796114725.0,
-      "kind": "Rejected",
-      "symbol": "CHOC",
-      "reason": "liquidity $10,262 < $40,000",
-      "text": "CHOC (pumpswap) - liquidity $10,262 < $40,000",
-      "curve": false
-    },
-    {
-      "t": "2026-12-01 09:45:25 CET",
-      "ts": 1796114725.0,
-      "kind": "Rejected",
-      "symbol": "SOLMAN",
-      "reason": "liquidity $10,918 < $40,000",
-      "text": "SOLMAN (pumpswap) - liquidity $10,918 < $40,000",
-      "curve": false
-    },
-    {
-      "t": "2026-12-01 09:45:25 CET",
-      "ts": 1796114725.0,
-      "kind": "Rejected",
-      "symbol": "Haruka",
-      "reason": "liquidity $11,212 < $40,000",
-      "text": "Haruka  (pumpswap) - liquidity $11,212 < $40,000",
-      "curve": false
-    },
-    {
-      "t": "2026-12-01 09:45:25 CET",
-      "ts": 1796114725.0,
-      "kind": "Rejected",
-      "symbol": "Orange",
-      "reason": "liquidity $13,870 < $40,000",
-      "text": "Orange (pumpswap) - liquidity $13,870 < $40,000",
-      "curve": false
-    },
-    {
-      "t": "2026-12-01 09:44:58 CET",
-      "ts": 1796114698.0,
-      "kind": "Rejected",
-      "symbol": "PORKI",
-      "reason": "pool age 2 min < 2 (early)",
-      "text": "PORKI (pump-fun) - pool age 2 min < 2 (early)",
       "curve": false
     }
   ],
   "scanner_highlights": [
     {
-      "t": "2026-12-01 09:46:24 CET",
-      "ts": 1796114784.0,
+      "t": "2026-12-01 09:47:20 CET",
+      "ts": 1796114840.0,
+      "kind": "Rejected",
+      "symbol": "Cupsey",
+      "reason": "mcap $2,099 < $8,000 (early)",
+      "text": "Cupsey (pump-fun) - mcap $2,099 < $8,000 (early)",
+      "curve": false
+    },
+    {
+      "t": "2026-12-01 09:47:20 CET",
+      "ts": 1796114840.0,
+      "kind": "Rejected",
+      "symbol": "GTA6",
+      "reason": "mcap $2,056 < $8,000 (early)",
+      "text": "GTA6 Coin (pump-fun) - mcap $2,056 < $8,000 (early)",
+      "curve": false
+    },
+    {
+      "t": "2026-12-01 09:47:20 CET",
+      "ts": 1796114840.0,
       "kind": "Rejected",
       "symbol": "KRUSTY",
       "reason": "liquidity $1,853 < $40,000",
@@ -3859,8 +3877,8 @@
       "curve": false
     },
     {
-      "t": "2026-12-01 09:46:24 CET",
-      "ts": 1796114784.0,
+      "t": "2026-12-01 09:47:20 CET",
+      "ts": 1796114840.0,
       "kind": "Rejected",
       "symbol": "Shawty",
       "reason": "liquidity $1,884 < $40,000",
@@ -3868,8 +3886,8 @@
       "curve": false
     },
     {
-      "t": "2026-12-01 09:46:24 CET",
-      "ts": 1796114784.0,
+      "t": "2026-12-01 09:47:20 CET",
+      "ts": 1796114840.0,
       "kind": "Rejected",
       "symbol": "Billie",
       "reason": "liquidity $2,330 < $40,000",
@@ -3877,8 +3895,8 @@
       "curve": false
     },
     {
-      "t": "2026-12-01 09:46:24 CET",
-      "ts": 1796114784.0,
+      "t": "2026-12-01 09:47:20 CET",
+      "ts": 1796114840.0,
       "kind": "Rejected",
       "symbol": "KarenBench",
       "reason": "liquidity $2,609 < $40,000",
@@ -3886,8 +3904,8 @@
       "curve": false
     },
     {
-      "t": "2026-12-01 09:46:24 CET",
-      "ts": 1796114784.0,
+      "t": "2026-12-01 09:47:20 CET",
+      "ts": 1796114840.0,
       "kind": "Rejected",
       "symbol": "Pump",
       "reason": "impersonates Pump (mint is not the official one)",
@@ -3895,8 +3913,8 @@
       "curve": false
     },
     {
-      "t": "2026-12-01 09:46:24 CET",
-      "ts": 1796114784.0,
+      "t": "2026-12-01 09:47:20 CET",
+      "ts": 1796114840.0,
       "kind": "Rejected",
       "symbol": "Echo",
       "reason": "liquidity $5,197 < $40,000",
@@ -3904,125 +3922,107 @@
       "curve": false
     },
     {
-      "t": "2026-12-01 09:46:24 CET",
-      "ts": 1796114784.0,
+      "t": "2026-12-01 09:47:20 CET",
+      "ts": 1796114840.0,
       "kind": "Rejected",
       "symbol": "CHOC",
-      "reason": "liquidity $9,130 < $40,000",
-      "text": "CHOC (pumpswap) - liquidity $9,130 < $40,000",
+      "reason": "liquidity $8,769 < $40,000",
+      "text": "CHOC (pumpswap) - liquidity $8,769 < $40,000",
       "curve": false
     },
     {
-      "t": "2026-12-01 09:46:24 CET",
-      "ts": 1796114784.0,
+      "t": "2026-12-01 09:47:20 CET",
+      "ts": 1796114840.0,
       "kind": "Rejected",
       "symbol": "SOLMAN",
-      "reason": "liquidity $11,026 < $40,000",
-      "text": "SOLMAN (pumpswap) - liquidity $11,026 < $40,000",
+      "reason": "liquidity $10,881 < $40,000",
+      "text": "SOLMAN (pumpswap) - liquidity $10,881 < $40,000",
       "curve": false
     },
     {
-      "t": "2026-12-01 09:46:24 CET",
-      "ts": 1796114784.0,
+      "t": "2026-12-01 09:47:20 CET",
+      "ts": 1796114840.0,
       "kind": "Rejected",
       "symbol": "Haruka",
-      "reason": "liquidity $11,324 < $40,000",
-      "text": "Haruka  (pumpswap) - liquidity $11,324 < $40,000",
+      "reason": "liquidity $12,139 < $40,000",
+      "text": "Haruka  (pumpswap) - liquidity $12,139 < $40,000",
       "curve": false
     },
     {
-      "t": "2026-12-01 09:46:24 CET",
-      "ts": 1796114784.0,
+      "t": "2026-12-01 09:47:20 CET",
+      "ts": 1796114840.0,
       "kind": "Rejected",
       "symbol": "Orange",
-      "reason": "liquidity $13,835 < $40,000",
-      "text": "Orange (pumpswap) - liquidity $13,835 < $40,000",
+      "reason": "liquidity $15,030 < $40,000",
+      "text": "Orange (pumpswap) - liquidity $15,030 < $40,000",
       "curve": false
     },
     {
-      "t": "2026-12-01 09:46:09 CET",
-      "ts": 1796114769.0,
+      "t": "2026-12-01 09:47:20 CET",
+      "ts": 1796114840.0,
       "kind": "Rejected",
-      "symbol": "SLOPOGANDA",
-      "reason": "pool age 1 min < 2 (early)",
-      "text": "SLOPOGANDA (pump-fun) - pool age 1 min < 2 (early)",
+      "symbol": "TRUMP",
+      "reason": "official token TRUMP (not a memecoin)",
+      "text": "TRUMP (meteora) - official token TRUMP (not a memecoin)",
       "curve": false
     },
     {
-      "t": "2026-12-01 09:46:09 CET",
-      "ts": 1796114769.0,
+      "t": "2026-12-01 09:46:59 CET",
+      "ts": 1796114819.0,
       "kind": "Rejected",
-      "symbol": "LTI",
-      "reason": "pool age 1 min < 2 (early)",
-      "text": "LTI (pump-fun) - pool age 1 min < 2 (early)",
+      "symbol": "LaMisery",
+      "reason": "pool age 2 min < 2 (early)",
+      "text": "LaMisery (pump-fun) - pool age 2 min < 2 (early)",
       "curve": false
     },
     {
-      "t": "2026-12-01 09:46:09 CET",
-      "ts": 1796114769.0,
-      "kind": "Rejected",
-      "symbol": "KRUSTY",
-      "reason": "liquidity $9,844 < $40,000",
-      "text": "KRUSTY (pumpswap) - liquidity $9,844 < $40,000",
-      "curve": false
-    },
-    {
-      "t": "2026-12-01 09:46:09 CET",
-      "ts": 1796114769.0,
-      "kind": "Rejected",
-      "symbol": "TIT",
-      "reason": "pool age 1 min < 2 (early)",
-      "text": "TIT (pump-fun) - pool age 1 min < 2 (early)",
-      "curve": false
-    },
-    {
-      "t": "2026-12-01 09:46:09 CET",
-      "ts": 1796114769.0,
+      "t": "2026-12-01 09:46:59 CET",
+      "ts": 1796114819.0,
       "kind": "Rejected",
       "symbol": "KAI",
-      "reason": "pool age 1 min < 2 (early)",
-      "text": "KAI (pump-fun) - pool age 1 min < 2 (early)",
+      "reason": "pool age 2 min < 2 (early)",
+      "text": "KAI (pump-fun) - pool age 2 min < 2 (early)",
       "curve": false
     },
     {
-      "t": "2026-12-01 09:46:09 CET",
-      "ts": 1796114769.0,
+      "t": "2026-12-01 09:46:47 CET",
+      "ts": 1796114807.0,
       "kind": "Rejected",
-      "symbol": "BootyXmas",
-      "reason": "pool age 1 min < 2 (early)",
-      "text": "BootyXmas (pump-fun) - pool age 1 min < 2 (early)",
+      "symbol": "Grok",
+      "reason": "RugCheck danger: Large Amount of LP Unlocked",
+      "text": "Grok Build - RugCheck danger: Large Amount of LP Unlocked",
       "curve": false
     },
     {
-      "t": "2026-12-01 09:46:09 CET",
-      "ts": 1796114769.0,
+      "t": "2026-12-01 09:46:46 CET",
+      "ts": 1796114806.0,
       "kind": "Rejected",
-      "symbol": "sol",
-      "reason": "impersonates sol (mint is not the official one)",
-      "text": "sol (pump-fun) - impersonates sol (mint is not the official one)",
+      "symbol": "SOLVI",
+      "reason": "mcap $78 < $8,000 (early)",
+      "text": "SOLVI (pump-fun) - mcap $78 < $8,000 (early)",
       "curve": false
     },
     {
-      "t": "2026-12-01 09:46:09 CET",
-      "ts": 1796114769.0,
+      "t": "2026-12-01 09:46:46 CET",
+      "ts": 1796114806.0,
       "kind": "Rejected",
-      "symbol": "FHC",
-      "reason": "pool age 1 min < 2 (early)",
-      "text": "FHC (pump-fun) - pool age 1 min < 2 (early)",
+      "symbol": "WEIRDCORE",
+      "reason": "unique buyers not reported (need 6 in 5m)",
+      "text": "WEIRDCORE (pump-fun) - unique buyers not reported (need 6 in 5m)",
       "curve": false
     },
     {
-      "t": "2026-12-01 09:46:09 CET",
-      "ts": 1796114769.0,
+      "t": "2026-12-01 09:46:46 CET",
+      "ts": 1796114806.0,
       "kind": "Rejected",
-      "symbol": "SX",
-      "reason": "pool age 1 min < 2 (early)",
-      "text": "SX (pump-fun) - pool age 1 min < 2 (early)",
+      "symbol": "wif",
+      "reason": "impersonates wif (mint is not the official one)",
+      "text": "wif (pump-fun) - impersonates wif (mint is not the official one)",
       "curve": false
     },
     {
-      "t": "2026-12-01 09:45:45 CET",
-      "ts": 1796114745.0,
+      "t": "2026-12-01 09:46:46 CET",
+      "ts": 1796114806.0,
       "kind": "Rejected",
       "symbol": "KRUSTY",
       "reason": "liquidity $1,853 < $40,000",
@@ -4030,8 +4030,8 @@
       "curve": false
     },
     {
-      "t": "2026-12-01 09:45:45 CET",
-      "ts": 1796114745.0,
+      "t": "2026-12-01 09:46:46 CET",
+      "ts": 1796114806.0,
       "kind": "Rejected",
       "symbol": "Shawty",
       "reason": "liquidity $1,884 < $40,000",
@@ -4039,8 +4039,8 @@
       "curve": false
     },
     {
-      "t": "2026-12-01 09:45:45 CET",
-      "ts": 1796114745.0,
+      "t": "2026-12-01 09:46:46 CET",
+      "ts": 1796114806.0,
       "kind": "Rejected",
       "symbol": "Billie",
       "reason": "liquidity $2,330 < $40,000",
@@ -4048,8 +4048,8 @@
       "curve": false
     },
     {
-      "t": "2026-12-01 09:45:45 CET",
-      "ts": 1796114745.0,
+      "t": "2026-12-01 09:46:46 CET",
+      "ts": 1796114806.0,
       "kind": "Rejected",
       "symbol": "KarenBench",
       "reason": "liquidity $2,609 < $40,000",
@@ -4057,8 +4057,8 @@
       "curve": false
     },
     {
-      "t": "2026-12-01 09:45:45 CET",
-      "ts": 1796114745.0,
+      "t": "2026-12-01 09:46:46 CET",
+      "ts": 1796114806.0,
       "kind": "Rejected",
       "symbol": "Pump",
       "reason": "impersonates Pump (mint is not the official one)",
@@ -4066,8 +4066,8 @@
       "curve": false
     },
     {
-      "t": "2026-12-01 09:45:45 CET",
-      "ts": 1796114745.0,
+      "t": "2026-12-01 09:46:46 CET",
+      "ts": 1796114806.0,
       "kind": "Rejected",
       "symbol": "Echo",
       "reason": "liquidity $5,197 < $40,000",
@@ -4075,7 +4075,7 @@
       "curve": false
     }
   ],
-  "curve_skips": 230,
+  "curve_skips": 229,
   "equity_history": [
     {
       "t": 1795880587.1879077,
@@ -5878,12 +5878,6 @@
       "eur": 173.3786
     },
     {
-      "t": 1796096716.446457,
-      "t_label": "2026-12-01 04:45:16 CET",
-      "usd": 196.1123,
-      "eur": 177.4451
-    },
-    {
       "t": 1796096736.7155886,
       "t_label": "2026-12-01 04:45:36 CET",
       "usd": 196.1123,
@@ -7076,6 +7070,12 @@
       "t_label": "2026-12-01 09:45:30 CET",
       "usd": 194.3135,
       "eur": 175.8175
+    },
+    {
+      "t": 1796114795.490779,
+      "t_label": "2026-12-01 09:46:35 CET",
+      "usd": 194.3135,
+      "eur": 175.8175
     }
   ],
   "agents": {
@@ -7085,34 +7085,34 @@
       "name": "Speed",
       "title": "Latenz",
       "new_to_buy_s": null,
-      "discovery_s": 63.785,
-      "seen_to_score_s": 28.987,
+      "discovery_s": 65.789,
+      "seen_to_score_s": 27.355,
       "score_to_fill_s": null,
       "price_s": null,
       "price_stale_s": null,
       "stop_to_sell_s": null,
-      "bot_to_phone_s": 0.119,
+      "bot_to_phone_s": 0.111,
       "cmd_to_ack_s": null,
       "cmd_to_fill_s": null,
       "quote_s": null,
       "confirm_s": null,
       "n_discovery": 200,
       "n_buys": 0,
-      "updated_ts": 1796114784.0909538,
+      "updated_ts": 1796114846.0890088,
       "stages": {
         "discovery": {
-          "p50_s": 63.785,
-          "p95_s": 96.976,
+          "p50_s": 65.789,
+          "p95_s": 101.984,
           "max_s": 1126.241,
-          "last_s": 75.645,
+          "last_s": 94.176,
           "n": 200
         },
         "seen_to_score": {
-          "p50_s": 28.987,
+          "p50_s": 27.355,
           "p95_s": 2040.356,
           "max_s": 3025.689,
-          "last_s": 3.445,
-          "n": 48
+          "last_s": 1.15,
+          "n": 49
         },
         "score_to_fill": {
           "p50_s": 0,
@@ -7164,10 +7164,10 @@
           "n": 0
         },
         "bot_to_phone": {
-          "p50_s": 0.119,
-          "p95_s": 0.909,
-          "max_s": 1.958,
-          "last_s": 0.211,
+          "p50_s": 0.111,
+          "p95_s": 0.228,
+          "max_s": 0.328,
+          "last_s": 0.108,
           "n": 200
         },
         "event_to_phone": {
@@ -7200,13 +7200,23 @@
     "scanner": {
       "name": "Scanner",
       "title": "Scanning",
-      "token": "KRUSTY",
-      "pill": "124 pools",
+      "token": "Cupsey",
+      "pill": "126 pools",
       "pill_kind": "blue",
-      "detail": "20,003 unique pools",
-      "pools": 124,
-      "unique": 20003,
+      "detail": "20,005 unique pools",
+      "pools": 126,
+      "unique": 20005,
       "filters": [
+        {
+          "symbol": "Cupsey",
+          "text": "mcap $2,099 < $8,000 (early)",
+          "kind": "Rejected"
+        },
+        {
+          "symbol": "GTA6",
+          "text": "mcap $2,056 < $8,000 (early)",
+          "kind": "Rejected"
+        },
         {
           "symbol": "KRUSTY",
           "text": "liq < $4k",
@@ -7236,16 +7246,6 @@
           "symbol": "Echo",
           "text": "liq < $4k",
           "kind": "Rejected"
-        },
-        {
-          "symbol": "CHOC",
-          "text": "liq < $4k",
-          "kind": "Rejected"
-        },
-        {
-          "symbol": "SOLMAN",
-          "text": "liq < $4k",
-          "kind": "Rejected"
         }
       ]
     },
@@ -7259,7 +7259,7 @@
       "score": null,
       "passed": false,
       "status": "idle",
-      "rejected": 365295
+      "rejected": 365324
     },
     "executor": {
       "name": "Executor",
@@ -7454,11 +7454,11 @@
   "modules": [
     {
       "name": "Scanner",
-      "detail": "20003 Pools · 12436 Scans · Watch 369 · Graduiert 650 · letzter Scan: ds_search 15 · trending_5m 18 · trending_1h 13 · ds_boosts 20 · ds_boosts_top 2 · ds_profiles 18 · watchlist 38"
+      "detail": "20005 Pools · 12438 Scans · Watch 369 · Graduiert 650 · letzter Scan: ds_search 15 · trending_5m 16 · trending_1h 17 · ds_boosts 20 · ds_boosts_top 2 · ds_profiles 18 · watchlist 38"
     },
     {
       "name": "Analyst",
-      "detail": "12824 bewertet · 365295 abgelehnt"
+      "detail": "12824 bewertet · 365324 abgelehnt"
     },
     {
       "name": "Brain",
@@ -7689,27 +7689,27 @@
         "symbol": "GROKTIMUS",
         "pool": "2ubbtHUHAP2oQd9619SKz3nQCFXWSfLQYn4MoPNYQZJf",
         "dex": "pumpswap",
-        "origin": "trending_5m",
-        "ts": 1796114746.6623437,
-        "liq": 78648,
-        "mc": 1034280,
-        "age_min": 2063.7,
-        "score": 78,
+        "origin": "trending_1h",
+        "ts": 1796114807.9345975,
+        "liq": 79508,
+        "mc": 1040444,
+        "age_min": 2064.7,
+        "score": 79,
         "subs": {
           "security": 100,
           "liquidity": 53,
           "momentum": 66,
           "entry_timing": 80,
           "holders": 80,
-          "organic": 66,
+          "organic": 78,
           "manipulation": 100,
           "social": 60
         },
         "why": [
           "Sicherheit: Authorities ok, LP 100% gesperrt, 0 RugCheck-Risiken",
-          "Liquidität $78,648 (8% der MC)",
-          "Momentum: 5m 8.266%, 1h -16.214%",
-          "Einstieg: 1h -16%, 6h -39%, +7% über 30-min-Tief",
+          "Liquidität $79,508 (8% der MC)",
+          "Momentum: 5m 8.911%, 1h -15.714%",
+          "Einstieg: 1h -16%, 6h -39%, +5% über 30-min-Tief",
           "Holder: Top-10 16%",
           "X-Narrativ: GROKTIMUS (schwaches Signal)"
         ],
@@ -7717,7 +7717,7 @@
         "sufficient": true,
         "missing": [],
         "signal": false,
-        "no_signal_why": "Score 78 < 80",
+        "no_signal_why": "Score 79 < 80",
         "deep": true
       },
       {
@@ -8175,6 +8175,412 @@
     ],
     "rejected": [
       {
+        "mint": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+        "symbol": "TRUMP",
+        "pool": "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
+        "dex": "meteora",
+        "origin": "trending_1h",
+        "liq": 3477082,
+        "mc": 227732611,
+        "ts": 1796114840.118712,
+        "stage": "prefilter",
+        "reasons": [
+          "official token TRUMP (not a memecoin)"
+        ]
+      },
+      {
+        "mint": "6BDL3vJ3sL7apoqRXjqKCUJiiJqdC6kTVy9mXs1ppump",
+        "symbol": "LaMisery",
+        "pool": "CJ5exKa4CuzowSYdmVX6UsVEhXW7YbmAbtn157YYMy7N",
+        "dex": "pump-fun",
+        "origin": "new",
+        "liq": 1460,
+        "mc": 3604,
+        "ts": 1796114819.1907544,
+        "stage": "prefilter",
+        "reasons": [
+          "pool age 2 min < 2 (early)"
+        ]
+      },
+      {
+        "mint": "HCJiwpVC3FFtumVRMvqUt1rvyC4pggNiM6GPiVf9pump",
+        "symbol": "KAI",
+        "pool": "5QPfAdx1hGS42nEcsagMgTseieuA6oyfoESebezEKixP",
+        "dex": "pump-fun",
+        "origin": "new",
+        "liq": 2265,
+        "mc": 2971,
+        "ts": 1796114819.184726,
+        "stage": "prefilter",
+        "reasons": [
+          "pool age 2 min < 2 (early)"
+        ]
+      },
+      {
+        "mint": "BJ2Wqk1kZJST6Jwevco1ZcxfVL81K5j89afcWJ3ZyE6w",
+        "symbol": "Grok Build",
+        "pool": "9jAPNzPoKAk4vtbboHoofodsFEyhS5gZpasJcubHgjHD",
+        "dex": "pumpswap",
+        "origin": "trending_5m",
+        "liq": 113316,
+        "mc": 62359,
+        "ts": 1796114807.9438572,
+        "stage": "safety",
+        "reasons": [
+          "RugCheck danger: Large Amount of LP Unlocked"
+        ]
+      },
+      {
+        "mint": "4kkEnsmfn8dMjB1AAv6whZhG88jFHUyZa2FNiwhCpump",
+        "symbol": "SOLVI",
+        "pool": "A4hWUH6C21bofSM2aZF4K7SiR9dmx4dMNcMyJMMwFX2f",
+        "dex": "pump-fun",
+        "origin": "watchlist",
+        "liq": 0,
+        "mc": 78,
+        "ts": 1796114806.9436333,
+        "stage": "prefilter",
+        "reasons": [
+          "mcap $78 < $8,000 (early)"
+        ]
+      },
+      {
+        "mint": "5Bca3oUBDCawrf5WCShW25d2jLJ6hVLXXTn9kpLspump",
+        "symbol": "WEIRDCORE",
+        "pool": "EGcKRFpW3MKcvvJA9JWUJdCJBCkPpgujnP97ScNS6Sd2",
+        "dex": "pump-fun",
+        "origin": "ds_profiles",
+        "liq": 0,
+        "mc": 15405,
+        "ts": 1796114806.938998,
+        "stage": "prefilter",
+        "reasons": [
+          "unique buyers not reported (need 6 in 5m)"
+        ]
+      },
+      {
+        "mint": "CGKAZKWmVzXMEPoTQCtAi6cBKpk7iZ3wADMopwe2pump",
+        "symbol": "wif",
+        "pool": "FYM9Uu3B2RJu4EG11STmDKwe2hUeeqrWGa7EgEZA7R16",
+        "dex": "pump-fun",
+        "origin": "ds_profiles",
+        "liq": 0,
+        "mc": 2234,
+        "ts": 1796114806.9339278,
+        "stage": "prefilter",
+        "reasons": [
+          "impersonates wif (mint is not the official one)"
+        ]
+      },
+      {
+        "mint": "4CCYCJGatapEu82ptEnCGT4CNDYxWb9j1dyU9QfFpump",
+        "symbol": "KRUSTY",
+        "pool": "29tSFbjNfa75kbhPFRAcp627q2sxpY5ahB5Hsx83ziGo",
+        "dex": "pumpswap",
+        "origin": "ds_profiles",
+        "liq": 1853,
+        "mc": 1908,
+        "ts": 1796114806.929127,
+        "stage": "prefilter",
+        "reasons": [
+          "liquidity $1,853 < $40,000"
+        ]
+      },
+      {
+        "mint": "9Hy6aDD8atAoie2zXQK7SbxycjDb1pTqW1a5pj1tpump",
+        "symbol": "Shawty",
+        "pool": "4HhYL5Pohdkjw7sAc2hQMQdDbwLsaqZZkc4swd1w34kQ",
+        "dex": "pumpswap",
+        "origin": "watchlist",
+        "liq": 1884,
+        "mc": 1946,
+        "ts": 1796114806.9244099,
+        "stage": "prefilter",
+        "reasons": [
+          "liquidity $1,884 < $40,000"
+        ]
+      },
+      {
+        "mint": "2u42KokGTmPvjGoVKWcdZUWMe6Wfxi4uMadnkJZNpump",
+        "symbol": "Billie",
+        "pool": "9kU2eeYFuQt3fMYx427XnYLJjgCQvy2d3qejBTMJfPmp",
+        "dex": "pumpswap",
+        "origin": "watchlist",
+        "liq": 2330,
+        "mc": 2537,
+        "ts": 1796114806.9198308,
+        "stage": "prefilter",
+        "reasons": [
+          "liquidity $2,330 < $40,000"
+        ]
+      },
+      {
+        "mint": "9o1UbHorQQCsguFF4LCb7xc5EaAzETUPjqcTFAh2pump",
+        "symbol": "KarenBench",
+        "pool": "FSuAzh5yfVSHivu3rSNBCK4qcrtpKGUjWnXTxnnaQf4s",
+        "dex": "pumpswap",
+        "origin": "ds_profiles",
+        "liq": 2609,
+        "mc": 2859,
+        "ts": 1796114806.9152694,
+        "stage": "prefilter",
+        "reasons": [
+          "liquidity $2,609 < $40,000"
+        ]
+      },
+      {
+        "mint": "6EvkkC3nhgq2ncb784X8n7nNvgZZh81ovhcMcjm3pump",
+        "symbol": "Pump",
+        "pool": "HJt1oPEvGinh7qgi7SeBuqZT2bgYxQFLdPYSxjYTrFLa",
+        "dex": "pumpswap",
+        "origin": "watchlist",
+        "liq": 3979,
+        "mc": 4432,
+        "ts": 1796114806.9105017,
+        "stage": "prefilter",
+        "reasons": [
+          "impersonates Pump (mint is not the official one)"
+        ]
+      },
+      {
+        "mint": "HZHJEp4PLYEruwTq2ZqEQKvG51cfvDf1UykMFX1dpump",
+        "symbol": "Echo",
+        "pool": "HMzme82pcfzWdRka5VYzVU8MJLP69PV289vhrKxYvQ5T",
+        "dex": "pumpswap",
+        "origin": "ds_boosts",
+        "liq": 5197,
+        "mc": 6226,
+        "ts": 1796114806.906045,
+        "stage": "prefilter",
+        "reasons": [
+          "liquidity $5,197 < $40,000"
+        ]
+      },
+      {
+        "mint": "6W3H5nEzuLUpTbcMrhRfMiDPCZ4QuBmZPBkeAMzypump",
+        "symbol": "wizardcat",
+        "pool": "3NNdU4sniU59ZoPc1JeBZ2SPDxCxzeA5ffG5NwKzdach",
+        "dex": "pumpswap",
+        "origin": "ds_boosts",
+        "liq": 9272,
+        "mc": 18282,
+        "ts": 1796114806.9015086,
+        "stage": "prefilter",
+        "reasons": [
+          "liquidity $9,272 < $40,000"
+        ]
+      },
+      {
+        "mint": "EdBBRNqhTHJT3gGQU2BG1mVPfvpPhk8Ugs3PYiUWpump",
+        "symbol": "CHOC",
+        "pool": "FZX7XVZw65kE8ak5FnptZ6XT8uGXLMLajqzz2xgbpdXU",
+        "dex": "pumpswap",
+        "origin": "watchlist",
+        "liq": 9352,
+        "mc": 21168,
+        "ts": 1796114806.896963,
+        "stage": "prefilter",
+        "reasons": [
+          "liquidity $9,352 < $40,000"
+        ]
+      },
+      {
+        "mint": "GypauPHXHwqFMp2RhPKBvTq9qqmYUbBXvUSmsXbgpump",
+        "symbol": "SOLMAN",
+        "pool": "FPPsdP8fRZDZxZ9swAvMikjBkzkkRBLtKzxQC9u8E52k",
+        "dex": "pumpswap",
+        "origin": "ds_boosts",
+        "liq": 10901,
+        "mc": 28669,
+        "ts": 1796114806.892486,
+        "stage": "prefilter",
+        "reasons": [
+          "liquidity $10,901 < $40,000"
+        ]
+      },
+      {
+        "mint": "DLesGgM3CobABAg8PfVYu94ZPQo16Sq5pKhe4SkGpump",
+        "symbol": "Haruka ",
+        "pool": "CiSAH6VWGNoGDJhShTcyL5VUqzHZUQjcnL6kFAivDA7U",
+        "dex": "pumpswap",
+        "origin": "ds_profiles",
+        "liq": 12110,
+        "mc": 33493,
+        "ts": 1796114806.8878822,
+        "stage": "prefilter",
+        "reasons": [
+          "liquidity $12,110 < $40,000"
+        ]
+      },
+      {
+        "mint": "3nzDZjx3oF1A9kDhij2St7VX6GwyqgMUFNB56z58pump",
+        "symbol": "Orange",
+        "pool": "5aYpFXsbZd3BLkx5TFZzQLk8jcpoZ57JUA7XsWb9MhGw",
+        "dex": "pumpswap",
+        "origin": "ds_profiles",
+        "liq": 13849,
+        "mc": 41575,
+        "ts": 1796114806.8833628,
+        "stage": "prefilter",
+        "reasons": [
+          "liquidity $13,849 < $40,000"
+        ]
+      },
+      {
+        "mint": "F5FtUS4SVy2o36RvowgEKe3FJnFN5HRPM4u6Egvspump",
+        "symbol": "Santaro",
+        "pool": "7mHBauscKNJT63JUkg7oEJqjQR9Vm7x6gYsVu7GwdoWz",
+        "dex": "pumpswap",
+        "origin": "ds_boosts",
+        "liq": 15642,
+        "mc": 40203,
+        "ts": 1796114806.8789473,
+        "stage": "prefilter",
+        "reasons": [
+          "liquidity $15,642 < $40,000"
+        ]
+      },
+      {
+        "mint": "HTgYmow7K8fLyNBV8CwmxVk9xE7SCBmegSoqNG2wKpgz",
+        "symbol": "🇺🇸",
+        "pool": "8ipcEHxeTNHYhb3KExCwfQkgX6R648RTuR2QrPCKG84",
+        "dex": "pumpswap",
+        "origin": "trending_5m",
+        "liq": 16561,
+        "mc": 10755,
+        "ts": 1796114806.872587,
+        "stage": "prefilter",
+        "reasons": [
+          "liquidity $16,561 < $40,000"
+        ]
+      },
+      {
+        "mint": "4CCYCJGatapEu82ptEnCGT4CNDYxWb9j1dyU9QfFpump",
+        "symbol": "KRUSTY",
+        "pool": "29tSFbjNfa75kbhPFRAcp627q2sxpY5ahB5Hsx83ziGo",
+        "dex": "pumpswap",
+        "origin": "ds_profiles",
+        "liq": 1853,
+        "mc": 1908,
+        "ts": 1796114784.7763782,
+        "stage": "prefilter",
+        "reasons": [
+          "liquidity $1,853 < $40,000"
+        ]
+      },
+      {
+        "mint": "9Hy6aDD8atAoie2zXQK7SbxycjDb1pTqW1a5pj1tpump",
+        "symbol": "Shawty",
+        "pool": "4HhYL5Pohdkjw7sAc2hQMQdDbwLsaqZZkc4swd1w34kQ",
+        "dex": "pumpswap",
+        "origin": "watchlist",
+        "liq": 1884,
+        "mc": 1946,
+        "ts": 1796114784.770325,
+        "stage": "prefilter",
+        "reasons": [
+          "liquidity $1,884 < $40,000"
+        ]
+      },
+      {
+        "mint": "2u42KokGTmPvjGoVKWcdZUWMe6Wfxi4uMadnkJZNpump",
+        "symbol": "Billie",
+        "pool": "9kU2eeYFuQt3fMYx427XnYLJjgCQvy2d3qejBTMJfPmp",
+        "dex": "pumpswap",
+        "origin": "watchlist",
+        "liq": 2330,
+        "mc": 2537,
+        "ts": 1796114784.7650926,
+        "stage": "prefilter",
+        "reasons": [
+          "liquidity $2,330 < $40,000"
+        ]
+      },
+      {
+        "mint": "9o1UbHorQQCsguFF4LCb7xc5EaAzETUPjqcTFAh2pump",
+        "symbol": "KarenBench",
+        "pool": "FSuAzh5yfVSHivu3rSNBCK4qcrtpKGUjWnXTxnnaQf4s",
+        "dex": "pumpswap",
+        "origin": "ds_profiles",
+        "liq": 2609,
+        "mc": 2859,
+        "ts": 1796114784.7607696,
+        "stage": "prefilter",
+        "reasons": [
+          "liquidity $2,609 < $40,000"
+        ]
+      },
+      {
+        "mint": "6EvkkC3nhgq2ncb784X8n7nNvgZZh81ovhcMcjm3pump",
+        "symbol": "Pump",
+        "pool": "HJt1oPEvGinh7qgi7SeBuqZT2bgYxQFLdPYSxjYTrFLa",
+        "dex": "pumpswap",
+        "origin": "watchlist",
+        "liq": 3979,
+        "mc": 4432,
+        "ts": 1796114784.756593,
+        "stage": "prefilter",
+        "reasons": [
+          "impersonates Pump (mint is not the official one)"
+        ]
+      },
+      {
+        "mint": "HZHJEp4PLYEruwTq2ZqEQKvG51cfvDf1UykMFX1dpump",
+        "symbol": "Echo",
+        "pool": "HMzme82pcfzWdRka5VYzVU8MJLP69PV289vhrKxYvQ5T",
+        "dex": "pumpswap",
+        "origin": "ds_boosts",
+        "liq": 5197,
+        "mc": 6226,
+        "ts": 1796114784.75264,
+        "stage": "prefilter",
+        "reasons": [
+          "liquidity $5,197 < $40,000"
+        ]
+      },
+      {
+        "mint": "EdBBRNqhTHJT3gGQU2BG1mVPfvpPhk8Ugs3PYiUWpump",
+        "symbol": "CHOC",
+        "pool": "FZX7XVZw65kE8ak5FnptZ6XT8uGXLMLajqzz2xgbpdXU",
+        "dex": "pumpswap",
+        "origin": "watchlist",
+        "liq": 9130,
+        "mc": 20279,
+        "ts": 1796114784.748545,
+        "stage": "prefilter",
+        "reasons": [
+          "liquidity $9,130 < $40,000"
+        ]
+      },
+      {
+        "mint": "GypauPHXHwqFMp2RhPKBvTq9qqmYUbBXvUSmsXbgpump",
+        "symbol": "SOLMAN",
+        "pool": "FPPsdP8fRZDZxZ9swAvMikjBkzkkRBLtKzxQC9u8E52k",
+        "dex": "pumpswap",
+        "origin": "ds_boosts",
+        "liq": 11026,
+        "mc": 29260,
+        "ts": 1796114784.7443142,
+        "stage": "prefilter",
+        "reasons": [
+          "liquidity $11,026 < $40,000"
+        ]
+      },
+      {
+        "mint": "DLesGgM3CobABAg8PfVYu94ZPQo16Sq5pKhe4SkGpump",
+        "symbol": "Haruka ",
+        "pool": "CiSAH6VWGNoGDJhShTcyL5VUqzHZUQjcnL6kFAivDA7U",
+        "dex": "pumpswap",
+        "origin": "ds_profiles",
+        "liq": 11324,
+        "mc": 29655,
+        "ts": 1796114784.7399538,
+        "stage": "prefilter",
+        "reasons": [
+          "liquidity $11,324 < $40,000"
+        ]
+      },
+      {
         "mint": "3nzDZjx3oF1A9kDhij2St7VX6GwyqgMUFNB56z58pump",
         "symbol": "Orange",
         "pool": "5aYpFXsbZd3BLkx5TFZzQLk8jcpoZ57JUA7XsWb9MhGw",
@@ -8607,419 +9013,13 @@
         "reasons": [
           "pool age 2 min < 2 (early)"
         ]
-      },
-      {
-        "mint": "9BFEX4rk7NNqJ2A7ThCzAG2QM5MofNz4wg9ZsYCTpump",
-        "symbol": "UC42",
-        "pool": "BhS8gGAn8U8tZNFHoPQAzmyhSVRrGhendp9BdQecvbit",
-        "dex": "pump-fun",
-        "origin": "new",
-        "liq": 2258,
-        "mc": 9323,
-        "ts": 1796114698.522895,
-        "stage": "prefilter",
-        "reasons": [
-          "pool age 2 min < 2 (early)"
-        ]
-      },
-      {
-        "mint": "5auNCyXk7wZ4T8FkzPLAgWJmfRce3NLZNypreGH4GpyU",
-        "symbol": "Datacat",
-        "pool": "2k16xzv7a8bAkCPQbwhYg2CTtNgCjqKfomkukdd3Ygor",
-        "dex": "pumpswap",
-        "origin": "new",
-        "liq": 9010,
-        "mc": 5106,
-        "ts": 1796114698.519343,
-        "stage": "prefilter",
-        "reasons": [
-          "liquidity $9,010 < $40,000"
-        ]
-      },
-      {
-        "mint": "3thTSpd7Aiq9aTRFHLu7w9RcZP33ePZFXnhmrvm9pump",
-        "symbol": "BootyXmas",
-        "pool": "HFiUCG1oiENgwALaupiRAdDrFW2DQ1dxSDZMuy2shMvt",
-        "dex": "pump-fun",
-        "origin": "new",
-        "liq": 1665,
-        "mc": 4252,
-        "ts": 1796114698.5155993,
-        "stage": "prefilter",
-        "reasons": [
-          "pool age 1 min < 2 (early)"
-        ]
-      },
-      {
-        "mint": "8Wdq4rUpxdRaoyApEEh6nsAA8xTU9Kft4ftV68dsUKod",
-        "symbol": "CASHTAG",
-        "pool": "C7rTNcZZC61jLHHGhm3sk8o3jxkiymXVBt343UMW7S1Y",
-        "dex": "pump-fun",
-        "origin": "new",
-        "liq": 1679,
-        "mc": 2115,
-        "ts": 1796114698.512051,
-        "stage": "prefilter",
-        "reasons": [
-          "pool age 1 min < 2 (early)"
-        ]
-      },
-      {
-        "mint": "J5y7kJNuZVbtX8NTU5EHZhSg7jde4ocTfeXZWgQxpump",
-        "symbol": "HALH",
-        "pool": "ES4ycrwRgJK4fV35YgQBes3rnNtkoQ91URCzPhNvKBXm",
-        "dex": "pump-fun",
-        "origin": "new",
-        "liq": 382,
-        "mc": 711,
-        "ts": 1796114698.5084581,
-        "stage": "prefilter",
-        "reasons": [
-          "pool age 1 min < 2 (early)"
-        ]
-      },
-      {
-        "mint": "J8Po6xgxRYhemHLsFMU8gfPNptbjS1ZoVeas76T5pump",
-        "symbol": "$REXTON",
-        "pool": "VFWwtMw5dfDgpzHojQcn7at8V83wdu6rnEFX9C1R38J",
-        "dex": "pump-fun",
-        "origin": "new",
-        "liq": 2323,
-        "mc": 5911,
-        "ts": 1796114698.5046444,
-        "stage": "prefilter",
-        "reasons": [
-          "pool age 1 min < 2 (early)"
-        ]
-      },
-      {
-        "mint": "EuSNXT6v7HCDDAav53C2eXgqYhhpfVgbgfet1xWZpump",
-        "symbol": "UC42",
-        "pool": "D7eekLzRXmCz7yAEQ4eng9qjFoUhofKHzGDCnd2X8mor",
-        "dex": "pump-fun",
-        "origin": "new",
-        "liq": 4079,
-        "mc": 10311,
-        "ts": 1796114698.466478,
-        "stage": "prefilter",
-        "reasons": [
-          "pool age 1 min < 2 (early)"
-        ]
-      },
-      {
-        "mint": "9zbFWuXpQ9rdfcP7cEmXHgQodXYaeu7XmpoXbaacpump",
-        "symbol": "almao",
-        "pool": "3igiKyh4mgd2f2tAMupmbtXCTpDbV8zoq2TVuMzF6HPP",
-        "dex": "pump-fun",
-        "origin": "new",
-        "liq": 532,
-        "mc": 1082,
-        "ts": 1796114698.4628842,
-        "stage": "prefilter",
-        "reasons": [
-          "pool age 1 min < 2 (early)"
-        ]
-      },
-      {
-        "mint": "HgCucBTY28aCqLCsMcFxfq9DdRnnMHKKTUU6MS6zpump",
-        "symbol": "sol",
-        "pool": "5mQfiBcWKcby57CjmQRPP95rv1aZzKqRRmB66ssR48uV",
-        "dex": "pump-fun",
-        "origin": "new",
-        "liq": 3248,
-        "mc": 1621,
-        "ts": 1796114698.4593,
-        "stage": "prefilter",
-        "reasons": [
-          "impersonates sol (mint is not the official one)"
-        ]
-      },
-      {
-        "mint": "EFJY2CoGnSVr288xt21scvYiM95khmNAV7sLM4XZpump",
-        "symbol": "fomo",
-        "pool": "2Y3BgNZkmGYxTJn9N1ESmdHuZMhQGXSgWaYJdxJTZz6o",
-        "dex": "pump-fun",
-        "origin": "new",
-        "liq": 1782,
-        "mc": 2244,
-        "ts": 1796114698.455178,
-        "stage": "prefilter",
-        "reasons": [
-          "pool age 1 min < 2 (early)"
-        ]
-      },
-      {
-        "mint": "8K4N69QtoNS94XrUxzMajG34ZKEeFrEKJ2X46BBtpump",
-        "symbol": "PORKI",
-        "pool": "2nmZySREv8GrYtWeo7f6zxp8XX1exc8ik35HmDsrWfDE",
-        "dex": "pump-fun",
-        "origin": "new",
-        "liq": 1765,
-        "mc": 8321,
-        "ts": 1796114698.4497147,
-        "stage": "prefilter",
-        "reasons": [
-          "pool age 1 min < 2 (early)"
-        ]
-      },
-      {
-        "mint": "6wKVGPnGcsnM9UxxmpuJLsjoFwch2UPLqhxEiPtqpump",
-        "symbol": "sol",
-        "pool": "5XracCovAukbKTEHM6neBTfQyyRwmwzox7VujpWnfc5t",
-        "dex": "pump-fun",
-        "origin": "new",
-        "liq": 2265,
-        "mc": 6526,
-        "ts": 1796114698.4438264,
-        "stage": "prefilter",
-        "reasons": [
-          "impersonates sol (mint is not the official one)"
-        ]
-      },
-      {
-        "mint": "6Yhwt1XEEnNSUCz2U5RLkFh4B1PxBu7KJTuDpNpKpump",
-        "symbol": "UC42",
-        "pool": "5SnmLn6GYSfi9Kku6ViZKmAtM9NBVVEaufv1Kz1V6Kxb",
-        "dex": "pump-fun",
-        "origin": "new",
-        "liq": 1358,
-        "mc": 2151,
-        "ts": 1796114698.438094,
-        "stage": "prefilter",
-        "reasons": [
-          "pool age 0 min < 2 (early)"
-        ]
-      },
-      {
-        "mint": "gyuYgZ5Sqq9HtoCeAAEq2UKxEj6RZuQ7MhqjPqSpump",
-        "symbol": "Tesla",
-        "pool": "RchJcL79RFbxZTqmUqHNqDXnPjqjAKiWESQFrMrmg5z",
-        "dex": "pump-fun",
-        "origin": "new",
-        "liq": 1791,
-        "mc": 2264,
-        "ts": 1796114698.4320538,
-        "stage": "prefilter",
-        "reasons": [
-          "pool age 0 min < 2 (early)"
-        ]
-      },
-      {
-        "mint": "6DSEtdD9yr8XDrshNmiXkzKUSuj2VoZC8Y8tQD9Cpump",
-        "symbol": "sol",
-        "pool": "13iqWsnW6yYguMSyR1RbvETzWqB5ScL5T57nbTNkQaLR",
-        "dex": "pump-fun",
-        "origin": "new",
-        "liq": 1341,
-        "mc": 2426,
-        "ts": 1796114698.425372,
-        "stage": "prefilter",
-        "reasons": [
-          "impersonates sol (mint is not the official one)"
-        ]
-      },
-      {
-        "mint": "2hnaCbmiXy2cCAharSNywEGawKshkBFoH1iwNzpLpump",
-        "symbol": "$REXTON",
-        "pool": "5whhMPFetPioT9fGcTXRJV6gpijV9vchmb7LLdKczFsi",
-        "dex": "pump-fun",
-        "origin": "new",
-        "liq": 1130,
-        "mc": 3251,
-        "ts": 1796114698.4198656,
-        "stage": "prefilter",
-        "reasons": [
-          "pool age 0 min < 2 (early)"
-        ]
-      },
-      {
-        "mint": "25cjqMoegodj9MMNhVX7R1hAqGRSnGomnaHg6VEtpump",
-        "symbol": "HUMAN",
-        "pool": "8iJurQzsTTQStPYfbtnjygqutqqtbhYj6d8j3v3dSRo5",
-        "dex": "pump-fun",
-        "origin": "new",
-        "liq": 1796,
-        "mc": 2126,
-        "ts": 1796114698.4134076,
-        "stage": "prefilter",
-        "reasons": [
-          "pool age 0 min < 2 (early)"
-        ]
-      },
-      {
-        "mint": "EqLfytVsYnwo7qZr4aJsGR6JhMnkudFQJxXYihfE1Jjg",
-        "symbol": "KRUSTY",
-        "pool": "4z2oafySb1wQrm3M6qAwYAkgU7t9dXqNk93FdnmAhVCp",
-        "dex": "meteora-dbc",
-        "origin": "new",
-        "liq": 0,
-        "mc": 64931,
-        "ts": 1796114698.4058256,
-        "stage": "prefilter",
-        "reasons": [
-          "dex meteora-dbc not graduated/allowed"
-        ]
-      },
-      {
-        "mint": "4CCYCJGatapEu82ptEnCGT4CNDYxWb9j1dyU9QfFpump",
-        "symbol": "KRUSTY",
-        "pool": "29tSFbjNfa75kbhPFRAcp627q2sxpY5ahB5Hsx83ziGo",
-        "dex": "pumpswap",
-        "origin": "ds_profiles",
-        "liq": 1853,
-        "mc": 1908,
-        "ts": 1796114692.6345325,
-        "stage": "prefilter",
-        "reasons": [
-          "liquidity $1,853 < $40,000"
-        ]
-      },
-      {
-        "mint": "9Hy6aDD8atAoie2zXQK7SbxycjDb1pTqW1a5pj1tpump",
-        "symbol": "Shawty",
-        "pool": "4HhYL5Pohdkjw7sAc2hQMQdDbwLsaqZZkc4swd1w34kQ",
-        "dex": "pumpswap",
-        "origin": "watchlist",
-        "liq": 1884,
-        "mc": 1946,
-        "ts": 1796114692.6306503,
-        "stage": "prefilter",
-        "reasons": [
-          "liquidity $1,884 < $40,000"
-        ]
-      },
-      {
-        "mint": "2u42KokGTmPvjGoVKWcdZUWMe6Wfxi4uMadnkJZNpump",
-        "symbol": "Billie",
-        "pool": "9kU2eeYFuQt3fMYx427XnYLJjgCQvy2d3qejBTMJfPmp",
-        "dex": "pumpswap",
-        "origin": "watchlist",
-        "liq": 2330,
-        "mc": 2537,
-        "ts": 1796114692.6267576,
-        "stage": "prefilter",
-        "reasons": [
-          "liquidity $2,330 < $40,000"
-        ]
-      },
-      {
-        "mint": "9o1UbHorQQCsguFF4LCb7xc5EaAzETUPjqcTFAh2pump",
-        "symbol": "KarenBench",
-        "pool": "FSuAzh5yfVSHivu3rSNBCK4qcrtpKGUjWnXTxnnaQf4s",
-        "dex": "pumpswap",
-        "origin": "ds_profiles",
-        "liq": 2609,
-        "mc": 2859,
-        "ts": 1796114692.6228669,
-        "stage": "prefilter",
-        "reasons": [
-          "liquidity $2,609 < $40,000"
-        ]
-      },
-      {
-        "mint": "6EvkkC3nhgq2ncb784X8n7nNvgZZh81ovhcMcjm3pump",
-        "symbol": "Pump",
-        "pool": "HJt1oPEvGinh7qgi7SeBuqZT2bgYxQFLdPYSxjYTrFLa",
-        "dex": "pumpswap",
-        "origin": "watchlist",
-        "liq": 3979,
-        "mc": 4432,
-        "ts": 1796114692.619098,
-        "stage": "prefilter",
-        "reasons": [
-          "impersonates Pump (mint is not the official one)"
-        ]
-      },
-      {
-        "mint": "HZHJEp4PLYEruwTq2ZqEQKvG51cfvDf1UykMFX1dpump",
-        "symbol": "Echo",
-        "pool": "HMzme82pcfzWdRka5VYzVU8MJLP69PV289vhrKxYvQ5T",
-        "dex": "pumpswap",
-        "origin": "ds_boosts",
-        "liq": 5197,
-        "mc": 6226,
-        "ts": 1796114692.6152217,
-        "stage": "prefilter",
-        "reasons": [
-          "liquidity $5,197 < $40,000"
-        ]
-      },
-      {
-        "mint": "EdBBRNqhTHJT3gGQU2BG1mVPfvpPhk8Ugs3PYiUWpump",
-        "symbol": "CHOC",
-        "pool": "FZX7XVZw65kE8ak5FnptZ6XT8uGXLMLajqzz2xgbpdXU",
-        "dex": "pumpswap",
-        "origin": "watchlist",
-        "liq": 10435,
-        "mc": 25915,
-        "ts": 1796114692.6112084,
-        "stage": "prefilter",
-        "reasons": [
-          "liquidity $10,435 < $40,000"
-        ]
-      },
-      {
-        "mint": "GypauPHXHwqFMp2RhPKBvTq9qqmYUbBXvUSmsXbgpump",
-        "symbol": "SOLMAN",
-        "pool": "FPPsdP8fRZDZxZ9swAvMikjBkzkkRBLtKzxQC9u8E52k",
-        "dex": "pumpswap",
-        "origin": "ds_boosts",
-        "liq": 10918,
-        "mc": 28749,
-        "ts": 1796114692.6073992,
-        "stage": "prefilter",
-        "reasons": [
-          "liquidity $10,918 < $40,000"
-        ]
-      },
-      {
-        "mint": "DLesGgM3CobABAg8PfVYu94ZPQo16Sq5pKhe4SkGpump",
-        "symbol": "Haruka ",
-        "pool": "CiSAH6VWGNoGDJhShTcyL5VUqzHZUQjcnL6kFAivDA7U",
-        "dex": "pumpswap",
-        "origin": "ds_profiles",
-        "liq": 11321,
-        "mc": 29697,
-        "ts": 1796114692.603594,
-        "stage": "prefilter",
-        "reasons": [
-          "liquidity $11,321 < $40,000"
-        ]
-      },
-      {
-        "mint": "3nzDZjx3oF1A9kDhij2St7VX6GwyqgMUFNB56z58pump",
-        "symbol": "Orange",
-        "pool": "5aYpFXsbZd3BLkx5TFZzQLk8jcpoZ57JUA7XsWb9MhGw",
-        "dex": "pumpswap",
-        "origin": "ds_profiles",
-        "liq": 14216,
-        "mc": 43639,
-        "ts": 1796114692.598013,
-        "stage": "prefilter",
-        "reasons": [
-          "liquidity $14,216 < $40,000"
-        ]
-      },
-      {
-        "mint": "4CCYCJGatapEu82ptEnCGT4CNDYxWb9j1dyU9QfFpump",
-        "symbol": "KRUSTY",
-        "pool": "29tSFbjNfa75kbhPFRAcp627q2sxpY5ahB5Hsx83ziGo",
-        "dex": "pumpswap",
-        "origin": "ds_profiles",
-        "liq": 1853,
-        "mc": 1908,
-        "ts": 1796114668.0454438,
-        "stage": "prefilter",
-        "reasons": [
-          "liquidity $1,853 < $40,000"
-        ]
       }
     ],
     "counts": {
-      "evaluated": 88,
-      "rejected": 1890,
+      "evaluated": 90,
+      "rejected": 1919,
       "signals": 4,
-      "no_signal": 63,
+      "no_signal": 65,
       "insufficient": 0
     },
     "top_reasons": [
@@ -9033,15 +9033,15 @@
       ],
       [
         "pool age 2 min < 2",
-        77
+        79
       ],
       [
         "impersonates Pump",
-        42
+        44
       ],
       [
         "liquidity $2,330 < $40,000",
-        39
+        41
       ],
       [
         "pool age 0 min < 2",
@@ -9065,31 +9065,31 @@
       ],
       [
         "liquidity $1,853 < $40,000",
-        18
+        20
       ],
       [
         "liquidity $1,884 < $40,000",
-        17
+        19
       ]
     ],
     "streams": {
-      "ts": 1796114742.7274086,
+      "ts": 1796114804.0037758,
       "platforms": [
         {
           "name": "pump.fun live",
           "note": "ohne Key: Titel, Zuschauer, Mint",
           "status": "ok",
-          "items": 28,
-          "latency_ms": 130,
-          "ts": 1796114741.092896
+          "items": 27,
+          "latency_ms": 205,
+          "ts": 1796114802.7380629
         },
         {
           "name": "Kick",
           "note": "ohne Key: Titel der Crypto-Streams; Chat nicht verfügbar (Pusher-Key abgelehnt)",
           "status": "ok",
           "items": 1,
-          "latency_ms": 1504,
-          "ts": 1796114741.092896
+          "latency_ms": 1061,
+          "ts": 1796114802.7380629
         },
         {
           "name": "Twitch",
@@ -9118,6 +9118,452 @@
         }
       ],
       "mentions": [
+        {
+          "ts": 1796114802.7380629,
+          "platform": "Kick",
+          "channel": "kick_thekonrad",
+          "text": "24/7 $Stuck to 5M - Not leaving my room until $Stuck hits 5m MCap",
+          "mints": [],
+          "tickers": [
+            "STUCK"
+          ],
+          "viewers": 2,
+          "shill": false,
+          "shill_why": "",
+          "mc": null
+        },
+        {
+          "ts": 1796114802.7380629,
+          "platform": "pump.fun live",
+          "channel": "HGWWTcfu5PhxJ9cWGxXpsFcz5GhgiGnxKMtkvMnAU8pv",
+          "text": "stream preview  Broadcast mode",
+          "mints": [
+            "HoThezbKtVHpzYBADtunW9nSN4tZXoVePTYVyFFNpump"
+          ],
+          "tickers": [
+            "USDOLLY"
+          ],
+          "viewers": 1,
+          "shill": true,
+          "shill_why": "Creator streamt eigenen Coin",
+          "mc": 3397.198917519052
+        },
+        {
+          "ts": 1796114802.7380629,
+          "platform": "pump.fun live",
+          "channel": "1gYDHSZyhAmeJQtXc5afPNaFmaWfRhQmamoG39kbSLh",
+          "text": "Xmas Tree on Pump :)",
+          "mints": [
+            "EemGFYRYxWVqvbEXAkzdHRdccUQmQfFEujUSWUhCpump"
+          ],
+          "tickers": [
+            "TREE"
+          ],
+          "viewers": 0,
+          "shill": true,
+          "shill_why": "Creator streamt eigenen Coin",
+          "mc": 1971.6682204698602
+        },
+        {
+          "ts": 1796114802.7380629,
+          "platform": "pump.fun live",
+          "channel": "HGWWTcfu5PhxJ9cWGxXpsFcz5GhgiGnxKMtkvMnAU8pv",
+          "text": "stream preview  Broadcast mode",
+          "mints": [
+            "69t9AdsjxGLSsEPk3wQDfDUyveuKfprJgfSkuRtNpump"
+          ],
+          "tickers": [
+            "GAIN$"
+          ],
+          "viewers": 0,
+          "shill": true,
+          "shill_why": "Creator streamt eigenen Coin",
+          "mc": 798.5107230504342
+        },
+        {
+          "ts": 1796114802.7380629,
+          "platform": "pump.fun live",
+          "channel": "6jsHhJk2vFGmRW5L12UQqBK9zgjewH8KRtqB7rogwX7u",
+          "text": "ZOMBCASH",
+          "mints": [
+            "6cCBF9gtyp3c6VmyxUWzETk3yFmxhjvPm15cxicfpump"
+          ],
+          "tickers": [
+            "ZOMBCASH"
+          ],
+          "viewers": 2,
+          "shill": true,
+          "shill_why": "Creator streamt eigenen Coin",
+          "mc": 2049.353611646517
+        },
+        {
+          "ts": 1796114802.7380629,
+          "platform": "pump.fun live",
+          "channel": "C52sv1zVr3KBoxr2DauFSZHrJ7gQqq4uXp7r5aeRbigX",
+          "text": "shyboo stream",
+          "mints": [
+            "FV7Tpf8ZjqSb66XADvYjipSS7daUjx2xew6HPZetpump"
+          ],
+          "tickers": [
+            "SHYBOO"
+          ],
+          "viewers": 0,
+          "shill": true,
+          "shill_why": "Creator streamt eigenen Coin",
+          "mc": 2372.4010883748024
+        },
+        {
+          "ts": 1796114802.7380629,
+          "platform": "pump.fun live",
+          "channel": "HGWWTcfu5PhxJ9cWGxXpsFcz5GhgiGnxKMtkvMnAU8pv",
+          "text": "stream preview  Broadcast mode",
+          "mints": [
+            "3jSxp7MtG39gBvj5K8Cw8gzwGqZY99PKKvVsKwxEpump"
+          ],
+          "tickers": [
+            "GETU$DOLLY"
+          ],
+          "viewers": 0,
+          "shill": true,
+          "shill_why": "Creator streamt eigenen Coin",
+          "mc": 2627.6661905967
+        },
+        {
+          "ts": 1796114802.7380629,
+          "platform": "pump.fun live",
+          "channel": "HMSzDKfrEtAVgSeHXrzDmaCbEohxZ3THCSz2xFVsfcHw",
+          "text": "Live NEAT bot training on SMB1 rom hacks, evolving toward kaizo level mastery",
+          "mints": [
+            "3ZK7PcfGGRGBKRMTxDzFKtadetC8swyydpFzKaNtpump"
+          ],
+          "tickers": [
+            "NEVO"
+          ],
+          "viewers": 1,
+          "shill": true,
+          "shill_why": "Creator streamt eigenen Coin",
+          "mc": 3341.79903067547
+        },
+        {
+          "ts": 1796114802.7380629,
+          "platform": "pump.fun live",
+          "channel": "AFzqFnTqMZ1JYe2hn4szrJuDSMeMGCdux4KLCkHz3GCV",
+          "text": "SANTA FACTROY on @APPLE",
+          "mints": [
+            "856eo2Q9FRC5Wb9GxAFpUR4SdaHiod3bP6Z6bGbopump"
+          ],
+          "tickers": [
+            "SANTA"
+          ],
+          "viewers": 0,
+          "shill": true,
+          "shill_why": "Creator streamt eigenen Coin",
+          "mc": 5884.171041821655
+        },
+        {
+          "ts": 1796114802.7380629,
+          "platform": "pump.fun live",
+          "channel": "D4Vx8mEt2RgKJuKDDceAM2uq2zjLGo3dPwZT3bz2hboX",
+          "text": "GM! 75% LOCKED!",
+          "mints": [
+            "GVi4bKLEopSxXVVLhoWeYm9TkEH1yoBf42LXuPs4pump"
+          ],
+          "tickers": [
+            "HEATSTREET"
+          ],
+          "viewers": 0,
+          "shill": true,
+          "shill_why": "Creator streamt eigenen Coin",
+          "mc": 53122.5899270319
+        },
+        {
+          "ts": 1796114802.7380629,
+          "platform": "pump.fun live",
+          "channel": "Aq7jiTAePZ1onBGDV6yUFNF6RnhYG8ALcwfdxBv7EGky",
+          "text": "M",
+          "mints": [
+            "7bS1mH6MXbw1GnEkKTU6w5YLTywPkQ1w3YVZXWFupump"
+          ],
+          "tickers": [
+            "$M"
+          ],
+          "viewers": 35,
+          "shill": true,
+          "shill_why": "Creator streamt eigenen Coin",
+          "mc": 2032.181466500822
+        },
+        {
+          "ts": 1796114802.7380629,
+          "platform": "pump.fun live",
+          "channel": "6DZBhCuF1GjQDbhosHZ7hvDAA2TSKTBvcbK8sTjzMRRm",
+          "text": "O",
+          "mints": [
+            "25eDKrPdeZWbSVhYjzcpdcuEtBT2RbgsqEyDnRoMpump"
+          ],
+          "tickers": [
+            "$O"
+          ],
+          "viewers": 20,
+          "shill": true,
+          "shill_why": "Creator streamt eigenen Coin",
+          "mc": 2050.7256289200022
+        },
+        {
+          "ts": 1796114802.7380629,
+          "platform": "pump.fun live",
+          "channel": "EWa9rEDVNMvuUc5c4G978KAHkiJnFgdBiAS6d2h5sXRi",
+          "text": "A",
+          "mints": [
+            "5so4kmqqUvgtJdedUueDz64p4nEhJeCmodKbQqeppump"
+          ],
+          "tickers": [
+            "$MAJOR"
+          ],
+          "viewers": 30,
+          "shill": true,
+          "shill_why": "Creator streamt eigenen Coin",
+          "mc": 2054.713186803503
+        },
+        {
+          "ts": 1796114802.7380629,
+          "platform": "pump.fun live",
+          "channel": "8uX9uhhkT63dAg4w6bGaDhhiCNL4VPi9QkmgpH3V1viX",
+          "text": "My day",
+          "mints": [
+            "5aQr4FAFiSEGCsqrpc5D5vZvrjGCLMZ6w2FdPjXupump"
+          ],
+          "tickers": [
+            "MYDAY"
+          ],
+          "viewers": 2,
+          "shill": true,
+          "shill_why": "Creator streamt eigenen Coin",
+          "mc": 2090.270893189534
+        },
+        {
+          "ts": 1796114802.7380629,
+          "platform": "pump.fun live",
+          "channel": "4vhdTDXzgvYKZcVPgtXnyRxCoKZot8CY43YhmmxjRRHM",
+          "text": "R",
+          "mints": [
+            "DN19UoW5dbaN2PM7FPxz66zj7LVLjYFeKXKBFuq4pump"
+          ],
+          "tickers": [
+            "$R"
+          ],
+          "viewers": 18,
+          "shill": true,
+          "shill_why": "Creator streamt eigenen Coin",
+          "mc": 2114.5599239812477
+        },
+        {
+          "ts": 1796114802.7380629,
+          "platform": "pump.fun live",
+          "channel": "QcX1p8HmsLYcQPkTG29GuLnugHZbT6S4sJsxvtWxDaJ",
+          "text": "idk why the stream restarted",
+          "mints": [
+            "AZAHucKSeRQmQRChVciFxcPjeo1zuybrvVGktyd2pump"
+          ],
+          "tickers": [
+            "$WMCJ"
+          ],
+          "viewers": 1,
+          "shill": true,
+          "shill_why": "Creator streamt eigenen Coin",
+          "mc": 2130.423697947072
+        },
+        {
+          "ts": 1796114802.7380629,
+          "platform": "pump.fun live",
+          "channel": "5rKHEHPaDvELP6jVbkyDu5G8U7vdhQc1YABWoUxJKSMW",
+          "text": "J",
+          "mints": [
+            "Fn5ikZ1VagQTt1B94zBeLP1Gixp2BCxtXVspUk9Vpump"
+          ],
+          "tickers": [
+            "$J"
+          ],
+          "viewers": 25,
+          "shill": true,
+          "shill_why": "Creator streamt eigenen Coin",
+          "mc": 2170.4084648077037
+        },
+        {
+          "ts": 1796114802.7380629,
+          "platform": "pump.fun live",
+          "channel": "A79axQCi33eAmfsgyW6zaGeprTJVbu1LbGe2AHZwpdB4",
+          "text": "Toilet BAbies paired with Not Random- Diamond Hand Holders through bond., still early on this. Play Toilet BAbies- The Rise of Baby Jeet@ deeznts.gold",
+          "mints": [
+            "BabYcFw2QDxgSzwTwSsVp9RavCh7b7gLjFwtnjftSHit"
+          ],
+          "tickers": [
+            "BABYSHIT"
+          ],
+          "viewers": 3,
+          "shill": true,
+          "shill_why": "Creator streamt eigenen Coin",
+          "mc": 2271.126562794128
+        },
+        {
+          "ts": 1796114802.7380629,
+          "platform": "pump.fun live",
+          "channel": "CpQAoQYtSPVsBGZ8A5yus9PYDqRefVVNLzU5XmUSES5H",
+          "text": "MILLIONS!!!",
+          "mints": [
+            "9oaNLxcvHErEuSZ9ohNWAsbdmfQ5r4gvKnuqdpZSpump"
+          ],
+          "tickers": [
+            "MILLION"
+          ],
+          "viewers": 0,
+          "shill": true,
+          "shill_why": "Creator streamt eigenen Coin",
+          "mc": 2276.2444081072495
+        },
+        {
+          "ts": 1796114802.7380629,
+          "platform": "pump.fun live",
+          "channel": "F55zGFdymB5uVCiGq7ye71NK4ZuFgtQG7zLUygUq1C7x",
+          "text": "SIGNALFUN",
+          "mints": [
+            "ANAemUjUBm7u1fXXfnA6nfLEK96cZ8fd55RtM7dnpump"
+          ],
+          "tickers": [
+            "SIGNALFUN"
+          ],
+          "viewers": 0,
+          "shill": true,
+          "shill_why": "Creator streamt eigenen Coin",
+          "mc": 2510.7680616049356
+        },
+        {
+          "ts": 1796114802.7380629,
+          "platform": "pump.fun live",
+          "channel": "EJCKi9Kg2RhJkRReDFLBmW8dEheLtEgnA1f5PWGT1Eqd",
+          "text": "Christmas Coin",
+          "mints": [
+            "Er82mfs7tXAQoDbWssA43QoFNAZ7TWQw4GMdAG2jpump"
+          ],
+          "tickers": [
+            "CHRISTMAS"
+          ],
+          "viewers": 0,
+          "shill": true,
+          "shill_why": "Creator streamt eigenen Coin",
+          "mc": 5688.104908307734
+        },
+        {
+          "ts": 1796114802.7380629,
+          "platform": "pump.fun live",
+          "channel": "2RJjX35pD4RyRMaz7gd5mEKgSPaSMQqg44RWQJ6hbZdS",
+          "text": "1000 Pushups $Stuck To 5m",
+          "mints": [
+            "E3jahqz3Gk3Tc5wzwjzNxGUw2Rs3ZyVkXLwaCtsepump"
+          ],
+          "tickers": [
+            "STUCK"
+          ],
+          "viewers": 1,
+          "shill": true,
+          "shill_why": "Creator streamt eigenen Coin",
+          "mc": 9096.232420206286
+        },
+        {
+          "ts": 1796114802.7380629,
+          "platform": "pump.fun live",
+          "channel": "AwkExRCM3GGXbjtqsjopwGUvt8NEWsUavS8Co5Et7zYV",
+          "text": "T1K0",
+          "mints": [
+            "4dYpZESEYsKZDk3gKbw9mpd2aMfmHgie7wbKpkQdpump"
+          ],
+          "tickers": [
+            "T1K0"
+          ],
+          "viewers": 1,
+          "shill": true,
+          "shill_why": "Creator streamt eigenen Coin",
+          "mc": 13139.752813106756
+        },
+        {
+          "ts": 1796114802.7380629,
+          "platform": "pump.fun live",
+          "channel": "FnZm9gzc9RzXs53KyzH4mUjKDkuuMVjCcZD9VvRNQtZg",
+          "text": "char",
+          "mints": [
+            "9k2nqjUrSh9p2ZBnWxNE3QRWYiLocrWZfoDm3Vdxpump"
+          ],
+          "tickers": [
+            "CHAR"
+          ],
+          "viewers": 3,
+          "shill": true,
+          "shill_why": "Creator streamt eigenen Coin",
+          "mc": 17380.269229915455
+        },
+        {
+          "ts": 1796114802.7380629,
+          "platform": "pump.fun live",
+          "channel": "2aBMRWh6zhCmqdXN457DH58JGbUydpUNQPEN5uNB9VeU",
+          "text": "Praxi's live brain 🧠 Watch an AI CEO learn in real time",
+          "mints": [
+            "64tbhe6oprWwoaSMzNAHtZanzWGyaZhV8JLvuVQ6pump"
+          ],
+          "tickers": [
+            "PACS"
+          ],
+          "viewers": 0,
+          "shill": true,
+          "shill_why": "Creator streamt eigenen Coin",
+          "mc": 23815.304473445005
+        },
+        {
+          "ts": 1796114802.7380629,
+          "platform": "pump.fun live",
+          "channel": "4ngVs2GKZ1jqVVzFJYfU6BCCwxEvWjFW7SBXiVkw6iQT",
+          "text": "countdown",
+          "mints": [
+            "7cPKubouxwsSy4aAKHtDKUETZ6uxVZDntRuy7Cappump"
+          ],
+          "tickers": [
+            "GOAT"
+          ],
+          "viewers": 0,
+          "shill": true,
+          "shill_why": "Creator streamt eigenen Coin",
+          "mc": 133852.96154131708
+        },
+        {
+          "ts": 1796114802.7380629,
+          "platform": "pump.fun live",
+          "channel": "7JaMUZbZfbf3qk1a8dfKkGH9yQHwfmWL8CXqsng3ThHK",
+          "text": "Kekius_Groktimus",
+          "mints": [
+            "6pXwgdQXACA12WcaTYTPMqewKeGLHE4WNS6drWBSpump"
+          ],
+          "tickers": [
+            "KG"
+          ],
+          "viewers": 2,
+          "shill": true,
+          "shill_why": "Creator streamt eigenen Coin",
+          "mc": 12287.599876555829
+        },
+        {
+          "ts": 1796114802.7380629,
+          "platform": "pump.fun live",
+          "channel": "J8kAapJXwRakPR5jP7xMyoWQjzFLrAt5JjaMVS1C7tWc",
+          "text": "Day 6",
+          "mints": [
+            "6T5vWx7WCWqbRb2MqtzXJ812JSeQyTKbFwpRRKHhpump"
+          ],
+          "tickers": [
+            "STAMP"
+          ],
+          "viewers": 0,
+          "shill": true,
+          "shill_why": "Creator streamt eigenen Coin",
+          "mc": 14136.42651480671
+        },
         {
           "ts": 1796114741.092896,
           "platform": "Kick",
@@ -9307,466 +9753,22 @@
           "shill": true,
           "shill_why": "Creator streamt eigenen Coin",
           "mc": 2050.1411828238247
-        },
-        {
-          "ts": 1796114741.092896,
-          "platform": "pump.fun live",
-          "channel": "6DZBhCuF1GjQDbhosHZ7hvDAA2TSKTBvcbK8sTjzMRRm",
-          "text": "O",
-          "mints": [
-            "25eDKrPdeZWbSVhYjzcpdcuEtBT2RbgsqEyDnRoMpump"
-          ],
-          "tickers": [
-            "$O"
-          ],
-          "viewers": 20,
-          "shill": true,
-          "shill_why": "Creator streamt eigenen Coin",
-          "mc": 2050.7256289200022
-        },
-        {
-          "ts": 1796114741.092896,
-          "platform": "pump.fun live",
-          "channel": "EWa9rEDVNMvuUc5c4G978KAHkiJnFgdBiAS6d2h5sXRi",
-          "text": "A",
-          "mints": [
-            "5so4kmqqUvgtJdedUueDz64p4nEhJeCmodKbQqeppump"
-          ],
-          "tickers": [
-            "$MAJOR"
-          ],
-          "viewers": 30,
-          "shill": true,
-          "shill_why": "Creator streamt eigenen Coin",
-          "mc": 2054.713186803503
-        },
-        {
-          "ts": 1796114741.092896,
-          "platform": "pump.fun live",
-          "channel": "8uX9uhhkT63dAg4w6bGaDhhiCNL4VPi9QkmgpH3V1viX",
-          "text": "My day",
-          "mints": [
-            "5aQr4FAFiSEGCsqrpc5D5vZvrjGCLMZ6w2FdPjXupump"
-          ],
-          "tickers": [
-            "MYDAY"
-          ],
-          "viewers": 3,
-          "shill": true,
-          "shill_why": "Creator streamt eigenen Coin",
-          "mc": 2090.270893189534
-        },
-        {
-          "ts": 1796114741.092896,
-          "platform": "pump.fun live",
-          "channel": "4vhdTDXzgvYKZcVPgtXnyRxCoKZot8CY43YhmmxjRRHM",
-          "text": "R",
-          "mints": [
-            "DN19UoW5dbaN2PM7FPxz66zj7LVLjYFeKXKBFuq4pump"
-          ],
-          "tickers": [
-            "$R"
-          ],
-          "viewers": 18,
-          "shill": true,
-          "shill_why": "Creator streamt eigenen Coin",
-          "mc": 2114.5599239812477
-        },
-        {
-          "ts": 1796114741.092896,
-          "platform": "pump.fun live",
-          "channel": "QcX1p8HmsLYcQPkTG29GuLnugHZbT6S4sJsxvtWxDaJ",
-          "text": "idk why the stream restarted",
-          "mints": [
-            "AZAHucKSeRQmQRChVciFxcPjeo1zuybrvVGktyd2pump"
-          ],
-          "tickers": [
-            "$WMCJ"
-          ],
-          "viewers": 2,
-          "shill": true,
-          "shill_why": "Creator streamt eigenen Coin",
-          "mc": 2130.423697947072
-        },
-        {
-          "ts": 1796114741.092896,
-          "platform": "pump.fun live",
-          "channel": "5rKHEHPaDvELP6jVbkyDu5G8U7vdhQc1YABWoUxJKSMW",
-          "text": "J",
-          "mints": [
-            "Fn5ikZ1VagQTt1B94zBeLP1Gixp2BCxtXVspUk9Vpump"
-          ],
-          "tickers": [
-            "$J"
-          ],
-          "viewers": 25,
-          "shill": true,
-          "shill_why": "Creator streamt eigenen Coin",
-          "mc": 2170.4084648077037
-        },
-        {
-          "ts": 1796114741.092896,
-          "platform": "pump.fun live",
-          "channel": "A79axQCi33eAmfsgyW6zaGeprTJVbu1LbGe2AHZwpdB4",
-          "text": "Toilet BAbies paired with Not Random- Diamond Hand Holders through bond., still early on this. Play Toilet BAbies- The Rise of Baby Jeet@ deeznts.gold",
-          "mints": [
-            "BabYcFw2QDxgSzwTwSsVp9RavCh7b7gLjFwtnjftSHit"
-          ],
-          "tickers": [
-            "BABYSHIT"
-          ],
-          "viewers": 3,
-          "shill": true,
-          "shill_why": "Creator streamt eigenen Coin",
-          "mc": 2271.126562794128
-        },
-        {
-          "ts": 1796114741.092896,
-          "platform": "pump.fun live",
-          "channel": "CpQAoQYtSPVsBGZ8A5yus9PYDqRefVVNLzU5XmUSES5H",
-          "text": "MILLIONS!!!",
-          "mints": [
-            "9oaNLxcvHErEuSZ9ohNWAsbdmfQ5r4gvKnuqdpZSpump"
-          ],
-          "tickers": [
-            "MILLION"
-          ],
-          "viewers": 0,
-          "shill": true,
-          "shill_why": "Creator streamt eigenen Coin",
-          "mc": 2276.2444081072495
-        },
-        {
-          "ts": 1796114741.092896,
-          "platform": "pump.fun live",
-          "channel": "F55zGFdymB5uVCiGq7ye71NK4ZuFgtQG7zLUygUq1C7x",
-          "text": "SIGNALFUN",
-          "mints": [
-            "ANAemUjUBm7u1fXXfnA6nfLEK96cZ8fd55RtM7dnpump"
-          ],
-          "tickers": [
-            "SIGNALFUN"
-          ],
-          "viewers": 0,
-          "shill": true,
-          "shill_why": "Creator streamt eigenen Coin",
-          "mc": 2510.7680616049356
-        },
-        {
-          "ts": 1796114741.092896,
-          "platform": "pump.fun live",
-          "channel": "EJCKi9Kg2RhJkRReDFLBmW8dEheLtEgnA1f5PWGT1Eqd",
-          "text": "Christmas Coin",
-          "mints": [
-            "Er82mfs7tXAQoDbWssA43QoFNAZ7TWQw4GMdAG2jpump"
-          ],
-          "tickers": [
-            "CHRISTMAS"
-          ],
-          "viewers": 0,
-          "shill": true,
-          "shill_why": "Creator streamt eigenen Coin",
-          "mc": 5688.104908307734
-        },
-        {
-          "ts": 1796114741.092896,
-          "platform": "pump.fun live",
-          "channel": "2RJjX35pD4RyRMaz7gd5mEKgSPaSMQqg44RWQJ6hbZdS",
-          "text": "1000 Pushups $Stuck To 5m",
-          "mints": [
-            "E3jahqz3Gk3Tc5wzwjzNxGUw2Rs3ZyVkXLwaCtsepump"
-          ],
-          "tickers": [
-            "STUCK"
-          ],
-          "viewers": 1,
-          "shill": true,
-          "shill_why": "Creator streamt eigenen Coin",
-          "mc": 9096.232420206286
-        },
-        {
-          "ts": 1796114741.092896,
-          "platform": "pump.fun live",
-          "channel": "7JaMUZbZfbf3qk1a8dfKkGH9yQHwfmWL8CXqsng3ThHK",
-          "text": "Kekius_Groktimus",
-          "mints": [
-            "6pXwgdQXACA12WcaTYTPMqewKeGLHE4WNS6drWBSpump"
-          ],
-          "tickers": [
-            "KG"
-          ],
-          "viewers": 3,
-          "shill": true,
-          "shill_why": "Creator streamt eigenen Coin",
-          "mc": 12290.64545093942
-        },
-        {
-          "ts": 1796114741.092896,
-          "platform": "pump.fun live",
-          "channel": "AwkExRCM3GGXbjtqsjopwGUvt8NEWsUavS8Co5Et7zYV",
-          "text": "T1K0",
-          "mints": [
-            "4dYpZESEYsKZDk3gKbw9mpd2aMfmHgie7wbKpkQdpump"
-          ],
-          "tickers": [
-            "T1K0"
-          ],
-          "viewers": 1,
-          "shill": true,
-          "shill_why": "Creator streamt eigenen Coin",
-          "mc": 13139.752813106756
-        },
-        {
-          "ts": 1796114741.092896,
-          "platform": "pump.fun live",
-          "channel": "FnZm9gzc9RzXs53KyzH4mUjKDkuuMVjCcZD9VvRNQtZg",
-          "text": "char",
-          "mints": [
-            "9k2nqjUrSh9p2ZBnWxNE3QRWYiLocrWZfoDm3Vdxpump"
-          ],
-          "tickers": [
-            "CHAR"
-          ],
-          "viewers": 3,
-          "shill": true,
-          "shill_why": "Creator streamt eigenen Coin",
-          "mc": 17380.269229915455
-        },
-        {
-          "ts": 1796114741.092896,
-          "platform": "pump.fun live",
-          "channel": "2aBMRWh6zhCmqdXN457DH58JGbUydpUNQPEN5uNB9VeU",
-          "text": "Praxi's live brain 🧠 Watch an AI CEO learn in real time",
-          "mints": [
-            "64tbhe6oprWwoaSMzNAHtZanzWGyaZhV8JLvuVQ6pump"
-          ],
-          "tickers": [
-            "PACS"
-          ],
-          "viewers": 0,
-          "shill": true,
-          "shill_why": "Creator streamt eigenen Coin",
-          "mc": 23815.304473445005
-        },
-        {
-          "ts": 1796114741.092896,
-          "platform": "pump.fun live",
-          "channel": "4ngVs2GKZ1jqVVzFJYfU6BCCwxEvWjFW7SBXiVkw6iQT",
-          "text": "countdown",
-          "mints": [
-            "7cPKubouxwsSy4aAKHtDKUETZ6uxVZDntRuy7Cappump"
-          ],
-          "tickers": [
-            "GOAT"
-          ],
-          "viewers": 0,
-          "shill": true,
-          "shill_why": "Creator streamt eigenen Coin",
-          "mc": 133852.96154131708
-        },
-        {
-          "ts": 1796114741.092896,
-          "platform": "pump.fun live",
-          "channel": "J8kAapJXwRakPR5jP7xMyoWQjzFLrAt5JjaMVS1C7tWc",
-          "text": "Day 6",
-          "mints": [
-            "6T5vWx7WCWqbRb2MqtzXJ812JSeQyTKbFwpRRKHhpump"
-          ],
-          "tickers": [
-            "STAMP"
-          ],
-          "viewers": 0,
-          "shill": true,
-          "shill_why": "Creator streamt eigenen Coin",
-          "mc": 14136.086441356105
-        },
-        {
-          "ts": 1796114679.9682937,
-          "platform": "Kick",
-          "channel": "pljnkofficial",
-          "text": "Plonk gameplay stream\n\nhttps://pump.fun/coin/HG6dbpS5NS6eaL1eGQhySa3NGX83s58eowg5ucCcpump",
-          "mints": [
-            "HG6dbpS5NS6eaL1eGQhySa3NGX83s58eowg5ucCcpump"
-          ],
-          "tickers": [],
-          "viewers": 2,
-          "shill": false,
-          "shill_why": "",
-          "mc": null
-        },
-        {
-          "ts": 1796114679.9682937,
-          "platform": "Kick",
-          "channel": "kick_thekonrad",
-          "text": "24/7 $Stuck to 5M - Not leaving my room until $Stuck hits 5m MCap",
-          "mints": [],
-          "tickers": [
-            "STUCK"
-          ],
-          "viewers": 2,
-          "shill": false,
-          "shill_why": "",
-          "mc": null
-        },
-        {
-          "ts": 1796114679.9682937,
-          "platform": "pump.fun live",
-          "channel": "HGWWTcfu5PhxJ9cWGxXpsFcz5GhgiGnxKMtkvMnAU8pv",
-          "text": "stream preview  Broadcast mode",
-          "mints": [
-            "HoThezbKtVHpzYBADtunW9nSN4tZXoVePTYVyFFNpump"
-          ],
-          "tickers": [
-            "USDOLLY"
-          ],
-          "viewers": 1,
-          "shill": true,
-          "shill_why": "Creator streamt eigenen Coin",
-          "mc": 3397.198917519052
-        },
-        {
-          "ts": 1796114679.9682937,
-          "platform": "pump.fun live",
-          "channel": "1gYDHSZyhAmeJQtXc5afPNaFmaWfRhQmamoG39kbSLh",
-          "text": "Xmas Tree on Pump :)",
-          "mints": [
-            "EemGFYRYxWVqvbEXAkzdHRdccUQmQfFEujUSWUhCpump"
-          ],
-          "tickers": [
-            "TREE"
-          ],
-          "viewers": 0,
-          "shill": true,
-          "shill_why": "Creator streamt eigenen Coin",
-          "mc": 1971.6682204698602
-        },
-        {
-          "ts": 1796114679.9682937,
-          "platform": "pump.fun live",
-          "channel": "HGWWTcfu5PhxJ9cWGxXpsFcz5GhgiGnxKMtkvMnAU8pv",
-          "text": "stream preview  Broadcast mode",
-          "mints": [
-            "69t9AdsjxGLSsEPk3wQDfDUyveuKfprJgfSkuRtNpump"
-          ],
-          "tickers": [
-            "GAIN$"
-          ],
-          "viewers": 0,
-          "shill": true,
-          "shill_why": "Creator streamt eigenen Coin",
-          "mc": 798.5107230504342
-        },
-        {
-          "ts": 1796114679.9682937,
-          "platform": "pump.fun live",
-          "channel": "6jsHhJk2vFGmRW5L12UQqBK9zgjewH8KRtqB7rogwX7u",
-          "text": "ZOMBCASH",
-          "mints": [
-            "6cCBF9gtyp3c6VmyxUWzETk3yFmxhjvPm15cxicfpump"
-          ],
-          "tickers": [
-            "ZOMBCASH"
-          ],
-          "viewers": 2,
-          "shill": true,
-          "shill_why": "Creator streamt eigenen Coin",
-          "mc": 2049.353611646517
-        },
-        {
-          "ts": 1796114679.9682937,
-          "platform": "pump.fun live",
-          "channel": "C52sv1zVr3KBoxr2DauFSZHrJ7gQqq4uXp7r5aeRbigX",
-          "text": "shyboo stream",
-          "mints": [
-            "FV7Tpf8ZjqSb66XADvYjipSS7daUjx2xew6HPZetpump"
-          ],
-          "tickers": [
-            "SHYBOO"
-          ],
-          "viewers": 0,
-          "shill": true,
-          "shill_why": "Creator streamt eigenen Coin",
-          "mc": 2372.4010883748024
-        },
-        {
-          "ts": 1796114679.9682937,
-          "platform": "pump.fun live",
-          "channel": "HGWWTcfu5PhxJ9cWGxXpsFcz5GhgiGnxKMtkvMnAU8pv",
-          "text": "stream preview  Broadcast mode",
-          "mints": [
-            "3jSxp7MtG39gBvj5K8Cw8gzwGqZY99PKKvVsKwxEpump"
-          ],
-          "tickers": [
-            "GETU$DOLLY"
-          ],
-          "viewers": 0,
-          "shill": true,
-          "shill_why": "Creator streamt eigenen Coin",
-          "mc": 2627.6661905967
-        },
-        {
-          "ts": 1796114679.9682937,
-          "platform": "pump.fun live",
-          "channel": "HMSzDKfrEtAVgSeHXrzDmaCbEohxZ3THCSz2xFVsfcHw",
-          "text": "Live NEAT bot training on SMB1 rom hacks, evolving toward kaizo level mastery",
-          "mints": [
-            "3ZK7PcfGGRGBKRMTxDzFKtadetC8swyydpFzKaNtpump"
-          ],
-          "tickers": [
-            "NEVO"
-          ],
-          "viewers": 1,
-          "shill": true,
-          "shill_why": "Creator streamt eigenen Coin",
-          "mc": 3341.79903067547
-        },
-        {
-          "ts": 1796114679.9682937,
-          "platform": "pump.fun live",
-          "channel": "AFzqFnTqMZ1JYe2hn4szrJuDSMeMGCdux4KLCkHz3GCV",
-          "text": "SANTA FACTROY on @APPLE",
-          "mints": [
-            "856eo2Q9FRC5Wb9GxAFpUR4SdaHiod3bP6Z6bGbopump"
-          ],
-          "tickers": [
-            "SANTA"
-          ],
-          "viewers": 0,
-          "shill": true,
-          "shill_why": "Creator streamt eigenen Coin",
-          "mc": 5884.171041821655
-        },
-        {
-          "ts": 1796114679.9682937,
-          "platform": "pump.fun live",
-          "channel": "D4Vx8mEt2RgKJuKDDceAM2uq2zjLGo3dPwZT3bz2hboX",
-          "text": "GM! 75% LOCKED!",
-          "mints": [
-            "GVi4bKLEopSxXVVLhoWeYm9TkEH1yoBf42LXuPs4pump"
-          ],
-          "tickers": [
-            "HEATSTREET"
-          ],
-          "viewers": 0,
-          "shill": true,
-          "shill_why": "Creator streamt eigenen Coin",
-          "mc": 53122.5899270319
         }
       ],
       "spikes": [
         {
           "key": "$MYDAY",
-          "now_10m": 3,
+          "now_10m": 4,
           "avg_10m_prev": 0.0
         },
         {
           "key": "5aQr4FAFiSEGCsqrpc5D5vZvrjGCLMZ6w2FdPjXupump",
-          "now_10m": 3,
+          "now_10m": 4,
           "avg_10m_prev": 0.0
         }
       ]
     },
-    "ts": 1796114784.7326765,
+    "ts": 1796114840.118763,
     "perf_since_reset": {
       "n": 66,
       "win_rate": 0.24242424242424243,
@@ -15503,84 +15505,24 @@
   },
   "feed": [
     {
-      "symbol": "BLOCK",
-      "mint": "Bg3cwe63nZ6DoZr1J46yqtNghhTdoK7ZqyYkVrGnpump",
-      "pool": "DZqgeiCDporEzB8uTWi2u7SUC4UUMELmaib3ZbjcQfbE",
-      "dex": "pump-fun",
-      "early": true,
-      "source": "ds_profiles",
-      "mcap": 2068.22,
-      "liq": 0.0,
-      "age_min": 43.97,
-      "created_at": "2026-12-01T08:02:26Z",
-      "decision": "seen",
-      "reason": null,
-      "score": null,
-      "pump_score": null,
-      "pump_reasons": [],
-      "ts": 1796114784.4580302,
-      "t": "2026-12-01 09:46:24 CET",
-      "id": "Bg3cwe63nZ6DoZr1J46yqtNghhTdoK7ZqyYkVrGnpump-1796114784458"
-    },
-    {
-      "symbol": "Luna",
-      "mint": "G8mBCUDBq7AxXhXwrjSjmNmVyUTd9aCbDBh7jvJfpump",
-      "pool": "7VgFqFWDT1kPPE8PPiqmEbmBMtbbPHa2ViS2oZcgDoAb",
-      "dex": "pump-fun",
-      "early": true,
-      "source": "ds_profiles",
-      "mcap": 6925.15,
-      "liq": 0.0,
-      "age_min": 68.59,
-      "created_at": "2026-12-01T07:37:49Z",
-      "decision": "seen",
-      "reason": null,
-      "score": null,
-      "pump_score": null,
-      "pump_reasons": [],
-      "ts": 1796114784.4621277,
-      "t": "2026-12-01 09:46:24 CET",
-      "id": "G8mBCUDBq7AxXhXwrjSjmNmVyUTd9aCbDBh7jvJfpump-1796114784462"
-    },
-    {
-      "symbol": "MEME",
-      "mint": "ACRpLggShPRZ5JJx82awLDdLiar8zgts3XBbcnWMpump",
-      "pool": "BjKFMBvJTKosmDrn7uCnB8vRAoN1DSLk4e4mMies2KFh",
-      "dex": "pump-fun",
-      "early": true,
-      "source": "ds_profiles",
-      "mcap": 2432.91,
-      "liq": 0.0,
-      "age_min": 101.47,
-      "created_at": "2026-12-01T07:04:56Z",
-      "decision": "seen",
-      "reason": null,
-      "score": null,
-      "pump_score": null,
-      "pump_reasons": [],
-      "ts": 1796114784.4672883,
-      "t": "2026-12-01 09:46:24 CET",
-      "id": "ACRpLggShPRZ5JJx82awLDdLiar8zgts3XBbcnWMpump-1796114784467"
-    },
-    {
       "symbol": "Rajabik",
       "mint": "Asie2xTtutUwgkhcDScTpeJLEjPM2iK7ysHPPdew1RHk",
       "pool": "369qA3421iz5e8zVKiFPYY6ATXcgpsnKSrqE1ccuqUHi",
       "dex": "pump-fun",
       "early": true,
       "source": "ds_profiles",
-      "mcap": 4622.03,
+      "mcap": 5285.7,
       "liq": 0.0,
-      "age_min": 99.37,
+      "age_min": 100.3,
       "created_at": "2026-12-01T07:07:02Z",
       "decision": "seen",
       "reason": null,
       "score": null,
       "pump_score": null,
       "pump_reasons": [],
-      "ts": 1796114784.4711854,
-      "t": "2026-12-01 09:46:24 CET",
-      "id": "Asie2xTtutUwgkhcDScTpeJLEjPM2iK7ysHPPdew1RHk-1796114784471"
+      "ts": 1796114839.9121325,
+      "t": "2026-12-01 09:47:19 CET",
+      "id": "Asie2xTtutUwgkhcDScTpeJLEjPM2iK7ysHPPdew1RHk-1796114839912"
     },
     {
       "symbol": "WEIRDCORE",
@@ -15591,16 +15533,16 @@
       "source": "ds_profiles",
       "mcap": 15405.29,
       "liq": 0.0,
-      "age_min": 165.47,
+      "age_min": 166.4,
       "created_at": "2026-12-01T06:00:56Z",
       "decision": "seen",
       "reason": null,
       "score": null,
       "pump_score": null,
       "pump_reasons": [],
-      "ts": 1796114784.4749036,
-      "t": "2026-12-01 09:46:24 CET",
-      "id": "5Bca3oUBDCawrf5WCShW25d2jLJ6hVLXXTn9kpLspump-1796114784474"
+      "ts": 1796114839.9163506,
+      "t": "2026-12-01 09:47:19 CET",
+      "id": "5Bca3oUBDCawrf5WCShW25d2jLJ6hVLXXTn9kpLspump-1796114839916"
     },
     {
       "symbol": "Manifest",
@@ -15611,16 +15553,16 @@
       "source": "ds_profiles",
       "mcap": 2058.95,
       "liq": 0.0,
-      "age_min": 160.57,
+      "age_min": 161.5,
       "created_at": "2026-12-01T06:05:50Z",
       "decision": "seen",
       "reason": null,
       "score": null,
       "pump_score": null,
       "pump_reasons": [],
-      "ts": 1796114784.4798238,
-      "t": "2026-12-01 09:46:24 CET",
-      "id": "CCSRyJXvkQfRRnNMvxtCubCXkPUqmGBEQ2PtV9VYpump-1796114784479"
+      "ts": 1796114839.9203556,
+      "t": "2026-12-01 09:47:19 CET",
+      "id": "CCSRyJXvkQfRRnNMvxtCubCXkPUqmGBEQ2PtV9VYpump-1796114839920"
     },
     {
       "symbol": "Mbio",
@@ -15631,16 +15573,16 @@
       "source": "ds_profiles",
       "mcap": 10471.87,
       "liq": 0.0,
-      "age_min": 408.81,
+      "age_min": 409.73,
       "created_at": "2026-12-01T01:57:36Z",
       "decision": "seen",
       "reason": null,
       "score": null,
       "pump_score": null,
       "pump_reasons": [],
-      "ts": 1796114784.4845114,
-      "t": "2026-12-01 09:46:24 CET",
-      "id": "BhUnp7r1D8b6QQjuX4viHNadYvWrwEZZToSQrUwSpump-1796114784484"
+      "ts": 1796114839.924251,
+      "t": "2026-12-01 09:47:19 CET",
+      "id": "BhUnp7r1D8b6QQjuX4viHNadYvWrwEZZToSQrUwSpump-1796114839924"
     },
     {
       "symbol": "MOG",
@@ -15651,16 +15593,16 @@
       "source": "ds_profiles",
       "mcap": 2066.44,
       "liq": 0.0,
-      "age_min": 203.36,
+      "age_min": 204.28,
       "created_at": "2026-12-01T05:23:03Z",
       "decision": "seen",
       "reason": null,
       "score": null,
       "pump_score": null,
       "pump_reasons": [],
-      "ts": 1796114784.4901884,
-      "t": "2026-12-01 09:46:24 CET",
-      "id": "HHFVADKRiqV3ZbjqVJfHTCG8oJEn9VLuPF9oywzbpump-1796114784490"
+      "ts": 1796114839.9283004,
+      "t": "2026-12-01 09:47:19 CET",
+      "id": "HHFVADKRiqV3ZbjqVJfHTCG8oJEn9VLuPF9oywzbpump-1796114839928"
     },
     {
       "symbol": "Trench",
@@ -15671,16 +15613,16 @@
       "source": "ds_boosts",
       "mcap": 3084.73,
       "liq": 0.0,
-      "age_min": 493.77,
+      "age_min": 494.7,
       "created_at": "2026-12-01T00:32:38Z",
       "decision": "seen",
       "reason": null,
       "score": null,
       "pump_score": null,
       "pump_reasons": [],
-      "ts": 1796114784.4950385,
-      "t": "2026-12-01 09:46:24 CET",
-      "id": "BR3DMzUNh9nK1159pNTeNZofRmzEk6gv5z4V2Tkrpump-1796114784495"
+      "ts": 1796114839.9321804,
+      "t": "2026-12-01 09:47:19 CET",
+      "id": "BR3DMzUNh9nK1159pNTeNZofRmzEk6gv5z4V2Tkrpump-1796114839932"
     },
     {
       "symbol": "FIREBALL",
@@ -15691,16 +15633,16 @@
       "source": "ds_boosts",
       "mcap": 2964.91,
       "liq": 0.0,
-      "age_min": 523.01,
+      "age_min": 523.93,
       "created_at": "2026-12-01T00:03:24Z",
       "decision": "seen",
       "reason": null,
       "score": null,
       "pump_score": null,
       "pump_reasons": [],
-      "ts": 1796114784.4996796,
-      "t": "2026-12-01 09:46:24 CET",
-      "id": "7vP5E7cemBPkYqs5A9d1dJSrJXiHM3wkyczWcXWsfire-1796114784499"
+      "ts": 1796114839.9359214,
+      "t": "2026-12-01 09:47:19 CET",
+      "id": "7vP5E7cemBPkYqs5A9d1dJSrJXiHM3wkyczWcXWsfire-1796114839935"
     },
     {
       "symbol": "SANTA",
@@ -15711,16 +15653,16 @@
       "source": "ds_boosts",
       "mcap": 5899.98,
       "liq": 0.0,
-      "age_min": 4909.61,
+      "age_min": 4910.53,
       "created_at": "2026-11-27T22:56:48Z",
       "decision": "seen",
       "reason": null,
       "score": null,
       "pump_score": null,
       "pump_reasons": [],
-      "ts": 1796114784.5040932,
-      "t": "2026-12-01 09:46:24 CET",
-      "id": "856eo2Q9FRC5Wb9GxAFpUR4SdaHiod3bP6Z6bGbopump-1796114784504"
+      "ts": 1796114839.9399476,
+      "t": "2026-12-01 09:47:19 CET",
+      "id": "856eo2Q9FRC5Wb9GxAFpUR4SdaHiod3bP6Z6bGbopump-1796114839939"
     },
     {
       "symbol": "FROST",
@@ -15731,16 +15673,16 @@
       "source": "ds_boosts",
       "mcap": 3492.32,
       "liq": 0.0,
-      "age_min": 650.23,
+      "age_min": 651.15,
       "created_at": "2026-11-30T21:56:11Z",
       "decision": "seen",
       "reason": null,
       "score": null,
       "pump_score": null,
       "pump_reasons": [],
-      "ts": 1796114784.510225,
-      "t": "2026-12-01 09:46:24 CET",
-      "id": "3pQpDzGbwM7rkNLy6ZrQRrde24J2qZ4fiwC2axbqhkws-1796114784510"
+      "ts": 1796114839.9438963,
+      "t": "2026-12-01 09:47:19 CET",
+      "id": "3pQpDzGbwM7rkNLy6ZrQRrde24J2qZ4fiwC2axbqhkws-1796114839943"
     },
     {
       "symbol": "ECLYON",
@@ -15751,16 +15693,16 @@
       "source": "ds_boosts",
       "mcap": 7267.93,
       "liq": 0.0,
-      "age_min": 2049.81,
+      "age_min": 2050.73,
       "created_at": "2026-11-29T22:36:36Z",
       "decision": "seen",
       "reason": null,
       "score": null,
       "pump_score": null,
       "pump_reasons": [],
-      "ts": 1796114784.5152955,
-      "t": "2026-12-01 09:46:24 CET",
-      "id": "9pZAm3rRzeQQiGrBdcLaQqjYaM1yRNjFtWrw7FpKpump-1796114784515"
+      "ts": 1796114839.9478765,
+      "t": "2026-12-01 09:47:19 CET",
+      "id": "9pZAm3rRzeQQiGrBdcLaQqjYaM1yRNjFtWrw7FpKpump-1796114839947"
     },
     {
       "symbol": "DANIEL",
@@ -15771,16 +15713,16 @@
       "source": "ds_boosts",
       "mcap": 2668.77,
       "liq": 0.0,
-      "age_min": 738.79,
+      "age_min": 739.72,
       "created_at": "2026-11-30T20:27:37Z",
       "decision": "seen",
       "reason": null,
       "score": null,
       "pump_score": null,
       "pump_reasons": [],
-      "ts": 1796114784.519379,
-      "t": "2026-12-01 09:46:24 CET",
-      "id": "J1LiAg3zMvtT4vNQ5t7siHCSFnSESgEuwTvx6tp2pump-1796114784519"
+      "ts": 1796114839.9518814,
+      "t": "2026-12-01 09:47:19 CET",
+      "id": "J1LiAg3zMvtT4vNQ5t7siHCSFnSESgEuwTvx6tp2pump-1796114839951"
     },
     {
       "symbol": "BULLISH",
@@ -15789,18 +15731,18 @@
       "dex": "pump-fun",
       "early": true,
       "source": "ds_boosts",
-      "mcap": 2198.5,
+      "mcap": 2142.43,
       "liq": 0.0,
-      "age_min": 766.74,
+      "age_min": 767.67,
       "created_at": "2026-11-30T19:59:40Z",
       "decision": "seen",
       "reason": null,
       "score": null,
       "pump_score": null,
       "pump_reasons": [],
-      "ts": 1796114784.5235405,
-      "t": "2026-12-01 09:46:24 CET",
-      "id": "4QCkBV8p18oRgeRtrgpFRQqgirUMp3VTArLSdrpepump-1796114784523"
+      "ts": 1796114839.9559557,
+      "t": "2026-12-01 09:47:19 CET",
+      "id": "4QCkBV8p18oRgeRtrgpFRQqgirUMp3VTArLSdrpepump-1796114839955"
     },
     {
       "symbol": "DVD",
@@ -15809,18 +15751,18 @@
       "dex": "pump-fun",
       "early": true,
       "source": "watchlist",
-      "mcap": 18375.2,
+      "mcap": 17016.32,
       "liq": 0.0,
-      "age_min": 56.21,
+      "age_min": 57.13,
       "created_at": "2026-12-01T07:50:12Z",
       "decision": "seen",
       "reason": null,
       "score": null,
       "pump_score": null,
       "pump_reasons": [],
-      "ts": 1796114784.5289505,
-      "t": "2026-12-01 09:46:24 CET",
-      "id": "FHCH9MhUKn8TQy7jeNTL3TbwapsJoR9AxYwd62aYpump-1796114784528"
+      "ts": 1796114839.9600356,
+      "t": "2026-12-01 09:47:19 CET",
+      "id": "FHCH9MhUKn8TQy7jeNTL3TbwapsJoR9AxYwd62aYpump-1796114839960"
     },
     {
       "symbol": "ZENTRO",
@@ -15831,16 +15773,16 @@
       "source": "watchlist",
       "mcap": 2207.73,
       "liq": 0.0,
-      "age_min": 3088.09,
+      "age_min": 3089.02,
       "created_at": "2026-11-29T05:18:19Z",
       "decision": "seen",
       "reason": null,
       "score": null,
       "pump_score": null,
       "pump_reasons": [],
-      "ts": 1796114784.532991,
-      "t": "2026-12-01 09:46:24 CET",
-      "id": "BknxCsErsJqukXoCsZC2oJva8bjdikCbQVBw4dk8pump-1796114784532"
+      "ts": 1796114839.9639614,
+      "t": "2026-12-01 09:47:19 CET",
+      "id": "BknxCsErsJqukXoCsZC2oJva8bjdikCbQVBw4dk8pump-1796114839963"
     },
     {
       "symbol": "SOLVI",
@@ -15851,16 +15793,16 @@
       "source": "watchlist",
       "mcap": 78.5,
       "liq": 0.0,
-      "age_min": 31.83,
+      "age_min": 32.75,
       "created_at": "2026-12-01T08:14:35Z",
       "decision": "seen",
       "reason": null,
       "score": null,
       "pump_score": null,
       "pump_reasons": [],
-      "ts": 1796114784.5377588,
-      "t": "2026-12-01 09:46:24 CET",
-      "id": "4kkEnsmfn8dMjB1AAv6whZhG88jFHUyZa2FNiwhCpump-1796114784537"
+      "ts": 1796114839.967811,
+      "t": "2026-12-01 09:47:19 CET",
+      "id": "4kkEnsmfn8dMjB1AAv6whZhG88jFHUyZa2FNiwhCpump-1796114839967"
     },
     {
       "symbol": "CASHTAG",
@@ -15869,18 +15811,18 @@
       "dex": "pump-fun",
       "early": true,
       "source": "watchlist",
-      "mcap": 2550.06,
+      "mcap": 2542.36,
       "liq": 0.0,
-      "age_min": 45.34,
+      "age_min": 46.27,
       "created_at": "2026-12-01T08:01:04Z",
       "decision": "seen",
       "reason": null,
       "score": null,
       "pump_score": null,
       "pump_reasons": [],
-      "ts": 1796114784.5498886,
-      "t": "2026-12-01 09:46:24 CET",
-      "id": "8ymqmZSnxUMNfEmBu8Bj32WHXKpbUAZ2AVttBE5Qcash-1796114784549"
+      "ts": 1796114839.972035,
+      "t": "2026-12-01 09:47:19 CET",
+      "id": "8ymqmZSnxUMNfEmBu8Bj32WHXKpbUAZ2AVttBE5Qcash-1796114839972"
     },
     {
       "symbol": "croakie",
@@ -15889,18 +15831,18 @@
       "dex": "pump-fun",
       "early": true,
       "source": "watchlist",
-      "mcap": 5565.06,
+      "mcap": 5334.14,
       "liq": 0.0,
-      "age_min": 133.64,
+      "age_min": 134.57,
       "created_at": "2026-12-01T06:32:46Z",
       "decision": "seen",
       "reason": null,
       "score": null,
       "pump_score": null,
       "pump_reasons": [],
-      "ts": 1796114784.555605,
-      "t": "2026-12-01 09:46:24 CET",
-      "id": "EXUR7Vq6x5Jt8CkSVhRdcT7tJ6cFtoQXi25wMnwSpump-1796114784555"
+      "ts": 1796114839.9761643,
+      "t": "2026-12-01 09:47:19 CET",
+      "id": "EXUR7Vq6x5Jt8CkSVhRdcT7tJ6cFtoQXi25wMnwSpump-1796114839976"
     },
     {
       "symbol": "POG",
@@ -15911,16 +15853,16 @@
       "source": "watchlist",
       "mcap": 3058.06,
       "liq": 0.0,
-      "age_min": 53.71,
+      "age_min": 54.63,
       "created_at": "2026-12-01T07:52:42Z",
       "decision": "seen",
       "reason": null,
       "score": null,
       "pump_score": null,
       "pump_reasons": [],
-      "ts": 1796114784.5618966,
-      "t": "2026-12-01 09:46:24 CET",
-      "id": "ENdZV4gMVszkdQPMCSTtGQgyVuu2e7Km9MKpAWd8pump-1796114784561"
+      "ts": 1796114839.980188,
+      "t": "2026-12-01 09:47:19 CET",
+      "id": "ENdZV4gMVszkdQPMCSTtGQgyVuu2e7Km9MKpAWd8pump-1796114839980"
     },
     {
       "symbol": "SANTASOL",
@@ -15931,16 +15873,16 @@
       "source": "watchlist",
       "mcap": 5387.12,
       "liq": 0.0,
-      "age_min": 1523.68,
+      "age_min": 1524.6,
       "created_at": "2026-11-30T07:22:44Z",
       "decision": "seen",
       "reason": null,
       "score": null,
       "pump_score": null,
       "pump_reasons": [],
-      "ts": 1796114784.5659776,
-      "t": "2026-12-01 09:46:24 CET",
-      "id": "EfJgfCmvgALu9oASXEmaCS4GSPbNFSCKk9xbk3Y9pump-1796114784565"
+      "ts": 1796114839.9840467,
+      "t": "2026-12-01 09:47:19 CET",
+      "id": "EfJgfCmvgALu9oASXEmaCS4GSPbNFSCKk9xbk3Y9pump-1796114839984"
     },
     {
       "symbol": "Orange",
@@ -15951,16 +15893,16 @@
       "source": "watchlist",
       "mcap": 2585.59,
       "liq": 0.0,
-      "age_min": 813.81,
+      "age_min": 814.73,
       "created_at": "2026-11-30T19:12:36Z",
       "decision": "seen",
       "reason": null,
       "score": null,
       "pump_score": null,
       "pump_reasons": [],
-      "ts": 1796114784.5710382,
-      "t": "2026-12-01 09:46:24 CET",
-      "id": "EsCgGkS5YHq9euj2kpaDEk8q6qLF3jFscy35kz3cpump-1796114784571"
+      "ts": 1796114839.9880195,
+      "t": "2026-12-01 09:47:19 CET",
+      "id": "EsCgGkS5YHq9euj2kpaDEk8q6qLF3jFscy35kz3cpump-1796114839988"
     },
     {
       "symbol": "frinkcoin",
@@ -15971,16 +15913,16 @@
       "source": "watchlist",
       "mcap": 3441.21,
       "liq": 0.0,
-      "age_min": 194.18,
+      "age_min": 195.1,
       "created_at": "2026-12-01T05:32:14Z",
       "decision": "seen",
       "reason": null,
       "score": null,
       "pump_score": null,
       "pump_reasons": [],
-      "ts": 1796114784.5754054,
-      "t": "2026-12-01 09:46:24 CET",
-      "id": "8obfkxTx2c8DxVCiqGaCHTMG623EV9pBzMvn6eftpump-1796114784575"
+      "ts": 1796114839.992136,
+      "t": "2026-12-01 09:47:19 CET",
+      "id": "8obfkxTx2c8DxVCiqGaCHTMG623EV9pBzMvn6eftpump-1796114839992"
     },
     {
       "symbol": "BARN",
@@ -15991,16 +15933,16 @@
       "source": "watchlist",
       "mcap": 0.0,
       "liq": 0.0,
-      "age_min": 208.03,
+      "age_min": 208.95,
       "created_at": "2026-12-01T05:18:23Z",
       "decision": "seen",
       "reason": null,
       "score": null,
       "pump_score": null,
       "pump_reasons": [],
-      "ts": 1796114784.583542,
-      "t": "2026-12-01 09:46:24 CET",
-      "id": "4YqdHhEHxSytfSEUwPpcppFCfDkYbAaSwSTwysYzpump-1796114784583"
+      "ts": 1796114839.996138,
+      "t": "2026-12-01 09:47:19 CET",
+      "id": "4YqdHhEHxSytfSEUwPpcppFCfDkYbAaSwSTwysYzpump-1796114839996"
     },
     {
       "symbol": "human",
@@ -16011,16 +15953,16 @@
       "source": "watchlist",
       "mcap": 2038.55,
       "liq": 0.0,
-      "age_min": 114.86,
+      "age_min": 115.78,
       "created_at": "2026-12-01T06:51:33Z",
       "decision": "seen",
       "reason": null,
       "score": null,
       "pump_score": null,
       "pump_reasons": [],
-      "ts": 1796114784.588533,
-      "t": "2026-12-01 09:46:24 CET",
-      "id": "68aAQrEqQsB6FQYpt4SfVtruF8xkZg1UWYq9cmWApump-1796114784588"
+      "ts": 1796114840.000225,
+      "t": "2026-12-01 09:47:20 CET",
+      "id": "68aAQrEqQsB6FQYpt4SfVtruF8xkZg1UWYq9cmWApump-1796114840000"
     },
     {
       "symbol": "Ledger",
@@ -16031,16 +15973,16 @@
       "source": "watchlist",
       "mcap": 2559.44,
       "liq": 0.0,
-      "age_min": 145.88,
+      "age_min": 146.8,
       "created_at": "2026-12-01T06:20:32Z",
       "decision": "seen",
       "reason": null,
       "score": null,
       "pump_score": null,
       "pump_reasons": [],
-      "ts": 1796114784.5924885,
-      "t": "2026-12-01 09:46:24 CET",
-      "id": "9Fr5NKqCVTFW3gE6REN2Cez2G1cvgVQVj9qgbCPupump-1796114784592"
+      "ts": 1796114840.0045261,
+      "t": "2026-12-01 09:47:20 CET",
+      "id": "9Fr5NKqCVTFW3gE6REN2Cez2G1cvgVQVj9qgbCPupump-1796114840004"
     },
     {
       "symbol": "DDD",
@@ -16051,16 +15993,16 @@
       "source": "watchlist",
       "mcap": 2041.38,
       "liq": 0.0,
-      "age_min": 157.24,
+      "age_min": 158.17,
       "created_at": "2026-12-01T06:09:10Z",
       "decision": "seen",
       "reason": null,
       "score": null,
       "pump_score": null,
       "pump_reasons": [],
-      "ts": 1796114784.5967817,
-      "t": "2026-12-01 09:46:24 CET",
-      "id": "6LifZxUzMrYteD45QEZca1gb6PQQGXC6muFwLdkkpump-1796114784596"
+      "ts": 1796114840.0088537,
+      "t": "2026-12-01 09:47:20 CET",
+      "id": "6LifZxUzMrYteD45QEZca1gb6PQQGXC6muFwLdkkpump-1796114840008"
     },
     {
       "symbol": "GTA6 Coin",
@@ -16071,16 +16013,16 @@
       "source": "watchlist",
       "mcap": 2039.05,
       "liq": 0.0,
-      "age_min": 156.44,
+      "age_min": 157.37,
       "created_at": "2026-12-01T06:09:58Z",
       "decision": "seen",
       "reason": null,
       "score": null,
       "pump_score": null,
       "pump_reasons": [],
-      "ts": 1796114784.6020274,
-      "t": "2026-12-01 09:46:24 CET",
-      "id": "cYTijg2Kp3BMctDMFk8aspADPgkBBXU7r1MiF2Zpump-1796114784602"
+      "ts": 1796114840.0142357,
+      "t": "2026-12-01 09:47:20 CET",
+      "id": "cYTijg2Kp3BMctDMFk8aspADPgkBBXU7r1MiF2Zpump-1796114840014"
     },
     {
       "symbol": "SOLHERO",
@@ -16091,16 +16033,16 @@
       "source": "watchlist",
       "mcap": 9169.97,
       "liq": 0.0,
-      "age_min": 21119.91,
+      "age_min": 21120.83,
       "created_at": "2026-11-16T16:46:30Z",
       "decision": "seen",
       "reason": null,
       "score": null,
       "pump_score": null,
       "pump_reasons": [],
-      "ts": 1796114784.6071095,
-      "t": "2026-12-01 09:46:24 CET",
-      "id": "8PoxWcu3dB6ha2hXC5JWcBw4MMNKtQtdy7Ttuf4opump-1796114784607"
+      "ts": 1796114840.018085,
+      "t": "2026-12-01 09:47:20 CET",
+      "id": "8PoxWcu3dB6ha2hXC5JWcBw4MMNKtQtdy7Ttuf4opump-1796114840018"
     },
     {
       "symbol": "ELF",
@@ -16111,16 +16053,16 @@
       "source": "watchlist",
       "mcap": 2294.43,
       "liq": 0.0,
-      "age_min": 190.14,
+      "age_min": 191.07,
       "created_at": "2026-12-01T05:36:16Z",
       "decision": "seen",
       "reason": null,
       "score": null,
       "pump_score": null,
       "pump_reasons": [],
-      "ts": 1796114784.6125677,
-      "t": "2026-12-01 09:46:24 CET",
-      "id": "8NJV8DizLxKhjbFqaYEDTXuHj28BZvWGYVCSrwJMpump-1796114784612"
+      "ts": 1796114840.0218973,
+      "t": "2026-12-01 09:47:20 CET",
+      "id": "8NJV8DizLxKhjbFqaYEDTXuHj28BZvWGYVCSrwJMpump-1796114840021"
     },
     {
       "symbol": "DOH",
@@ -16131,16 +16073,16 @@
       "source": "watchlist",
       "mcap": 2105.87,
       "liq": 0.0,
-      "age_min": 196.18,
+      "age_min": 197.1,
       "created_at": "2026-12-01T05:30:14Z",
       "decision": "seen",
       "reason": null,
       "score": null,
       "pump_score": null,
       "pump_reasons": [],
-      "ts": 1796114784.6176555,
-      "t": "2026-12-01 09:46:24 CET",
-      "id": "3t2hj3GASGAf3sSpKqyr7Nh3ouG9kf1DCKvyQ5Gwpump-1796114784617"
+      "ts": 1796114840.0258875,
+      "t": "2026-12-01 09:47:20 CET",
+      "id": "3t2hj3GASGAf3sSpKqyr7Nh3ouG9kf1DCKvyQ5Gwpump-1796114840025"
     },
     {
       "symbol": "Krusty",
@@ -16151,16 +16093,16 @@
       "source": "watchlist",
       "mcap": 2045.48,
       "liq": 0.0,
-      "age_min": 204.71,
+      "age_min": 205.63,
       "created_at": "2026-12-01T05:21:42Z",
       "decision": "seen",
       "reason": null,
       "score": null,
       "pump_score": null,
       "pump_reasons": [],
-      "ts": 1796114784.6236992,
-      "t": "2026-12-01 09:46:24 CET",
-      "id": "9etJJREBw1FynWUQJq8cKh17QpVfS217SfFbTDVppump-1796114784623"
+      "ts": 1796114840.029922,
+      "t": "2026-12-01 09:47:20 CET",
+      "id": "9etJJREBw1FynWUQJq8cKh17QpVfS217SfFbTDVppump-1796114840029"
     },
     {
       "symbol": "KRUSTY",
@@ -16171,16 +16113,16 @@
       "source": "watchlist",
       "mcap": 2092.17,
       "liq": 0.0,
-      "age_min": 207.61,
+      "age_min": 208.53,
       "created_at": "2026-12-01T05:18:48Z",
       "decision": "seen",
       "reason": null,
       "score": null,
       "pump_score": null,
       "pump_reasons": [],
-      "ts": 1796114784.6275811,
-      "t": "2026-12-01 09:46:24 CET",
-      "id": "5DFxQ8h3QMnagBvvNWmLvKGj2qgLJ8Hsrw8hPdZsysCn-1796114784627"
+      "ts": 1796114840.033779,
+      "t": "2026-12-01 09:47:20 CET",
+      "id": "5DFxQ8h3QMnagBvvNWmLvKGj2qgLJ8Hsrw8hPdZsysCn-1796114840033"
     },
     {
       "symbol": "GTA6 Coin",
@@ -16191,16 +16133,16 @@
       "source": "watchlist",
       "mcap": 2056.48,
       "liq": 0.0,
-      "age_min": 219.04,
+      "age_min": 219.97,
       "created_at": "2026-12-01T05:07:22Z",
       "decision": "seen",
       "reason": null,
       "score": null,
       "pump_score": null,
       "pump_reasons": [],
-      "ts": 1796114784.6387527,
-      "t": "2026-12-01 09:46:24 CET",
-      "id": "EJLbeo8mrmfQp2MfeiyHS42v2jigLKmLFgcmdzngpump-1796114784638"
+      "ts": 1796114840.037633,
+      "t": "2026-12-01 09:47:20 CET",
+      "id": "EJLbeo8mrmfQp2MfeiyHS42v2jigLKmLFgcmdzngpump-1796114840037"
     },
     {
       "symbol": "IMAGINE",
@@ -16211,16 +16153,16 @@
       "source": "watchlist",
       "mcap": 2062.43,
       "liq": 0.0,
-      "age_min": 274.06,
+      "age_min": 274.98,
       "created_at": "2026-12-01T04:12:21Z",
       "decision": "seen",
       "reason": null,
       "score": null,
       "pump_score": null,
       "pump_reasons": [],
-      "ts": 1796114784.6439607,
-      "t": "2026-12-01 09:46:24 CET",
-      "id": "F4MeiqCsnGZmUtUg3xyUhZdGXERWFafC4RaoMApDpump-1796114784643"
+      "ts": 1796114840.0415978,
+      "t": "2026-12-01 09:47:20 CET",
+      "id": "F4MeiqCsnGZmUtUg3xyUhZdGXERWFafC4RaoMApDpump-1796114840041"
     },
     {
       "symbol": "PAIRBALL",
@@ -16231,16 +16173,16 @@
       "source": "watchlist",
       "mcap": 2090.49,
       "liq": 0.0,
-      "age_min": 225.61,
+      "age_min": 226.53,
       "created_at": "2026-12-01T05:00:48Z",
       "decision": "seen",
       "reason": null,
       "score": null,
       "pump_score": null,
       "pump_reasons": [],
-      "ts": 1796114784.648751,
-      "t": "2026-12-01 09:46:24 CET",
-      "id": "HGFuQJVRNDnYFaHPEHMZGvanxHfBW8t2QdzCHHkvkZGv-1796114784648"
+      "ts": 1796114840.045555,
+      "t": "2026-12-01 09:47:20 CET",
+      "id": "HGFuQJVRNDnYFaHPEHMZGvanxHfBW8t2QdzCHHkvkZGv-1796114840045"
     },
     {
       "symbol": "FC",
@@ -16251,16 +16193,16 @@
       "source": "watchlist",
       "mcap": 2155.72,
       "liq": 0.0,
-      "age_min": 232.88,
+      "age_min": 233.8,
       "created_at": "2026-12-01T04:53:32Z",
       "decision": "seen",
       "reason": null,
       "score": null,
       "pump_score": null,
       "pump_reasons": [],
-      "ts": 1796114784.6549962,
-      "t": "2026-12-01 09:46:24 CET",
-      "id": "D73azB8BivAKm9HfhCkib1doEzStcFjdGDu9VH7Bpump-1796114784654"
+      "ts": 1796114840.049594,
+      "t": "2026-12-01 09:47:20 CET",
+      "id": "D73azB8BivAKm9HfhCkib1doEzStcFjdGDu9VH7Bpump-1796114840049"
     },
     {
       "symbol": "GTA6 Coin",
@@ -16271,16 +16213,16 @@
       "source": "watchlist",
       "mcap": 2060.71,
       "liq": 0.0,
-      "age_min": 235.54,
+      "age_min": 236.47,
       "created_at": "2026-12-01T04:50:52Z",
       "decision": "seen",
       "reason": null,
       "score": null,
       "pump_score": null,
       "pump_reasons": [],
-      "ts": 1796114784.6607985,
-      "t": "2026-12-01 09:46:24 CET",
-      "id": "9GpDMjpdv5e5AK7GFRAwCfoXboZixVndLQx2neC2pump-1796114784660"
+      "ts": 1796114840.0537038,
+      "t": "2026-12-01 09:47:20 CET",
+      "id": "9GpDMjpdv5e5AK7GFRAwCfoXboZixVndLQx2neC2pump-1796114840053"
     },
     {
       "symbol": "SOLANA",
@@ -16291,16 +16233,16 @@
       "source": "watchlist",
       "mcap": 0.0,
       "liq": 0.0,
-      "age_min": 38393.99,
+      "age_min": 38394.92,
       "created_at": "2026-11-04T16:52:25Z",
       "decision": "seen",
       "reason": null,
       "score": null,
       "pump_score": null,
       "pump_reasons": [],
-      "ts": 1796114784.6667094,
-      "t": "2026-12-01 09:46:24 CET",
-      "id": "4M8YC8zrQ1KMEi2L5BQGY9Gbu2nftNSdJMLWRN3hpump-1796114784666"
+      "ts": 1796114840.057552,
+      "t": "2026-12-01 09:47:20 CET",
+      "id": "4M8YC8zrQ1KMEi2L5BQGY9Gbu2nftNSdJMLWRN3hpump-1796114840057"
     },
     {
       "symbol": "Cupsey",
@@ -16311,16 +16253,16 @@
       "source": "watchlist",
       "mcap": 2099.14,
       "liq": 0.0,
-      "age_min": 246.29,
+      "age_min": 247.22,
       "created_at": "2026-12-01T04:40:07Z",
       "decision": "seen",
       "reason": null,
       "score": null,
       "pump_score": null,
       "pump_reasons": [],
-      "ts": 1796114784.6775606,
-      "t": "2026-12-01 09:46:24 CET",
-      "id": "Di7WefxZv8546kpzDca2sCwjx6ngfJqEaDmvDVY2pump-1796114784677"
+      "ts": 1796114840.0616486,
+      "t": "2026-12-01 09:47:20 CET",
+      "id": "Di7WefxZv8546kpzDca2sCwjx6ngfJqEaDmvDVY2pump-1796114840061"
     },
     {
       "symbol": "HOE",
@@ -16331,16 +16273,16 @@
       "source": "watchlist",
       "mcap": 2710.74,
       "liq": 0.0,
-      "age_min": 251.36,
+      "age_min": 252.28,
       "created_at": "2026-12-01T04:35:03Z",
       "decision": "seen",
       "reason": null,
       "score": null,
       "pump_score": null,
       "pump_reasons": [],
-      "ts": 1796114784.683637,
-      "t": "2026-12-01 09:46:24 CET",
-      "id": "DfUc2vaTh3nD6ybA2nNhyjWaSckwsPgVG4oT5dRfpump-1796114784683"
+      "ts": 1796114840.0655253,
+      "t": "2026-12-01 09:47:20 CET",
+      "id": "DfUc2vaTh3nD6ybA2nNhyjWaSckwsPgVG4oT5dRfpump-1796114840065"
     },
     {
       "symbol": "WALL",
@@ -16351,16 +16293,16 @@
       "source": "watchlist",
       "mcap": 3991.37,
       "liq": 0.0,
-      "age_min": 260.39,
+      "age_min": 261.32,
       "created_at": "2026-12-01T04:26:01Z",
       "decision": "seen",
       "reason": null,
       "score": null,
       "pump_score": null,
       "pump_reasons": [],
-      "ts": 1796114784.689321,
-      "t": "2026-12-01 09:46:24 CET",
-      "id": "CXB6EBQTtYBU1xxuVGRPjtfeFSeQwKvdFAZZGMAGpump-1796114784689"
+      "ts": 1796114840.0694318,
+      "t": "2026-12-01 09:47:20 CET",
+      "id": "CXB6EBQTtYBU1xxuVGRPjtfeFSeQwKvdFAZZGMAGpump-1796114840069"
     },
     {
       "symbol": "Yuri",
@@ -16371,16 +16313,16 @@
       "source": "watchlist",
       "mcap": 2054.71,
       "liq": 0.0,
-      "age_min": 260.53,
+      "age_min": 261.45,
       "created_at": "2026-12-01T04:25:53Z",
       "decision": "seen",
       "reason": null,
       "score": null,
       "pump_score": null,
       "pump_reasons": [],
-      "ts": 1796114784.6931057,
-      "t": "2026-12-01 09:46:24 CET",
-      "id": "A1YERaYZByFtGoV33KcXJy8LVehBjezcEtaAbXV9pump-1796114784693"
+      "ts": 1796114840.0731392,
+      "t": "2026-12-01 09:47:20 CET",
+      "id": "A1YERaYZByFtGoV33KcXJy8LVehBjezcEtaAbXV9pump-1796114840073"
     },
     {
       "symbol": "Weasloid",
@@ -16391,16 +16333,16 @@
       "source": "watchlist",
       "mcap": 0.0,
       "liq": 0.0,
-      "age_min": 2235.48,
+      "age_min": 2236.4,
       "created_at": "2026-11-29T19:30:56Z",
       "decision": "seen",
       "reason": null,
       "score": null,
       "pump_score": null,
       "pump_reasons": [],
-      "ts": 1796114784.696872,
-      "t": "2026-12-01 09:46:24 CET",
-      "id": "HNmrFNsJK4h2Umnwqgx1qZ7VtATXyd4gxjo184zopump-1796114784696"
+      "ts": 1796114840.0819414,
+      "t": "2026-12-01 09:47:20 CET",
+      "id": "HNmrFNsJK4h2Umnwqgx1qZ7VtATXyd4gxjo184zopump-1796114840081"
     },
     {
       "symbol": "啓発",
@@ -16411,16 +16353,16 @@
       "source": "watchlist",
       "mcap": 2098.36,
       "liq": 0.0,
-      "age_min": 275.43,
+      "age_min": 276.35,
       "created_at": "2026-12-01T04:10:59Z",
       "decision": "seen",
       "reason": null,
       "score": null,
       "pump_score": null,
       "pump_reasons": [],
-      "ts": 1796114784.7008018,
-      "t": "2026-12-01 09:46:24 CET",
-      "id": "DDmgsmgsKqZwUAUY7nrkDtNTkc4nFwroNWgGKpqUpump-1796114784700"
+      "ts": 1796114840.0862505,
+      "t": "2026-12-01 09:47:20 CET",
+      "id": "DDmgsmgsKqZwUAUY7nrkDtNTkc4nFwroNWgGKpqUpump-1796114840086"
     },
     {
       "symbol": "Wall",
@@ -16431,16 +16373,16 @@
       "source": "watchlist",
       "mcap": 2193.16,
       "liq": 0.0,
-      "age_min": 279.75,
+      "age_min": 280.67,
       "created_at": "2026-12-01T04:06:40Z",
       "decision": "seen",
       "reason": null,
       "score": null,
       "pump_score": null,
       "pump_reasons": [],
-      "ts": 1796114784.7095919,
-      "t": "2026-12-01 09:46:24 CET",
-      "id": "7DwBUpYA5DqKWn8DWpk7Dhm9JjFsMJT3o7BwzKdGpump-1796114784709"
+      "ts": 1796114840.093852,
+      "t": "2026-12-01 09:47:20 CET",
+      "id": "7DwBUpYA5DqKWn8DWpk7Dhm9JjFsMJT3o7BwzKdGpump-1796114840093"
     },
     {
       "symbol": "RURU",
@@ -16449,18 +16391,18 @@
       "dex": "pump-fun",
       "early": true,
       "source": "watchlist",
-      "mcap": 3973.62,
+      "mcap": 3867.18,
       "liq": 0.0,
-      "age_min": 298.41,
+      "age_min": 299.33,
       "created_at": "2026-12-01T03:48:00Z",
       "decision": "seen",
       "reason": null,
       "score": null,
       "pump_score": null,
       "pump_reasons": [],
-      "ts": 1796114784.713432,
-      "t": "2026-12-01 09:46:24 CET",
-      "id": "Ay7BAakJaqHLUjkubC15ic2Dh8hFWi5pFD8nN9Kppump-1796114784713"
+      "ts": 1796114840.0999017,
+      "t": "2026-12-01 09:47:20 CET",
+      "id": "Ay7BAakJaqHLUjkubC15ic2Dh8hFWi5pFD8nN9Kppump-1796114840099"
     },
     {
       "symbol": "CHARLIE",
@@ -16471,16 +16413,16 @@
       "source": "watchlist",
       "mcap": 2050.73,
       "liq": 0.0,
-      "age_min": 292.15,
+      "age_min": 293.07,
       "created_at": "2026-12-01T03:54:16Z",
       "decision": "seen",
       "reason": null,
       "score": null,
       "pump_score": null,
       "pump_reasons": [],
-      "ts": 1796114784.7173057,
-      "t": "2026-12-01 09:46:24 CET",
-      "id": "ETQuPz49iqWgq9Ea9FEFjSM9dL8oEFuhr5GmtPkVpump-1796114784717"
+      "ts": 1796114840.104064,
+      "t": "2026-12-01 09:47:20 CET",
+      "id": "ETQuPz49iqWgq9Ea9FEFjSM9dL8oEFuhr5GmtPkVpump-1796114840104"
     },
     {
       "symbol": "PUMPDOG",
@@ -16498,9 +16440,29 @@
       "score": null,
       "pump_score": null,
       "pump_reasons": [],
-      "ts": 1796114784.7212093,
-      "t": "2026-12-01 09:46:24 CET",
-      "id": "E5Q29Kp22ubN1FqwfbcBwxvtjktGToqUTs3Jaujwpump-1796114784721"
+      "ts": 1796114840.1079388,
+      "t": "2026-12-01 09:47:20 CET",
+      "id": "E5Q29Kp22ubN1FqwfbcBwxvtjktGToqUTs3Jaujwpump-1796114840107"
+    },
+    {
+      "symbol": "TRUMP",
+      "mint": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+      "pool": "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
+      "dex": "meteora",
+      "early": false,
+      "source": "trending_1h",
+      "mcap": 774947571.8012,
+      "liq": 3477081.7956,
+      "age_min": 982193.37,
+      "created_at": "2025-01-18T06:53:58Z",
+      "decision": "rejected",
+      "reason": "official token TRUMP (not a memecoin)",
+      "score": null,
+      "pump_score": null,
+      "pump_reasons": [],
+      "ts": 1796114840.114635,
+      "t": "2026-12-01 09:47:20 CET",
+      "id": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN-1796114840114"
     },
     {
       "symbol": "Orange",
@@ -16509,18 +16471,18 @@
       "dex": "pumpswap",
       "early": false,
       "source": "ds_profiles",
-      "mcap": 41503.0,
-      "liq": 13835.38,
-      "age_min": 128.76,
+      "mcap": 48223.0,
+      "liq": 15029.76,
+      "age_min": 129.69,
       "created_at": "2026-12-01T06:37:39Z",
       "decision": "rejected",
-      "reason": "liquidity $13,835 < $40,000",
+      "reason": "liquidity $15,030 < $40,000",
       "score": null,
       "pump_score": null,
       "pump_reasons": [],
-      "ts": 1796114784.7286973,
-      "t": "2026-12-01 09:46:24 CET",
-      "id": "3nzDZjx3oF1A9kDhij2St7VX6GwyqgMUFNB56z58pump-1796114784728"
+      "ts": 1796114840.1211011,
+      "t": "2026-12-01 09:47:20 CET",
+      "id": "3nzDZjx3oF1A9kDhij2St7VX6GwyqgMUFNB56z58pump-1796114840121"
     },
     {
       "symbol": "Haruka ",
@@ -16529,18 +16491,18 @@
       "dex": "pumpswap",
       "early": false,
       "source": "ds_profiles",
-      "mcap": 29655.0,
-      "liq": 11323.89,
-      "age_min": 27.56,
+      "mcap": 33617.0,
+      "liq": 12139.22,
+      "age_min": 28.49,
       "created_at": "2026-12-01T08:18:51Z",
       "decision": "rejected",
-      "reason": "liquidity $11,324 < $40,000",
+      "reason": "liquidity $12,139 < $40,000",
       "score": null,
       "pump_score": null,
       "pump_reasons": [],
-      "ts": 1796114784.7358294,
-      "t": "2026-12-01 09:46:24 CET",
-      "id": "DLesGgM3CobABAg8PfVYu94ZPQo16Sq5pKhe4SkGpump-1796114784735"
+      "ts": 1796114840.1254063,
+      "t": "2026-12-01 09:47:20 CET",
+      "id": "DLesGgM3CobABAg8PfVYu94ZPQo16Sq5pKhe4SkGpump-1796114840125"
     },
     {
       "symbol": "SOLMAN",
@@ -16549,18 +16511,18 @@
       "dex": "pumpswap",
       "early": false,
       "source": "ds_boosts",
-      "mcap": 29260.0,
-      "liq": 11026.17,
-      "age_min": 413.08,
+      "mcap": 28559.0,
+      "liq": 10880.8,
+      "age_min": 414.0,
       "created_at": "2026-12-01T01:53:20Z",
       "decision": "rejected",
-      "reason": "liquidity $11,026 < $40,000",
+      "reason": "liquidity $10,881 < $40,000",
       "score": null,
       "pump_score": null,
       "pump_reasons": [],
-      "ts": 1796114784.7403085,
-      "t": "2026-12-01 09:46:24 CET",
-      "id": "GypauPHXHwqFMp2RhPKBvTq9qqmYUbBXvUSmsXbgpump-1796114784740"
+      "ts": 1796114840.1297772,
+      "t": "2026-12-01 09:47:20 CET",
+      "id": "GypauPHXHwqFMp2RhPKBvTq9qqmYUbBXvUSmsXbgpump-1796114840129"
     },
     {
       "symbol": "CHOC",
@@ -16569,18 +16531,18 @@
       "dex": "pumpswap",
       "early": false,
       "source": "watchlist",
-      "mcap": 20279.0,
-      "liq": 9130.21,
-      "age_min": 11.48,
+      "mcap": 18748.0,
+      "liq": 8769.15,
+      "age_min": 12.4,
       "created_at": "2026-12-01T08:34:56Z",
       "decision": "rejected",
-      "reason": "liquidity $9,130 < $40,000",
+      "reason": "liquidity $8,769 < $40,000",
       "score": null,
       "pump_score": null,
       "pump_reasons": [],
-      "ts": 1796114784.7446165,
-      "t": "2026-12-01 09:46:24 CET",
-      "id": "EdBBRNqhTHJT3gGQU2BG1mVPfvpPhk8Ugs3PYiUWpump-1796114784744"
+      "ts": 1796114840.1340616,
+      "t": "2026-12-01 09:47:20 CET",
+      "id": "EdBBRNqhTHJT3gGQU2BG1mVPfvpPhk8Ugs3PYiUWpump-1796114840134"
     },
     {
       "symbol": "Echo",
@@ -16591,16 +16553,16 @@
       "source": "ds_boosts",
       "mcap": 6226.0,
       "liq": 5197.49,
-      "age_min": 685.7,
+      "age_min": 686.62,
       "created_at": "2026-11-30T21:20:43Z",
       "decision": "rejected",
       "reason": "liquidity $5,197 < $40,000",
       "score": null,
       "pump_score": null,
       "pump_reasons": [],
-      "ts": 1796114784.7488596,
-      "t": "2026-12-01 09:46:24 CET",
-      "id": "HZHJEp4PLYEruwTq2ZqEQKvG51cfvDf1UykMFX1dpump-1796114784748"
+      "ts": 1796114840.138341,
+      "t": "2026-12-01 09:47:20 CET",
+      "id": "HZHJEp4PLYEruwTq2ZqEQKvG51cfvDf1UykMFX1dpump-1796114840138"
     },
     {
       "symbol": "Pump",
@@ -16609,18 +16571,18 @@
       "dex": "pumpswap",
       "early": false,
       "source": "watchlist",
-      "mcap": 4432.0,
-      "liq": 3978.94,
-      "age_min": 237.6,
+      "mcap": 4429.0,
+      "liq": 3976.6,
+      "age_min": 238.52,
       "created_at": "2026-12-01T04:48:49Z",
       "decision": "rejected",
       "reason": "impersonates Pump (mint is not the official one)",
       "score": null,
       "pump_score": null,
       "pump_reasons": [],
-      "ts": 1796114784.752964,
-      "t": "2026-12-01 09:46:24 CET",
-      "id": "6EvkkC3nhgq2ncb784X8n7nNvgZZh81ovhcMcjm3pump-1796114784752"
+      "ts": 1796114840.1424687,
+      "t": "2026-12-01 09:47:20 CET",
+      "id": "6EvkkC3nhgq2ncb784X8n7nNvgZZh81ovhcMcjm3pump-1796114840142"
     },
     {
       "symbol": "KarenBench",
@@ -16631,16 +16593,16 @@
       "source": "ds_profiles",
       "mcap": 2859.0,
       "liq": 2609.28,
-      "age_min": 155.35,
+      "age_min": 156.27,
       "created_at": "2026-12-01T06:11:04Z",
       "decision": "rejected",
       "reason": "liquidity $2,609 < $40,000",
       "score": null,
       "pump_score": null,
       "pump_reasons": [],
-      "ts": 1796114784.7568815,
-      "t": "2026-12-01 09:46:24 CET",
-      "id": "9o1UbHorQQCsguFF4LCb7xc5EaAzETUPjqcTFAh2pump-1796114784756"
+      "ts": 1796114840.146778,
+      "t": "2026-12-01 09:47:20 CET",
+      "id": "9o1UbHorQQCsguFF4LCb7xc5EaAzETUPjqcTFAh2pump-1796114840146"
     },
     {
       "symbol": "Billie",
@@ -16651,16 +16613,16 @@
       "source": "watchlist",
       "mcap": 2537.0,
       "liq": 2329.74,
-      "age_min": 248.33,
+      "age_min": 249.25,
       "created_at": "2026-12-01T04:38:05Z",
       "decision": "rejected",
       "reason": "liquidity $2,330 < $40,000",
       "score": null,
       "pump_score": null,
       "pump_reasons": [],
-      "ts": 1796114784.7610886,
-      "t": "2026-12-01 09:46:24 CET",
-      "id": "2u42KokGTmPvjGoVKWcdZUWMe6Wfxi4uMadnkJZNpump-1796114784761"
+      "ts": 1796114840.1510484,
+      "t": "2026-12-01 09:47:20 CET",
+      "id": "2u42KokGTmPvjGoVKWcdZUWMe6Wfxi4uMadnkJZNpump-1796114840151"
     },
     {
       "symbol": "Shawty",
@@ -16671,16 +16633,16 @@
       "source": "watchlist",
       "mcap": 1946.0,
       "liq": 1884.02,
-      "age_min": 258.93,
+      "age_min": 259.85,
       "created_at": "2026-12-01T04:27:29Z",
       "decision": "rejected",
       "reason": "liquidity $1,884 < $40,000",
       "score": null,
       "pump_score": null,
       "pump_reasons": [],
-      "ts": 1796114784.765402,
-      "t": "2026-12-01 09:46:24 CET",
-      "id": "9Hy6aDD8atAoie2zXQK7SbxycjDb1pTqW1a5pj1tpump-1796114784765"
+      "ts": 1796114840.155267,
+      "t": "2026-12-01 09:47:20 CET",
+      "id": "9Hy6aDD8atAoie2zXQK7SbxycjDb1pTqW1a5pj1tpump-1796114840155"
     },
     {
       "symbol": "KRUSTY",
@@ -16691,44 +16653,84 @@
       "source": "ds_profiles",
       "mcap": 1908.0,
       "liq": 1853.47,
-      "age_min": 193.05,
+      "age_min": 193.97,
       "created_at": "2026-12-01T05:33:22Z",
       "decision": "rejected",
       "reason": "liquidity $1,853 < $40,000",
       "score": null,
       "pump_score": null,
       "pump_reasons": [],
-      "ts": 1796114784.7706723,
-      "t": "2026-12-01 09:46:24 CET",
-      "id": "4CCYCJGatapEu82ptEnCGT4CNDYxWb9j1dyU9QfFpump-1796114784770"
+      "ts": 1796114840.1595008,
+      "t": "2026-12-01 09:47:20 CET",
+      "id": "4CCYCJGatapEu82ptEnCGT4CNDYxWb9j1dyU9QfFpump-1796114840159"
+    },
+    {
+      "symbol": "GTA6 Coin",
+      "mint": "EJLbeo8mrmfQp2MfeiyHS42v2jigLKmLFgcmdzngpump",
+      "pool": "5f4YDdCG8VG3AkSWaEU1pHcTyWyQKXbqFuupmJkvxfBS",
+      "dex": "pump-fun",
+      "early": true,
+      "source": "watchlist",
+      "mcap": 2056.48,
+      "liq": 0.0,
+      "age_min": 219.97,
+      "created_at": "2026-12-01T05:07:22Z",
+      "decision": "rejected",
+      "reason": "mcap $2,056 < $8,000 (early)",
+      "score": null,
+      "pump_score": null,
+      "pump_reasons": [],
+      "ts": 1796114840.164201,
+      "t": "2026-12-01 09:47:20 CET",
+      "id": "EJLbeo8mrmfQp2MfeiyHS42v2jigLKmLFgcmdzngpump-1796114840164"
+    },
+    {
+      "symbol": "Cupsey",
+      "mint": "Di7WefxZv8546kpzDca2sCwjx6ngfJqEaDmvDVY2pump",
+      "pool": "7iuNPHLKXcg7LzN8ofZqJ5B66CM8f5HKy1595S3SLutS",
+      "dex": "pump-fun",
+      "early": true,
+      "source": "watchlist",
+      "mcap": 2099.14,
+      "liq": 0.0,
+      "age_min": 247.22,
+      "created_at": "2026-12-01T04:40:07Z",
+      "decision": "rejected",
+      "reason": "mcap $2,099 < $8,000 (early)",
+      "score": null,
+      "pump_score": null,
+      "pump_reasons": [],
+      "ts": 1796114840.1692336,
+      "t": "2026-12-01 09:47:20 CET",
+      "id": "Di7WefxZv8546kpzDca2sCwjx6ngfJqEaDmvDVY2pump-1796114840169"
     }
   ],
   "feed_stats": {
-    "emitted": 7524,
-    "per_min": 114.73,
+    "emitted": 7694,
+    "per_min": 115.56,
     "by_decision": {
-      "seen": 5944,
-      "rejected": 1513,
-      "skipped": 67
+      "seen": 6083,
+      "rejected": 1542,
+      "skipped": 69
     },
     "by_source": {
-      "new": 1487,
-      "ds_search": 604,
-      "ds_profiles": 785,
-      "ds_boosts": 812,
-      "trending_1h": 639,
-      "trending_5m": 747,
-      "ds_boosts_top": 103,
-      "watchlist": 1573,
+      "new": 1491,
+      "ds_search": 619,
+      "ds_profiles": 817,
+      "ds_boosts": 840,
+      "trending_1h": 660,
+      "trending_5m": 764,
+      "ds_boosts_top": 105,
+      "watchlist": 1624,
       "pump_logs": 774
     },
-    "pumpfun": 3896
+    "pumpfun": 3954
   },
   "status": "running",
   "status_label": "Läuft",
   "running": true,
   "paused": false,
-  "heartbeat_age_s": 0.1,
+  "heartbeat_age_s": 0.3,
   "bot_alive": true,
   "supervisor_alive": true
 }
